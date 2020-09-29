@@ -1,0 +1,20 @@
+# Borderlands 3: Farming and Looting: Enemy Drop Changes
+
+[[Borderlands 3 Mods]]
+
+
+- <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL3%20SspyPatch">BL3 SspyPatch</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20Constant">Customization Drop Rate: Constant</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20Frequent">Customization Drop Rate: Frequent</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20Improved">Customization Drop Rate: Improved</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customizations%3A%20Only%20Heads%20and%20Skins">Customizations: Only Heads and Skins</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>

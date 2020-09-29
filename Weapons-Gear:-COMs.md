@@ -1,0 +1,7 @@
+# Borderlands 3: Weapons/Gear: COMs
+
+[[Borderlands 3 Mods]]
+
+
+- <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>, by <a href="SSpyR">SSpyR</a>
