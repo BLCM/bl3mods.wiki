@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** September 29, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Weapons%20Gear%3A%20COMs">COMs</a>
 
@@ -53,6 +53,9 @@ in the data, so this mod just patches that up.
 
 
 ## Changelog
+
+**v1.1.0** - Sep 26, 2020
+* Updated for DLC4 Siren COM
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release
