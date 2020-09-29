@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** September 29, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
@@ -45,6 +45,8 @@ Improves the charge time of all Maliwan weapons except for the following:
 Pistols and SMGs receive a 50% improvement, shotguns get 60%, and snipers will always
 be instant-fire (though the models which fire on *releasing* the trigger will still do so).
 
+This has been updated through DLC4 (Psycho Krieg and the Fantastic Fustercluck).
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/gear_changes/better_maliwan_charge_time/README.md)
 
 ## Description (from inside mod)
@@ -69,6 +71,10 @@ be instant-fire (though the models which fire on *releasing* the trigger will st
 
 
 ## Changelog
+
+**v1.1.0** - Sep 26, 2020
+* Updated for DLC4 (Psycho Krieg and the Fantastic Fustercluck) weapons (Blind
+Bandit and Blind Sage)
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release
