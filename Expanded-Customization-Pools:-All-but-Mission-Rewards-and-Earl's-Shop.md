@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** September 29, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -88,6 +88,9 @@ dropping from their vanilla pool.
 
 
 ## Changelog
+
+**v1.1.0** - Sep 29, 2020
+* Updated for DLC4 Cosmetics
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release
