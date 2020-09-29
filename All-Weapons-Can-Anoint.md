@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** September 29, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>
 
@@ -40,6 +40,8 @@ anointments.  This mod makes it so that they can.
 This *does* exclude The Shoddy, since it seems quite fitting that that
 gun wouldn't have anointments on it.
 
+Should be up to date with DLC4 (Psycho Krieg and the Fantastic Fustercluck).
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/gear_changes/all_weapons_can_anoint/README.md)
 
 ## Description (from inside mod)
@@ -52,6 +54,9 @@ gun wouldn't have anointments on it.
 
 
 ## Changelog
+
+**v1.1.0** - Sep 26, 2020
+* Updated with DLC4 items
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release
