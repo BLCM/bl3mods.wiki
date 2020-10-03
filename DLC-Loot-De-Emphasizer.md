@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** October 03, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -34,12 +34,13 @@
 
 ## README
 
-So far, all Borderlands 3 DLCs (through DLC3, Bounty of Blood) have had the in-DLC
-enemies drop at increased rates from DLC-specific loot pools, so that when you go
-through the DLC, you're very likely to acquire the gear that was added with the DLC.
-That's certainly nice the first time through, but I found I wanted their drops in
-subsequent plays to just match all other world drops from base game enemies.  That's
-what this mod does!
+So far, all Borderlands 3 DLCs (through DLC4, Pyscho Krieg and the Fantastic
+Fustercluck) have had the in-DLC enemies drop at increased rates from
+DLC-specific loot pools, so that when you go through the DLC, you're very
+likely to acquire the gear that was added with the DLC.  That's certainly nice
+the first time through, but I found I wanted their drops in subsequent plays to
+just match all other world drops from base game enemies.  That's what this mod
+does!
 
 This mod is definitely intended to be used alongside my Expanded Legendary Pools mod,
 which adds all DLC gear into the world drop pools.
@@ -69,6 +70,9 @@ which adds all DLC gear into the world drop pools.
 
 
 ## Changelog
+
+**v1.1.0** - Oct 3, 2020
+* Updated for DLC4 (Psycho Krieg)
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release

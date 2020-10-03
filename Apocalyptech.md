@@ -41,7 +41,7 @@
 - <a href="Fast%20Levelling%3A%20Insane%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Insane Variant (very cheaty!)</a>
 - <a href="First%20Gun%20Chest%3A%20Full%20Loadout">First Gun Chest: Full Loadout</a>
 - <a href="First%20Gun%20Chest%3A%20Testing%20Gear">First Gun Chest: Testing Gear</a>
-- <a href="Fix%20DLC2%20Shield%20Drops">Fix DLC2 Shield Drops</a>
+- <a href="Fix%20DLC%20Shield%20Drops">Fix DLC Shield Drops</a>
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>
 - <a href="Free%20Respawn">Free Respawn</a>
 - <a href="Free%20Respec">Free Respec</a>
