@@ -97,7 +97,8 @@
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>
 - <a href="Testing%20Loot%20Drops">Testing Loot Drops</a>
-- <a href="Timed%20Event%20Enable%3A%20Bloody%20Harvest">Timed Event Enable: Bloody Harvest</a>
+- <a href="Timed%20Event%20Enable%3A%20Bloody%20Harvest%20%282019%29">Timed Event Enable: Bloody Harvest (2019)</a>
+- <a href="Timed%20Event%20Enable%3A%20Bloody%20Harvest%20%282020%29">Timed Event Enable: Bloody Harvest (2020)</a>
 - <a href="Timed%20Event%20Enable%3A%20Broken%20Hearts">Timed Event Enable: Broken Hearts</a>
 - <a href="Timed%20Event%20Enable%3A%20Revenge%20of%20the%20Cartels">Timed Event Enable: Revenge of the Cartels</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>
