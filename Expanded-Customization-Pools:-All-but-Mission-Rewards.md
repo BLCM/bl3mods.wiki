@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** October 08, 2020
+**Last Updated:** November 10, 2020
 
-**Most Recent Version:** 1.1.1
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -39,7 +39,7 @@ customization is as likely to drop as any other.  It also increases the
 customization drop rate, though that can be overridden with my Customization
 Drop Rate (make sure to include that *after* this mod, if you're using both).
 
-There are a few versions of this mod, depending on waht you want.  All versions
+There are a few versions of this mod, depending on what you want.  All versions
 omit the customziations you get from preorders, deluxe editions, and paid DLC,
 since those customizations aren't at all useful as drops (if you own the DLC,
 you already have them, and if you don't own the DLC, the dropped cosmetics can't
@@ -87,6 +87,9 @@ dropping from their vanilla pool.
 
 
 ## Changelog
+
+**v1.2.0** - Nov 10, 2020
+* Updated for DLC5 (Designer's Cut) Cosmetics
 
 **v1.1.1** - Sep 29, 2020
 * Updated with the Bloody Harvest 2020 weapon skin, Porphyrophobia
