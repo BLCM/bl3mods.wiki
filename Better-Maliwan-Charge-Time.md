@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 29, 2020
+**Last Updated:** November 10, 2020
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
@@ -71,6 +71,10 @@ This has been updated through DLC4 (Psycho Krieg and the Fantastic Fustercluck).
 
 
 ## Changelog
+
+**v1.2.0** - Nov 10, 2020
+* Updated for DLC5 (Designer's Cut) weapons (Binary Operator and Superconducting
+Plasma Coil)
 
 **v1.1.0** - Sep 26, 2020
 * Updated for DLC4 (Psycho Krieg and the Fantastic Fustercluck) weapons (Blind
