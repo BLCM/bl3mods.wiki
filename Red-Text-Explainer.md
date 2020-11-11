@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 29, 2020
+**Last Updated:** November 10, 2020
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -44,8 +44,7 @@ In cases where there's already an on-card explanation, I've tried to include
 "all effects on card" instead of a custom description, but there are a few
 cases where that could still be tweaked, so you'll have a double-description.
 
-This mod should be current up through DLC4 (Psycho Krieg and the Fantastic
-Fustercluck).
+This mod should be current up through DLC5 (Designer's Cut).
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/gear_changes/red_text_explainer/README.md)
 
@@ -65,6 +64,9 @@ Fustercluck).
 
 
 ## Changelog
+
+**v1.2.0** - Nov 10, 2020
+* Updated for DLC5 (Designer's Cut) items.
 
 **v1.1.0** - Sep 29, 2020
 * Updated for DLC4 (Psycho Krieg) items.
