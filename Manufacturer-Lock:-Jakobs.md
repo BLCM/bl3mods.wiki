@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 29, 2020
+**Last Updated:** November 10, 2020
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -62,7 +62,7 @@ abbreviations are:
 * tor
 * vla
 
-This mod has been updated as far as DLC4 (Psycho Krieg and the Fantastic Fustercluck).
+This mod has been updated as far as DLC5 (Designer's Cut).
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/manufacturer_lock/README.md)
 
@@ -88,6 +88,9 @@ This mod has been updated as far as DLC4 (Psycho Krieg and the Fantastic Fusterc
 
 
 ## Changelog
+
+**v1.2.0** - Nov 10, 2020
+* Updated with DLC5 (Designer's Cut) guns
 
 **v1.1.0** - Sep 29, 2020
 * Updated with DLC4 guns
