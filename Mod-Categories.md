@@ -13,6 +13,7 @@ The current list of valid categories you can put into your mod headers follows:
 | `mode-balance` | General Gameplay and Balance: Game Mode Balance
 | `scaling` | General Gameplay and Balance: Scaling Changes
 | `mayhem` | General Gameplay and Balance: Mayhem Mode Changes
+| `armsrace` | General Gameplay and Balance: Arms Race Changes
 | `element` | General Gameplay and Balance: Elements and Damage Types
 | `quest-changes` | General Gameplay and Balance: Quest Changes
 | `economy` | General Gameplay and Balance: Economy Changes
