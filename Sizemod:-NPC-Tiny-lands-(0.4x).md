@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** October 03, 2020
+**Last Updated:** November 11, 2020
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
 
@@ -75,6 +75,9 @@ the size scaling.
 
 
 ## Changelog
+
+**v1.2.0** - Nov 11, 2020
+* Updated with DLC5 BPChars
 
 **v1.1.0** - Oct 3, 2020
 * Updated with DLC4 BPChars
