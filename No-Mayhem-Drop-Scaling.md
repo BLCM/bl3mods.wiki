@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** November 10, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
 
@@ -56,6 +56,9 @@ intended to be used with Better Loot.
 
 
 ## Changelog
+
+**v1.1.0** - Nov 10, 2020
+* Updated for Mayhem 11 compatibility
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release

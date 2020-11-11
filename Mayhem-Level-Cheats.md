@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** November 10, 2020
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
 
@@ -65,6 +65,9 @@ in against the enemies here.
 
 
 ## Changelog
+
+**v1.1.0** - Nov 10, 2020
+* Updated with Mayhem 11 parameters
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release
