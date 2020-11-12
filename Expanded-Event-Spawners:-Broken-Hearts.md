@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** October 09, 2020
+**Last Updated:** November 12, 2020
 
-**Most Recent Version:** 1.1.1
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Timed%20Event%20Changes">Timed Event Changes</a>, <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
@@ -48,10 +48,7 @@ the spawn modifications can show up in.
 
 Note also that these still don't seem to work inside Covenant Pass and The
 Droughts, so those are the main known exceptions.  This has been updated through
-DLC4 (Psycho Krieg and the Fantastic Fustercluck), though.
-
-Also also: as of October 2020, the Bloody Harvest version of this mod doesn't
-really do too much, since Gearbox had updated its spawn areas for the re-release.
+DLC5 (Designer's Cut), though.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/timed_events/expanded_event_spawners/README.md)
 
@@ -71,6 +68,9 @@ really do too much, since Gearbox had updated its spawn areas for the re-release
 
 
 ## Changelog
+
+**v1.2.0** - Nov 11, 2020
+* Addition of DLC5 (Designer's Cut) map
 
 **v1.1.1** - Oct 9, 2020
 * Pared down our custom spawn additions after investigating the official
