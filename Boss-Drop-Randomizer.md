@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** October 03, 2020
+**Last Updated:** November 12, 2020
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
@@ -45,7 +45,13 @@ legendary shotgun, you will get a legendary shotgun of some sort.
 
 I recommend the use of my Expanded Legendary Pools mod, so that the loot you get
 is as varied as possible.  If you're interested in this mod, you might also be
-interestd in my Mission Reward Randomizer mod.
+interested in my Mission Reward Randomizer mod.
+
+Due to how loot is structured in Arms Race / Stormblind Complex, this mod will
+also randomize the legendary loot dropped by all other enemies in that area as
+well (this is identical to some functionality included in DLC Loot De-Emphasizer).
+There's no problems with using both of those mods at the same time; just a bit
+of duplication between then.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/boss_drop_randomizer/README.md)
 
@@ -65,6 +71,9 @@ interestd in my Mission Reward Randomizer mod.
 
 
 ## Changelog
+
+**v1.2.0** - Nov 12, 2020
+* Updated for DLC5 (Designer's Cut)
 
 **v1.1.0** - Oct 3, 2020
 * Updated for DLC4 (Psycho Krieg) enemies
