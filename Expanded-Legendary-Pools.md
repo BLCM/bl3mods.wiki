@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 10, 2020
+**Last Updated:** November 23, 2020
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.2.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -59,6 +59,12 @@ which will make the red-text purple gear more noticeable when they drop.
 This also pairs nicely with my Boss Drop Randomizer, Mission Reward Randomizer,
 and DLC Loot De-Emphasizer mods.
 
+**Notes on Mod Compatibility:**
+
+If using this mod alongside the Provocateur COM mod, make sure this mod appears
+in your mod list *before* the Provocateur COM mod, so that Provocateur gets
+added into the loot pool properly.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/expanded_legendary_pools/README.md)
 
 ## Description (from inside mod)
@@ -70,6 +76,9 @@ and DLC Loot De-Emphasizer mods.
 
 
 ## Changelog
+
+**v1.2.1** - Nov 23, 2020
+* Updated with Provocateur COM mod compatibility
 
 **v1.2.0** - Nov 10, 2020
 * Added DLC5 (Designer's Cut) items
