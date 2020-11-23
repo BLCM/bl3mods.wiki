@@ -83,6 +83,7 @@
 - <a href="Only%20Atlas%20Grenades">Only Atlas Grenades</a>
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
+- <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>

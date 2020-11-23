@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 13, 2020
+**Last Updated:** November 23, 2020
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.2.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -69,6 +69,9 @@ which adds all DLC gear into the world drop pools.
 
 
 ## Changelog
+
+**v1.2.1** - Nov 23, 2020
+* Updated for compatibility with Provocateur COM mod.
 
 **v1.2.0** - Nov 12, 2020
 * Updated for DLC5 (Designer's Cut)
