@@ -85,16 +85,16 @@ COM Blank Parts happens after this one, it'll end up disabling the wrong part.
 ## Screenshots
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-beastmaster.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-beastmaster.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_beastmaster.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_beastmaster.png)
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-gunner.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-gunner.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_gunner.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_gunner.png)
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-operative.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-operative.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_operative.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_operative.png)
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-siren.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com-siren.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_siren.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/world_drop_designers_cut_coms/com_siren.png)
 
 
 
