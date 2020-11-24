@@ -6,6 +6,7 @@
 - <a href="BL3%20SspyPatch">BL3 SspyPatch</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>, by <a href="Apocalyptech">Apocalyptech</a>

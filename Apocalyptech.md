@@ -30,6 +30,7 @@
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>
+- <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>
@@ -107,3 +108,4 @@
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>
+- <a href="World%20Drop%20Designer%27s%20Cut%20COMs">World Drop Designer&#x27;s Cut COMs</a>
