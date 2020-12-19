@@ -4,7 +4,6 @@
 
 
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="BL3%20SspyPatch">BL3 SspyPatch</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20%22Lootsplosion%22%20Modifier">Disable &quot;Lootsplosion&quot; Modifier</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20%22Rogue%20Lite%22%20Modifier">Disable &quot;Rogue Lite&quot; Modifier</a>, by <a href="Apocalyptech">Apocalyptech</a>

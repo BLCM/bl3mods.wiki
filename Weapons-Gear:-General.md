@@ -3,7 +3,6 @@
 [[Borderlands 3 Mods]]
 
 
-- <a href="BL3%20SspyPatch">BL3 SspyPatch</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>

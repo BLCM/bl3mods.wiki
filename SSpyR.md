@@ -3,7 +3,6 @@
 [(Go directly to SSpyR's BL3 Mods Github mod directory)](https://github.com/BLCM/bl3mods/tree/master//SSpyR)
 
 
-- <a href="BL3%20SspyPatch">BL3 SspyPatch</a>
 - <a href="Buff%20for%20DNA">Buff for DNA</a>
 - <a href="Buff%20for%20Webslinger">Buff for Webslinger</a>
 - <a href="God%20Bear">God Bear</a>

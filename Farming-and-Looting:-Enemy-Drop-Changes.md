@@ -4,7 +4,6 @@
 
 
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="BL3%20SspyPatch">BL3 SspyPatch</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant">Customization Drop Rate: Constant</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Frequent">Customization Drop Rate: Frequent</a>, by <a href="Apocalyptech">Apocalyptech</a>
