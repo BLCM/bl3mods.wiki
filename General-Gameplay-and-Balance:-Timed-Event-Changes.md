@@ -14,7 +14,3 @@
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Normal">Main Menu: Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Timed%20Event%20Enable%3A%20Bloody%20Harvest%20%282019%29">Timed Event Enable: Bloody Harvest (2019)</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Timed%20Event%20Enable%3A%20Bloody%20Harvest%20%282020%29">Timed Event Enable: Bloody Harvest (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Timed%20Event%20Enable%3A%20Broken%20Hearts">Timed Event Enable: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Timed%20Event%20Enable%3A%20Revenge%20of%20the%20Cartels">Timed Event Enable: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
