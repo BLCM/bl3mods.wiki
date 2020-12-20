@@ -4,4 +4,5 @@
 
 
 - <a href="No%20Projected%20Shields">No Projected Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Shield%20Changes">Shield Changes</a>, by <a href="Grimm">Grimm</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
