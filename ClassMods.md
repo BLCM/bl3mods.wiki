@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** December 20, 2020
+**Last Updated:** December 23, 2020
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
 
