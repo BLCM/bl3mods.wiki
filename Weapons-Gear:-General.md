@@ -12,6 +12,7 @@
 - <a href="Only%20Atlas%20Grenades">Only Atlas Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Runtime%20Randomizer">Runtime Randomizer</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Weapon%20Scale">Weapon Scale</a>, by <a href="Grimm">Grimm</a>

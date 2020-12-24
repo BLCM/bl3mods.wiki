@@ -12,6 +12,7 @@
 - <a href="Legendaries%20No%20World%20Drop">Legendaries No World Drop</a>
 - <a href="Mayhem%202%20No%20Modifiers">Mayhem 2 No Modifiers</a>
 - <a href="No%20Anoint%20Balance%20Pass">No Anoint Balance Pass</a>
+- <a href="Runtime%20Randomizer">Runtime Randomizer</a>
 - <a href="Skill%20Randomizer">Skill Randomizer</a>
 - <a href="Spawn%20Randomizer">Spawn Randomizer</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>
