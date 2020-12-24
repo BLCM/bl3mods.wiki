@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 
+- <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>, by <a href="Apocalyptech">Apocalyptech</a>
