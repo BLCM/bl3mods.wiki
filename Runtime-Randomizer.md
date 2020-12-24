@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/SSpyR/randomizer/randomizer_runtime.bl3hotfix.gz">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/SSpyR/randomizer/randomizer_runtime.bl3hotfix.gz">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

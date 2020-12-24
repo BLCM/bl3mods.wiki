@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/enable_pendant_of_terra/enable_pendant_of_terra.bl3hotfix">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/enable_pendant_of_terra/enable_pendant_of_terra.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

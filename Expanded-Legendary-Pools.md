@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/expanded_legendary_pools/expanded_legendary_pools.bl3hotfix">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/expanded_legendary_pools/expanded_legendary_pools.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

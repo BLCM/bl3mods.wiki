@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/gameplay_changes/unlock_dlc3_tech/unlock_dlc3_tech.bl3hotfix">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/gameplay_changes/unlock_dlc3_tech/unlock_dlc3_tech.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
