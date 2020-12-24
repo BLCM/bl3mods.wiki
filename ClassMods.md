@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** December 23, 2020
+**Last Updated:** December 24, 2020
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
 
@@ -32,7 +32,7 @@
 
 ## Description (from inside mod)
 
-    ClassMods overhaul for fl4k.
+    ClassMods overhaul for fl4k, DLC5 is needed since some base game mods drop with purple skills.
     Class mods now have no passives.
     All class mods are redone from scratch, each mod now has new skills.
     White mods have 4 points, green have 6, blue have 8 and purple have 10.

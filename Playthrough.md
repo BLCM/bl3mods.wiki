@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** December 23, 2020
+**Last Updated:** December 24, 2020
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Grimm/Playthrough/Various_Playthrough_Changes.bl3hotfix">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Grimm/Playthrough/Playthrough.bl3hotfix">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -36,7 +36,7 @@
     -Enemies now gain more health and damage per level (makes TVHM harder)
     -Vending machines have more blue and purples, less legendaries
     -World drop is like in TPS
-    -Changed the scaling of TKs to make them like the base game
+    -Increased the damage of DOTs by 20%.-Higher rarity guns are more often elemental compared to before.-Changed the scaling of TKs to make them like the base game
     TVHM changes:
     -Enemies have more health and damage in TVHM
     -Elemental damage changes to be more punishing/more rewarding.

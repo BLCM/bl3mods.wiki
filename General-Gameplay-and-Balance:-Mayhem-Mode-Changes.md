@@ -7,6 +7,7 @@
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20%22Lootsplosion%22%20Modifier">Disable &quot;Lootsplosion&quot; Modifier</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20%22Rogue%20Lite%22%20Modifier">Disable &quot;Rogue Lite&quot; Modifier</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Mayhem">Mayhem</a>, by <a href="Grimm">Grimm</a>
 - <a href="Mayhem%202%20No%20Modifiers">Mayhem 2 No Modifiers</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
