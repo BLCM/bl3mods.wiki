@@ -47,6 +47,15 @@ This mod does *not* unlock the Eridian Resonator or Translator -- I wasn't able
 to figure out how to do those via mods.  Those can be unlocked with savegame
 editing, though, so I'm unlikely to try for that any longer in here.
 
+**Compatibility Info:**
+
+If you're running any mods which *remove* Anointments from the game, such as
+Grimm's "Mayhem," or the forthcoming overhaul by SSpyR, this mod will end up
+re-enabling them due to how these unlocks work.  You can use the two at the same
+time without problems, but make sure that this mod loads *before* any mod which
+disables Anointments, so that the Anointment-disabling statements are the ones
+which happen *after* this mod.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/early_bloomer/README.md)
 
 ## Description (from inside mod)
