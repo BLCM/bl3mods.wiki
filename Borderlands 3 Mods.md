@@ -21,6 +21,7 @@ Categories:
   - <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>
   - <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
   - <a href="Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
+  - <a href="Weapons%20Gear%3A%20Shotguns">Shotguns</a>
   - <a href="Weapons%20Gear%3A%20SMGs">SMGs</a>
   - <a href="Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
   - <a href="Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
