@@ -51,6 +51,7 @@
 - <a href="Guaranteed%20Rare%20Spawns">Guaranteed Rare Spawns</a>
 - <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>
 - <a href="Infighting">Infighting</a>
+- <a href="Infinite%20Slide">Infinite Slide</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>
