@@ -2,7 +2,7 @@
 
 **Author:** <a href="SSpyR">SSpyR</a>
 
-**Last Updated:** December 27, 2020
+**Last Updated:** December 28, 2020
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>
 
@@ -34,9 +34,15 @@
 
 Here you can find the Gear Randomizer files for the Randomizer "mod-pack".
 
-If you are looking for the Enemy and Skill Randomizer mods then those are being hosted in a separate Github repo due to their need to be re-generated to provide different results
+If you are looking for the Enemy and Skill Randomizer mods then those are being hosted in (a) separate Github repo(s) due to their need to be re-generated to provide different results
 
-See Link to Said Repo: https://github.com/HackerSmacker/BL3GenRandomizer
+(Now there are two!)
+
+See Link(s) to Said Repo(s):
+
+https://github.com/SSpyR/RandomizerPackage/releases
+
+https://github.com/HackerSmacker/BL3GenRandomizer
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/SSpyR/randomizer/README.md)
 
@@ -49,6 +55,12 @@ See Link to Said Repo: https://github.com/HackerSmacker/BL3GenRandomizer
 
 Here you can find the Gear Randomizer files for the Randomizer "mod-pack".
 
-If you are looking for the Enemy and Skill Randomizer mods then those are being hosted in a separate Github repo due to their need to be re-generated to provide different results
+If you are looking for the Enemy and Skill Randomizer mods then those are being hosted in (a) separate Github repo(s) due to their need to be re-generated to provide different results
 
-See Link to Said Repo: https://github.com/HackerSmacker/BL3GenRandomizer
+(Now there are two!)
+
+See Link(s) to Said Repo(s):
+
+https://github.com/SSpyR/RandomizerPackage/releases
+
+https://github.com/HackerSmacker/BL3GenRandomizer
