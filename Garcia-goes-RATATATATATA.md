@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** December 25, 2020
+**Last Updated:** December 28, 2020
 
 **In Categories:** <a href="Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Grimm/Gear/Shotguns/Jakobs/Garcia/Garcia_Full_Auto.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Grimm/Gear/Garcia_Full_Auto.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/Grimm/Gear/Shotguns/Jakobs/Garcia">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Grimm/Gear">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
