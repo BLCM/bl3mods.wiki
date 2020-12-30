@@ -87,6 +87,7 @@
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
+- <a href="Remove%20Mayhem%20gear%20Bonuses">Remove Mayhem gear Bonuses</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>
 - <a href="Single-Element%20Maliwan">Single-Element Maliwan</a>
