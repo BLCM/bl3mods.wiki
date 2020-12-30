@@ -1,4 +1,4 @@
-# Remove Mayhem gear Bonuses
+# Remove Mayhem Gear Bonuses
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 

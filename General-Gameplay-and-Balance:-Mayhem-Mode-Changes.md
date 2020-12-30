@@ -12,5 +12,5 @@
 - <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Remove%20Mayhem%20gear%20Bonuses">Remove Mayhem gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Slayer%20Modifier%20Booster%20Change">Slayer Modifier Booster Change</a>, by <a href="Apocalyptech">Apocalyptech</a>
