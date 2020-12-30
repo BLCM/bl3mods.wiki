@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 23, 2020
+**Last Updated:** December 30, 2020
 
-**Most Recent Version:** 1.2.1
+**Most Recent Version:** 1.2.2
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -76,6 +76,11 @@ added into the loot pool properly.
 
 
 ## Changelog
+
+**v1.2.2** - Dec 30, 2020
+* Decreased drop probability of the DLC5-added (not not legitimately-acquireable)
+"Mysterious Amulet", since some investigation showed that it doesn't seem to
+actually have any in-game effects yet.
 
 **v1.2.1** - Nov 23, 2020
 * Updated with Provocateur COM mod compatibility
