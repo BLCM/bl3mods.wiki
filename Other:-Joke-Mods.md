@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
@@ -12,3 +11,4 @@
 - <a href="Sizemod%3A%20NPC%20Huge-lands%20%283.0x%29">Sizemod: NPC Huge-lands (3.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Smol-lands%20%280.7x%29">Sizemod: NPC Smol-lands (0.7x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Tiny-lands%20%280.4x%29">Sizemod: NPC Tiny-lands (0.4x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -12,3 +11,4 @@
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

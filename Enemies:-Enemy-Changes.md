@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -16,3 +15,4 @@
 - <a href="Sizemod%3A%20NPC%20Huge-lands%20%283.0x%29">Sizemod: NPC Huge-lands (3.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Smol-lands%20%280.7x%29">Sizemod: NPC Smol-lands (0.7x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Tiny-lands%20%280.4x%29">Sizemod: NPC Tiny-lands (0.4x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

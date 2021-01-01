@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -29,3 +28,4 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

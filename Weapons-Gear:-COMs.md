@@ -2,8 +2,8 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="World%20Drop%20Designer%27s%20Cut%20COMs">World Drop Designer&#x27;s Cut COMs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

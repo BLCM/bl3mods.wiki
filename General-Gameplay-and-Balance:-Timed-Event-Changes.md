@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -13,3 +12,4 @@
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Normal">Main Menu: Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

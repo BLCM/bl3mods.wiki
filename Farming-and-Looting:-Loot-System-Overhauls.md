@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -22,3 +21,4 @@
 - <a href="Manufacturer%20Lock%3A%20Torgue">Manufacturer Lock: Torgue</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Manufacturer%20Lock%3A%20Vladof">Manufacturer Lock: Vladof</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

@@ -2,8 +2,8 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mission%20Reward%20Randomizer">Mission Reward Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Trials%20Dependencies">No Trials Dependencies</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sisterly%20Love%3A%20More%20Money">Sisterly Love: More Money</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

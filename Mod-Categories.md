@@ -19,6 +19,7 @@ The current list of valid categories you can put into your mod headers follows:
 | `economy` | General Gameplay and Balance: Economy Changes
 | `event` | General Gameplay and Balance: Timed Event Changes
 | `gameplay` | General Gameplay and Balance: Other Gameplay Changes
+| `randomizer` | General Gameplay and Balance: Randomizers
 | `char-overhaul` | Characters and Skills: Full Character Overhauls
 | `skill-system` | Characters and Skills: Skill System Changes
 | `char-beastmaster` | Characters and Skills: Beastmaster Changes

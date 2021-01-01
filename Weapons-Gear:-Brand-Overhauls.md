@@ -2,8 +2,8 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Single-Element%20Maliwan">Single-Element Maliwan</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
+

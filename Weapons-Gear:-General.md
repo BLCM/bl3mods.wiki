@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Gear%20Randomizer%3A%20Artifacts">Gear Randomizer: Artifacts</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Class%20Mods">Gear Randomizer: Class Mods</a>, by <a href="SSpyR">SSpyR</a>
@@ -21,3 +20,4 @@
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Weapon%20Scale">Weapon Scale</a>, by <a href="Grimm">Grimm</a>
+
