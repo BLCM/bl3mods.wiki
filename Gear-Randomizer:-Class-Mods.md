@@ -2,9 +2,9 @@
 
 **Author:** <a href="SSpyR">SSpyR</a>
 
-**Last Updated:** December 28, 2020
+**Last Updated:** January 01, 2021
 
-**In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>
+**In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
