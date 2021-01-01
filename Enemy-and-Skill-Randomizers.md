@@ -1,7 +1,7 @@
 # BL3 Randomizer
 
 Inside the ModCabinet, you can find different [[gear randomizers|General Gameplay and Balance: Randomizers]]
-to play with (these are split up by item slot type: [[Weapons|Gear Randomizer: Weapons],
+to play with (these are split up by item slot type: [[Weapons|Gear Randomizer: Weapons]],
 [[Shields|Gear Randomizer: Shields]], [[Grenades|Gear Randomizer: Grenades]],
 [[Artifacts|Gear Randomizer: Artifacts]], and [[Class Mods|Gear Randomizer: Class Mods]]).
 If you are looking for the Enemy and Skill Randomizer mods then those are not
