@@ -16,4 +16,5 @@
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
