@@ -4,6 +4,7 @@
 
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
