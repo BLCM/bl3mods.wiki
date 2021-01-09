@@ -2,7 +2,7 @@
 
 **Author:** <a href="niol">niol</a>
 
-**Last Updated:** January 06, 2021
+**Last Updated:** January 09, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/niol/SuperballBuff.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/niol/Superball%20Buff/SuperballBuff.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/niol">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/niol/Superball%20Buff">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -36,7 +36,7 @@
 
 This is a small mod that buffs the Superball to a mid tier item with a 40% damage increase and being fully automatic
 
-[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/niol/README.md)
+[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/niol/Superball%20Buff/README.md)
 
 ## Description (from inside mod)
 
