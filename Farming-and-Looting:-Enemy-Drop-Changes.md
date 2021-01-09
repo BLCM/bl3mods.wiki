@@ -15,6 +15,7 @@
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
 - <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
