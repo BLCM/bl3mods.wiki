@@ -15,7 +15,10 @@ Categories:
   - <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 - Characters and Skills
   - <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
+  - <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
   - <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>
+  - <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>
+  - <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>
 - Weapons/Gear
   - <a href="Weapons%20Gear%3A%20General">General</a>
   - <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>

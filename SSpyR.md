@@ -3,6 +3,7 @@
 [(Go directly to SSpyR's BL3 Mods Github mod directory)](https://github.com/BLCM/bl3mods/tree/master//SSpyR)
 
 
+- <a href="%22Fixing%22%20Commitment%20and%20Phalanx%20Stacking">&quot;Fixing&quot; Commitment and Phalanx Stacking</a>
 - <a href="Buff%20for%20DNA">Buff for DNA</a>
 - <a href="Buff%20for%20Webslinger">Buff for Webslinger</a>
 - <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>
