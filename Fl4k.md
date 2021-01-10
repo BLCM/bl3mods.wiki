@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** December 28, 2020
+**Last Updated:** January 10, 2021
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
 
@@ -32,6 +32,8 @@
 
 ## Description (from inside mod)
 
+    Find the entire details here :
+    https://www.nexusmods.com/borderlands3/mods/248
     My own version of Fl4k.
     Includes :
     Skill balancing and skill changes.
