@@ -2,9 +2,9 @@
 
 **Author:** <a href="Litch">Litch</a>
 
-**Last Updated:** January 09, 2021
+**Last Updated:** January 11, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 2.0.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
@@ -37,5 +37,7 @@
     Essentially adds Artifacts to drop from Slaughterstar 3000
     from any enemy, also increases drop chance for them to drop
     
-    Currently this is version 1, it will only drop base game Artifacts
-    i am looking into getting dlc ones too, but that will wait for version 2
+    Version 2 update: DLC Artifacts added to lootpool
+    in the next update i will be tweaking the drop rates
+    If you have any conflict issues with other mods please
+    message me on discord - Litch - i am on shadowevils server
