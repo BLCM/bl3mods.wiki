@@ -8,7 +8,9 @@
 - [[Wiki Status]]
 
 **Borderlands 3 Mods**
+- <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 - General Gameplay and Balance
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Arms%20Race%20Changes">Arms Race Changes</a>
@@ -27,8 +29,10 @@
   - <a href="Weapons%20Gear%3A%20General">General</a>
   - <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>
   - <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
+  - <a href="Weapons%20Gear%3A%20Packs">Packs</a>
   - <a href="Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
   - <a href="Weapons%20Gear%3A%20Pistols">Pistols</a>
+  - <a href="Weapons%20Gear%3A%20Heavy%20Weapons">Heavy Weapons</a>
   - <a href="Weapons%20Gear%3A%20Shotguns">Shotguns</a>
   - <a href="Weapons%20Gear%3A%20SMGs">SMGs</a>
   - <a href="Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
@@ -40,6 +44,7 @@
   - <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
   - <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
   - <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+  - <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
   - <a href="Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
 - Enemies
   - <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>

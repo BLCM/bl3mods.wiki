@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **January 12, 2021 07:45 PM +0000 (UTC)**
+this site was: **January 12, 2021 07:55 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -16,4 +16,12 @@ in the `#bl-modding` channel.
 # Errors
 
 
-No errors were encountered while generating the wiki.
+- WARNING: Unknown key in "huge overhaul that includes in `B3&2_RescaledMayhem.bl3hotfix`
+- WARNING: Unknown key in "qol stuff in `B3&2_RescaledMayhem.bl3hotfix`
+- WARNING: Unknown key in "changes in this version only in `B3&2_RescaledMayhem.bl3hotfix`
+- WARNING: Unknown key in "huge overhaul that includes in `B3&2_NoMayhem.bl3hotfix`
+- WARNING: Unknown key in "qol stuff in `B3&2_NoMayhem.bl3hotfix`
+- WARNING: Unknown key in "changes in this version only in `B3&2_NoMayhem.bl3hotfix`
+- WARNING: Unknown key in "huge overhaul that includes in `B3&2_RescaledMayhem_LessWorldDrop.bl3hotfix`
+- WARNING: Unknown key in "qol stuff in `B3&2_RescaledMayhem_LessWorldDrop.bl3hotfix`
+- WARNING: Unknown key in "changes in this version only in `B3&2_RescaledMayhem_LessWorldDrop.bl3hotfix`

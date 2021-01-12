@@ -3,6 +3,9 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
+- <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
+- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20%22Lootsplosion%22%20Modifier">Disable &quot;Lootsplosion&quot; Modifier</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20%22Rogue%20Lite%22%20Modifier">Disable &quot;Rogue Lite&quot; Modifier</a>, by <a href="Apocalyptech">Apocalyptech</a>

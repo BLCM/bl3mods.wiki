@@ -3,6 +3,9 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
+- <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
+- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
