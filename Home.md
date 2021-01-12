@@ -12,7 +12,6 @@ starting point.
 
 # Mod Categories
 - General Gameplay and Balance
-  - <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Arms%20Race%20Changes">Arms Race Changes</a>

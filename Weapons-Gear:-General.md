@@ -19,5 +19,4 @@
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Weapon%20Scale">Weapon Scale</a>, by <a href="Grimm">Grimm</a>
 
