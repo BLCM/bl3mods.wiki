@@ -10,11 +10,11 @@
 
 **Other mods with the same name:**
 
+- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by Grimm
+
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_WithModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_WithModifiers.bl3hotfix)</a>, by Grimm
 
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_NoModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_NoModifiers.bl3hotfix)</a>, by Grimm
-
-- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by Grimm
 
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by Grimm
 
@@ -59,4 +59,8 @@
 
 ## Changelog
 
-This is a global balance and QoL mod, that has multiple versions that should please everyone.
+This mod is not compatible with Early Bloomer, since it already does the same thing. Running it will make anoints drop in your game even if they are removed with this mod.
+
+It is not compatible with any mod that changes the damage of guns and grenades.
+
+It is compatible however with mods that change the global scaling (like BL2 Scaling).
