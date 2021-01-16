@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** January 12, 2021
+**Last Updated:** January 16, 2021
 
 **In Categories:** <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>, <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>, <a href="Weapons%20Gear%3A%20Heavy%20Weapons">Heavy Weapons</a>, <a href="Weapons%20Gear%3A%20Packs">Packs</a>, <a href="Weapons%20Gear%3A%20Pistols">Pistols</a>, <a href="Weapons%20Gear%3A%20Shotguns">Shotguns</a>, <a href="Weapons%20Gear%3A%20SMGs">SMGs</a>, <a href="Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -10,11 +10,11 @@
 
 **Other mods with the same name:**
 
+- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by Grimm
+
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_WithModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_WithModifiers.bl3hotfix)</a>, by Grimm
 
 - <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by Grimm
-
-- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by Grimm
 
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_NoModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_NoModifiers.bl3hotfix)</a>, by Grimm
 
