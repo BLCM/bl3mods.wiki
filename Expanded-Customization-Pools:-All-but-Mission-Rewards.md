@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 10, 2020
+**Last Updated:** January 21, 2021
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -87,6 +87,10 @@ dropping from their vanilla pool.
 
 
 ## Changelog
+
+**v1.3.0** - Jan 21, 2021
+* Updated with new cosmetics added in the 2021-01-21 update (includes Broken
+Hearts 2021 cosmetics, plus some other future cosmetics)
 
 **v1.2.0** - Nov 10, 2020
 * Updated for DLC5 (Designer's Cut) Cosmetics
