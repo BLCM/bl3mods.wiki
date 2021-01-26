@@ -12,4 +12,5 @@
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Normal">Main Menu: Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Supercharged-Crystals%20Event%20Enabler">Supercharged-Crystals Event Enabler</a>, by <a href="SSpyR">SSpyR</a>
 
