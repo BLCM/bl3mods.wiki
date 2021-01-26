@@ -11,5 +11,6 @@
 - <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Scaling">No Scaling</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="NVHM%20GameStage%20Follows%20Player%20Level">NVHM GameStage Follows Player Level</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
