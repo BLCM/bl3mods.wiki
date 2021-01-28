@@ -21,3 +21,4 @@
 - <a href="No%20Anoint%20Balance%20Pass">No Anoint Balance Pass</a>
 - <a href="Supercharged-Crystals%20Event%20Enabler">Supercharged-Crystals Event Enabler</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>
+- <a href="Zane%20Anarchy">Zane Anarchy</a>
