@@ -16,6 +16,7 @@
 - <a href="God%20Clone">God Clone</a>
 - <a href="God%20Skag">God Skag</a>
 - <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>
+- <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>
 - <a href="Legendaries%20No%20World%20Drop">Legendaries No World Drop</a>
 - <a href="Mayhem%202%20No%20Modifiers">Mayhem 2 No Modifiers</a>
 - <a href="No%20Anoint%20Balance%20Pass">No Anoint Balance Pass</a>
