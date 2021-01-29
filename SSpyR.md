@@ -6,6 +6,7 @@
 - <a href="%22Fixing%22%20Commitment%20and%20Phalanx%20Stacking">&quot;Fixing&quot; Commitment and Phalanx Stacking</a>
 - <a href="Buff%20for%20DNA">Buff for DNA</a>
 - <a href="Buff%20for%20Webslinger">Buff for Webslinger</a>
+- <a href="Clear%20Skies%20Event%20Enabler">Clear Skies Event Enabler</a>
 - <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>
 - <a href="Gear%20Randomizer%3A%20Artifacts">Gear Randomizer: Artifacts</a>
 - <a href="Gear%20Randomizer%3A%20Class%20Mods">Gear Randomizer: Class Mods</a>
