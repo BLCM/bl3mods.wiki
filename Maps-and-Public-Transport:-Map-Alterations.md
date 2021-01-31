@@ -6,4 +6,5 @@
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Less%20Punishing%20Guardian%20Takedown%20Platforming">Less Punishing Guardian Takedown Platforming</a>, by <a href="DexManly">DexManly</a>
+- <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
 
