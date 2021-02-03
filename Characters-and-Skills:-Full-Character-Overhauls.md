@@ -3,4 +3,5 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Fl4k">Fl4k</a>, by <a href="Grimm">Grimm</a>
+- <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
 
