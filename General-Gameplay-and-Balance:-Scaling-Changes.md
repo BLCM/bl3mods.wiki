@@ -14,4 +14,5 @@
 - <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="No%20Scaling">No Scaling</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="NVHM%20GameStage%20Follows%20Player%20Level">NVHM GameStage Follows Player Level</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
 
