@@ -11,6 +11,7 @@
 - <a href="Guaranteed%20Ghosts">Guaranteed Ghosts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Big-lands%20%282.0x%29">Sizemod: NPC Big-lands (2.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Giant-lands%20%285.0x%29">Sizemod: NPC Giant-lands (5.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>

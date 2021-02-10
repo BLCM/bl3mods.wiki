@@ -21,5 +21,6 @@
 - <a href="Manufacturer%20Lock%3A%20Torgue">Manufacturer Lock: Torgue</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Manufacturer%20Lock%3A%20Vladof">Manufacturer Lock: Vladof</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
