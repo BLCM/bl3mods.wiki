@@ -9,7 +9,6 @@
 - <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Fixed%20Weapon%20Cards">Fixed Weapon Cards</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>

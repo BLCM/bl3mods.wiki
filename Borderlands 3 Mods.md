@@ -49,8 +49,10 @@ Categories:
   - <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 - Audio and Visual
   - <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
+  - <a href="Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 - Quality of Life
   - <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+  - <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 - Other
   - <a href="Other%3A%20Bugfixes">Bugfixes</a>
   - <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>

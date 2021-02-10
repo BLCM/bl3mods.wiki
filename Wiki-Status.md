@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **February 10, 2021 07:25 PM +0000 (UTC)**
+this site was: **February 10, 2021 07:45 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -32,5 +32,3 @@ in the `#bl-modding` channel.
 - WARNING: Unknown key in "huge overhaul that includes in `B3&2_RescaledMayhem_LessWorldDrop.bl3hotfix`
 - WARNING: Unknown key in "qol stuff in `B3&2_RescaledMayhem_LessWorldDrop.bl3hotfix`
 - WARNING: Unknown key in "changes in this version only in `B3&2_RescaledMayhem_LessWorldDrop.bl3hotfix`
-- WARNING: Invalid category "gear" in `Fixed Weapon Cards.bl3hotfix`
-- WARNING: Invalid category "anointed" in `Fixed Weapon Cards.bl3hotfix`
