@@ -4,3 +4,4 @@
 
 
 - <a href="Less%20Guaranteed%20Gun%20Accessoires">Less Guaranteed Gun Accessoires</a>
+- <a href="Unlock%20Part%20Restrictions%20on%20Uniques%20and%20Legendaries">Unlock Part Restrictions on Uniques and Legendaries</a>
