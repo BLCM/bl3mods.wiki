@@ -2,9 +2,9 @@
 
 **Author:** <a href="Elektrohund">Elektrohund</a>
 
-**Last Updated:** February 14, 2021
+**Last Updated:** February 15, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
 
@@ -35,3 +35,5 @@
     Makes the HUD 25% smaller to compensate for the broken in-game slider
     Also hides reload reminder and the XP bar (including the Guardian Rank / Skill Point notification)
     Modify the values at the end of each row to change the size on your own leasure
+    
+    Character
