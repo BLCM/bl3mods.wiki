@@ -34,7 +34,7 @@
 
 ## README
 
-    Mods by ZetaDaemon
+    Transforms the Soleki Protocol sniper into a recreation of the Orion from BL1. Has increased stats over the Soleki to make it a stronger weapon, also now drops from Tumorhead in Lectra City on Promethea.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/ZetaDaemon/readme)
 
