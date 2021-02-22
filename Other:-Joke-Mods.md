@@ -6,6 +6,7 @@
 - <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Sizemod%3A%20NPC%20Big-lands%20%282.0x%29">Sizemod: NPC Big-lands (2.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Giant-lands%20%285.0x%29">Sizemod: NPC Giant-lands (5.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Huge-lands%20%283.0x%29">Sizemod: NPC Huge-lands (3.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
