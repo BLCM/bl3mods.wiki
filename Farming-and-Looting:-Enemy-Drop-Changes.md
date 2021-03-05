@@ -4,6 +4,7 @@
 
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Chubby%20Mayhem">Chubby Mayhem</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant">Customization Drop Rate: Constant</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Frequent">Customization Drop Rate: Frequent</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Improved">Customization Drop Rate: Improved</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -18,6 +19,7 @@
 - <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
 - <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

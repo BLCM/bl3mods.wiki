@@ -22,5 +22,6 @@
 - <a href="Manufacturer%20Lock%3A%20Vladof">Manufacturer Lock: Vladof</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
+- <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
