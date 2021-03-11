@@ -67,6 +67,7 @@
 - <a href="Manufacturer%20Lock%3A%20Vladof">Manufacturer Lock: Vladof</a>
 - <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>
+- <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>
 - <a href="Mission%20Reward%20Randomizer">Mission Reward Randomizer</a>
 - <a href="Modtest%20Char%20Setup%20%28at%20beginning%20of%20the%20game%29">Modtest Char Setup (at beginning of the game)</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>
