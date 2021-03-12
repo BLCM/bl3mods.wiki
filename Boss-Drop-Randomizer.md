@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** January 01, 2021
+**Last Updated:** March 11, 2021
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.2.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 
@@ -53,6 +53,11 @@ well (this is identical to some functionality included in DLC Loot De-Emphasizer
 There's no problems with using both of those mods at the same time; just a bit
 of duplication between then.
 
+**Mod Compatibility Info:**
+
+If you use this mod along with Better Loot, make sure that this mod appears *after*
+Better Loot in your mod list.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/boss_drop_randomizer/README.md)
 
 ## Description (from inside mod)
@@ -71,6 +76,10 @@ of duplication between then.
 
 
 ## Changelog
+
+**v1.2.1** - Mar 11, 2021
+* Updated with loot changes for today's hotfixes, namely to randomize Aurelia's
+new grenade drop, and "Loot" enemies' new heavy weapon drop.
 
 **v1.2.0** - Nov 12, 2020
 * Updated for DLC5 (Designer's Cut)
