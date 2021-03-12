@@ -77,6 +77,7 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>
 - <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>
+- <a href="No%20Panting">No Panting</a>
 - <a href="No%20Projected%20Shields">No Projected Shields</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>
 - <a href="No%20Slam-based%20Artifacts">No Slam-based Artifacts</a>

@@ -14,6 +14,7 @@
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Guardian%20Skill%20Point%20Notification%20or%20XP%20bar">No Guardian/Skill Point Notification or XP bar</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="No%20Panting">No Panting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
