@@ -2,9 +2,9 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** March 04, 2021
+**Last Updated:** March 11, 2021
 
-**Most Recent Version:** 1.3.0
+**Most Recent Version:** 1.4.0
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
@@ -47,7 +47,20 @@ stronger, and drop a lot more loot. Bosses tend to drop a lot of their
 dedicated loot pool making the long fight worthwhile as you can pick
 up the annoint you were looking for.
 
-Balance help is appreciated.
+Tougher Bosses include:
+* Graveward
+* Ruiner
+* Troy
+* Tyreen
+* Captain Traunt
+* General Traunt
+* Rampager
+* Power Rangers
+* Trail bosses
+* etc.
+
+Balance help is appreciated. The underlying philosophy is that a big
+spongey raid boss fight makes you deserving of dedicated drops.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/raid/README.md)
 
@@ -65,64 +78,36 @@ Balance help is appreciated.
     
     Balance help is appreciated
     
-    [X] Graveward Buffed in Health
-    [X] Graveward Buffed in Damage
-    [X] Graveward Buffed in Drops
-    
-    [X] Eista Buffed in Health
-    [X] Eista Buffed in Damage
-    [X] Eista Buffed in Drops
+    TODOS:
+    [X] Captain Traunt Drops
+    [X] Demoskagon Drops
+    [X] Urist McEnforcer
+    [X] One punch drops?
+    [X] Trufflemunch drops
+    [X] Lavender Crawly seemed broken?
+    [X] Multiplayer demoskagon weird
+    [X] add kratch
+    [X] Beans?
+    [X] Buff Chupab
+    [-] Trials?
+    [X] Rax
+    [X] Max
+    [X] El Dragon
+    [X] Power Rangers
+    [X] Psycho Billies
+    [ ] Arbalest wasn't buffed :(
+    [-] Sera of whatever isn't dropping mad loot?
+    [-] Katagawa Ball
+    [ ] Too strong militant near one punch
     [ ] Eista spawns loot in a meaningful way
     
-    [X] Petunia in Health
-    [X] Petunia Buffed in Damage
-    [X] Petunia Buffed in Drops
-    
-    [X] Dandelion in Health
-    [X] Dandelion Buffed in Damage
-    [#] Dandelion Buffed in Drops
-    
-    [X] Jackbot in Health
-    [#] Balance Jack
-    [X] Jackbot Buffed in Damage
-    [X] Jackbot Buffed in Drops
-    
-    [X] Jackbot in Health
-    [X] Jackbot Buffed in Damage
-    [X] Jackbot Buffed in Drops
-    
-    [X] Xam and Tam in Health
-    [X] Xam and Tam Buffed in Damage
-    [X] Xam and Tam Buffed in Drops
-    
-    [X] Convert Bloodsun Canyon bosses
-    
-    [X] Minosaur Health
-    [X] Minosaur Damage
-    [X] Minosaur Drops
-    
-    [X] Jerrick Logan Health
-    [X] Jerrick Logan Damage
-    [X] Jerrick Logan Drops
-    
-    [X] Caber Dowd Health
-    [X] Caber Dowd Damage
-    [X] Caber Dowd Drops
-    
-    [X] Ruiner Health
-    
-    [ ] Fix Shiv Loot Pool (investigate)
-    
-    [ ] Roaddog
-    
-    [ ] Demoskagons
-    
-    [ ] Dumptrump loot
-    
-    [ ] Buff Eista just a little
+    This stuff is all bespoke stolen code ##################
 
 
 ## Changelog
+
+**v1.4.0** - 2021-03-12
+* More automation, more bosses, better control of loot by style
 
 **v1.3.0** - 2021-03-04
 * First versioned release
