@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Atlas%20HQ%20Courtyard%20Shortcut">Atlas HQ Courtyard Shortcut</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>

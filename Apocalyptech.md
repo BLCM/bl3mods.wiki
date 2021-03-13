@@ -10,6 +10,7 @@
 - <a href="Alternate%20Scaling%3A%20TPS">Alternate Scaling: TPS</a>
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>
+- <a href="Atlas%20HQ%20Courtyard%20Shortcut">Atlas HQ Courtyard Shortcut</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>
 - <a href="Better%20Slots">Better Slots</a>
