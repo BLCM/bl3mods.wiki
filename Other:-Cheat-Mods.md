@@ -20,6 +20,7 @@
 - <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Health%20Gate%20Remover">Health Gate Remover</a>, by <a href="Lonemasterino">Lonemasterino</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
