@@ -11,6 +11,9 @@
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>
 - <a href="Atlas%20HQ%20Courtyard%20Shortcut">Atlas HQ Courtyard Shortcut</a>
+- <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>
+- <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>
+- <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>
 - <a href="Better%20Slots">Better Slots</a>
