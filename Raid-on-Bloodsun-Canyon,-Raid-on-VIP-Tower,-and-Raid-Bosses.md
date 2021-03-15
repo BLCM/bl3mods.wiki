@@ -2,7 +2,7 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** March 11, 2021
+**Last Updated:** March 15, 2021
 
 **Most Recent Version:** 1.4.0
 
@@ -56,7 +56,7 @@ Tougher Bosses include:
 * General Traunt
 * Rampager
 * Power Rangers
-* Trail bosses
+* Trial bosses
 * etc.
 
 Balance help is appreciated. The underlying philosophy is that a big
@@ -89,15 +89,20 @@ spongey raid boss fight makes you deserving of dedicated drops.
     [X] add kratch
     [X] Beans?
     [X] Buff Chupab
-    [-] Trials?
+    [X] Trials?
     [X] Rax
     [X] Max
     [X] El Dragon
     [X] Power Rangers
     [X] Psycho Billies
-    [ ] Arbalest wasn't buffed :(
-    [-] Sera of whatever isn't dropping mad loot?
-    [-] Katagawa Ball
+    [X] Sera of whatever isn't dropping loot?
+    [X] Katagawa Ball
+    [X] Arbalist weak
+    [X] Chupa drops too much
+    [X] Demoskagon drops too much
+    [X] Test Trials again
+    [X] Test Traunt again
+    [ ] Heckle?
     [ ] Too strong militant near one punch
     [ ] Eista spawns loot in a meaningful way
     
@@ -105,6 +110,9 @@ spongey raid boss fight makes you deserving of dedicated drops.
 
 
 ## Changelog
+
+**v1.4.1** - 2021-03-15
+* Minor bug fix
 
 **v1.4.0** - 2021-03-12
 * More automation, more bosses, better control of loot by style
