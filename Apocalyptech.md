@@ -32,6 +32,7 @@
 - <a href="Disable%20%22Rogue%20Lite%22%20Modifier">Disable &quot;Rogue Lite&quot; Modifier</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>
+- <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>
