@@ -6,4 +6,5 @@
 - <a href="Bekah%20Buff">Bekah Buff</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>
 - <a href="More%20Max%20Ammo">More Max Ammo</a>
+- <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>
 - <a href="Soleki%20Orion">Soleki Orion</a>
