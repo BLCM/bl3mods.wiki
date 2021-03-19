@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Last Updated:** March 19, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
@@ -41,6 +41,10 @@ to Iron Bear and FL4K's pets.  There are two variants:
 which to play the game.  Still rather cheaty, but not ridiculuous.
 * **Extreme** - This is what I use while testing mods.  Not really
 intended for actual play.
+* **Normal** - This sets the movement speeds back to their normal
+values.  This could be useful if you want to revert a previously-
+applied movement speed mod without having to quit the game entirely.
+Probably only of interest to mod authors under specific circumstances.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/gameplay_changes/movement_speed_cheats/README.md)
 
@@ -57,6 +61,9 @@ intended for actual play.
 
 
 ## Changelog
+
+**v1.0.1** - Mar 19, 2021
+* Added a "normal" option
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release

@@ -105,6 +105,7 @@
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Extreme%20Improvements">Movement Speed Cheats - Extreme Improvements</a>
+- <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>
 - <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>
