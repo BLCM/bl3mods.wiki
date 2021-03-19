@@ -12,9 +12,9 @@
 
 - <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by Grimm
 
-- <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_NoModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_NoModifiers.bl3hotfix)</a>, by Grimm
-
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by Grimm
+
+- <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_NoModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_NoModifiers.bl3hotfix)</a>, by Grimm
 
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_WithModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_WithModifiers.bl3hotfix)</a>, by Grimm
 

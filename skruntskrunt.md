@@ -3,5 +3,7 @@
 [(Go directly to skruntskrunt's BL3 Mods Github mod directory)](https://github.com/BLCM/bl3mods/tree/master//skruntskrunt)
 
 
+- <a href="3000%20Boss%20Rush%20slaughter%3A%20Billy%20and%20the%20Clone-a-saurus">3000 Boss Rush slaughter: Billy and the Clone-a-saurus</a>
+- <a href="3000%20Boss%20Rush%20slaughter%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">3000 Boss Rush slaughter: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>
 - <a href="Chubby%20Mayhem">Chubby Mayhem</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>
