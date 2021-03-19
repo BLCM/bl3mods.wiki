@@ -29,6 +29,7 @@
 - <a href="More%20Max%20Ammo">More Max Ammo</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Extreme%20Improvements">Movement Speed Cheats - Extreme Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
