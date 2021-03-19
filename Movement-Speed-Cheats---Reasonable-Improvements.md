@@ -4,7 +4,7 @@
 
 **Last Updated:** March 19, 2021
 
-**Most Recent Version:** 1.0.1
+**Most Recent Version:** 1.0.2
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
@@ -61,6 +61,9 @@ Probably only of interest to mod authors under specific circumstances.
 
 
 ## Changelog
+
+**v1.0.2** - Mar 19, 2021
+* Added FL4K's Pet Loaders, from DLC5 (Designer's Cut)
 
 **v1.0.1** - Mar 19, 2021
 * Added a "normal" option
