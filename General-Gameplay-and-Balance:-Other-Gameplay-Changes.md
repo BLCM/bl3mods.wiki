@@ -2,10 +2,10 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="3000%20Boss%20Rush%20slaughter%3A%20Billy%20and%20the%20Clone-a-saurus">3000 Boss Rush slaughter: Billy and the Clone-a-saurus</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="3000%20Boss%20Rush%20slaughter%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">3000 Boss Rush slaughter: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="3000%20hyperion%20slaughter">3000 hyperion slaughter</a>, by <a href="altef-4">altef-4</a>
 - <a href="3000%20mobs%20count%20scale%20%20%20spawn%20randomizer">3000 mobs count scale / spawn randomizer</a>, by <a href="altef-4">altef-4</a>
+- <a href="Boss%20Rush%20Slaughter%203000%3A%20Billy%20and%20the%20Clone-a-saurus">Boss Rush Slaughter 3000: Billy and the Clone-a-saurus</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
