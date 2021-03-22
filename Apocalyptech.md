@@ -136,6 +136,7 @@
 - <a href="Stronger%20Snipers">Stronger Snipers</a>
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>
+- <a href="Testing%20Enemy%20Spawns">Testing Enemy Spawns</a>
 - <a href="Testing%20Loot%20Drops">Testing Loot Drops</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>
