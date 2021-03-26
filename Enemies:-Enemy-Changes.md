@@ -13,6 +13,7 @@
 - <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
+- <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Big-lands%20%282.0x%29">Sizemod: NPC Big-lands (2.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
