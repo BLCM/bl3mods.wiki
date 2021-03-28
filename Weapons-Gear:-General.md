@@ -7,6 +7,7 @@
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
+- <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Gear%20Randomizer%3A%20Artifacts">Gear Randomizer: Artifacts</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Class%20Mods">Gear Randomizer: Class Mods</a>, by <a href="SSpyR">SSpyR</a>
