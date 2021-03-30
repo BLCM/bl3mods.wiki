@@ -2,9 +2,9 @@
 
 **Author:** <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 
-**Last Updated:** March 28, 2021
+**Last Updated:** March 30, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
@@ -35,3 +35,4 @@
 ## Description (from inside mod)
 
     Makes slides 2.5x faster, to match a max level Snowdrift Artifact's slide speed. Infinite Slide mod is recommended.
+    BE CAREFUL! This also affects forced slides, so YOU WILL DIE to Graveward's forced slide if you're not ready for it!

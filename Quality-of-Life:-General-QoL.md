@@ -18,6 +18,7 @@
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="No%20DOT%20Screams">No DOT Screams</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="No%20Guardian%20Skill%20Point%20Notification%20or%20XP%20bar">No Guardian/Skill Point Notification or XP bar</a>, by <a href="Elektrohund">Elektrohund</a>
 - <a href="No%20Panting">No Panting</a>, by <a href="Apocalyptech">Apocalyptech</a>
