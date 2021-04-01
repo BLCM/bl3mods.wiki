@@ -21,5 +21,6 @@
 - <a href="Sizemod%3A%20NPC%20Huge-lands%20%283.0x%29">Sizemod: NPC Huge-lands (3.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Smol-lands%20%280.7x%29">Sizemod: NPC Smol-lands (0.7x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Tiny-lands%20%280.4x%29">Sizemod: NPC Tiny-lands (0.4x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Varkid%20Evolve%20Chance%20Increase">Varkid Evolve Chance Increase</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 

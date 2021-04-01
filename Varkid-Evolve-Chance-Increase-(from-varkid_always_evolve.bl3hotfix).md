@@ -2,7 +2,7 @@
 
 **Author:** <a href="TheGigaMaster">TheGigaMaster</a>
 
-**Last Updated:** March 28, 2021
+**Last Updated:** April 01, 2021
 
 **Most Recent Version:** 0.5.0
 
@@ -10,12 +10,17 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
+**Other mods with the same name:**
+
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by TheGigaMaster
+
+
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/TheGigaMaster/Varkid%20Evolution%20Increase/varkid_evolution_increase.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/TheGigaMaster/Varkid%20Evolution%20Increase/varkid_always_evolve.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -40,16 +45,19 @@
 
 ## Description (from inside mod)
 
-    Changes Varkid evolution chances drastically.
-    Normal mode is about a 50% increase, and TVHM ~doubled.
-    This is my first mod, so any feedback is appreciated!
-    
-    Read the whole README on GitHub for all the information (there's a lot there!)
-    
-    Screenshot: https://i.imgur.com/Mpy9jYk.jpg
-    Screenshot: https://i.imgur.com/pGL5rqt.jpeg
+    Makes it so varkids will always end up at superbadass atage
     
     Evolution Change Increase
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/Mpy9jYk.jpg)](https://i.imgur.com/Mpy9jYk.jpg)
+
+
+[![screenshot](https://i.imgur.com/pGL5rqt.jpeg)](https://i.imgur.com/pGL5rqt.jpeg)
+
 
 
 ## Changelog
