@@ -56,6 +56,9 @@ Thank you to the true hero: altef_4. His careful modding to produce
 the Hyperion slaughter star 3000 allowed me to spend very little time
 changing his mod.
 
+You'll know the mod is loaded if the mission description of the
+Slaughterstar 3000 mentions Billie.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/boss-rush-slaughter/README.md)
 
 ## Description (from inside mod)
@@ -71,6 +74,16 @@ changing his mod.
 
 
 ## Changelog
+
+**v0.9.3** - 2021-03-21
+* Remove balconey spawns (reduces mission blocking bugs)
+* Add a description of the mod in the mission text
+* Reduce the total number of mobs to to avoid sound bugs (too many unique mobs, sound skips)
+* Toughen Mobs randomly (25% get buffed)
+* Add lots more variety of mobs
+
+**v0.9.2** - 2021-03-28
+* Some bug fixes and added a mission description.
 
 **v0.9.1** - 2021-03-22
 * Bug fixing and adding the ability to better control mob deployment via json definition files.
