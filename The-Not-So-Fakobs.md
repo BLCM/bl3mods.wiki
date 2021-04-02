@@ -2,7 +2,7 @@
 
 **Author:** <a href="TheGigaMaster">TheGigaMaster</a>
 
-**Last Updated:** April 01, 2021
+**Last Updated:** April 02, 2021
 
 **Most Recent Version:** 0.5.0
 
