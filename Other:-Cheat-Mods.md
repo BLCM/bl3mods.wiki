@@ -33,6 +33,9 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Slide%20Jumper">Slide Jumper</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>

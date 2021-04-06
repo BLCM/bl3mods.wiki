@@ -7,4 +7,7 @@
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>
 - <a href="More%20Max%20Ammo">More Max Ammo</a>
 - <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>
+- <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>
+- <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>
+- <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>
 - <a href="Soleki%20Orion">Soleki Orion</a>
