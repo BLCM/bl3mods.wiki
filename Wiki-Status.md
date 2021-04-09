@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **April 08, 2021 05:25 PM +0000 (UTC)**
+this site was: **April 09, 2021 04:15 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -19,7 +19,6 @@ in the `#bl-modding` channel.
 - WARNING: Unknown key in "based-on in `chubby.bl3hotfix`
 - WARNING: Unknown key in "* the raid on bloodsun canyon in `raid.bl3hotfix`
 - WARNING: Invalid category "gear-shotguns" in `OneOrphan.bl3hotfix`
-- WARNING: Invalid category "gear-shotguns" in `FullAutoAnarchy.bl3hotfix`
 - WARNING: Invalid category "gear-changes" in `Borderlands_3_Redux.bl3hotfix`
 - WARNING: Unknown key in "huge overhaul that includes in `B3&2_VanillaMayhem_WithModifiers.bl3hotfix`
 - WARNING: Unknown key in "qol stuff in `B3&2_VanillaMayhem_WithModifiers.bl3hotfix`
