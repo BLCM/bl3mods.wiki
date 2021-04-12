@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** December 30, 2020
+**Last Updated:** April 11, 2021
 
-**Most Recent Version:** 1.2.2
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -51,6 +51,7 @@ all items from:
 * DLC3 (Bounty of Blood)
 * DLC4 (Psycho Krieg and the Fantastic Fustercluck)
 * DLC5 (Designer's Cut)
+* DLC6 (Director's Cut) and Vault Card #1
 
 This mod is more or less intended to be used with something like Better Loot,
 though players in Mayhem 10 who get lots of legendary drops from there will
@@ -76,6 +77,9 @@ added into the loot pool properly.
 
 
 ## Changelog
+
+**v1.3.0** - Apr 11, 2021
+* Added DLC6 (Director's Cut) and Vault Card #1 items
 
 **v1.2.2** - Dec 30, 2020
 * Decreased drop probability of the DLC5-added (not not legitimately-acquireable)

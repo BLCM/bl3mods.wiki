@@ -8,6 +8,7 @@
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%2C%20Earl%27s%20Shop%2C%20and%20Vault%20Cards">Expanded Customization Pools: All but Mission Rewards, Earl&#x27;s Shop, and Vault Cards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Legendaries%20No%20World%20Drop">Legendaries No World Drop</a>, by <a href="SSpyR">SSpyR</a>

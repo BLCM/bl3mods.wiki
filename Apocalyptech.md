@@ -64,6 +64,7 @@
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%2C%20Earl%27s%20Shop%2C%20and%20Vault%20Cards">Expanded Customization Pools: All but Mission Rewards, Earl&#x27;s Shop, and Vault Cards</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>
