@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** January 10, 2021
+**Last Updated:** April 12, 2021
 
-**Most Recent Version:** 1.1.1
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Weapons%20Gear%3A%20COMs">COMs</a>
 
@@ -61,6 +61,10 @@ World Drop Ixora COMs.
 
 
 ## Changelog
+
+**v1.2.0** - Apr 12, 2021
+* Added Kensei and Death's Blessings COMs (from Designer's Cut and
+Director's Cut DLCs, respectively)
 
 **v1.1.1** - Jan 10, 2021
 * Fixed a bug that's been present since the June 25, 2020 BL3 patch
