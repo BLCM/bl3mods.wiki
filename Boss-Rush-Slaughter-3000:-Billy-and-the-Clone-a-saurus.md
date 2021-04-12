@@ -2,7 +2,7 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** April 01, 2021
+**Last Updated:** April 11, 2021
 
 **Most Recent Version:** 0.9.3
 
@@ -72,6 +72,12 @@ Slaughterstar 3000 mentions Billie.
 
 
 ## Changelog
+
+**v0.9.4** - 2021-04-11
+* Made round end bosses, every round has end bosses
+* Changing of names of tough monsters
+* Lots of bug fixing.
+* Massive debugging.
 
 **v0.9.3** - 2021-03-21
 * Remove balconey spawns (reduces mission blocking bugs)
