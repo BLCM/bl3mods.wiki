@@ -50,7 +50,7 @@ costing 500 Eridium.
 ## Screenshots
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/qol/free_hemovorous_door/screenshot.png)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/qol/free_hemovorous_door/screenshot.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/qol/free_hemovorous_door/screenshot.jpg)](https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/qol/free_hemovorous_door/screenshot.jpg)
 
 
 
