@@ -16,6 +16,7 @@
 - <a href="Faster%20Slide">Faster Slide</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="First%20Gun%20Chest%3A%20Full%20Loadout">First Gun Chest: Full Loadout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="First%20Gun%20Chest%3A%20Testing%20Gear">First Gun Chest: Testing Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>

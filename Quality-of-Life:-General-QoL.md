@@ -16,6 +16,7 @@
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
+- <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
