@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** March 11, 2021
+**Last Updated:** April 13, 2021
 
-**Most Recent Version:** 1.2.2
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -41,11 +41,22 @@ different things:
 * Sets the rarity weights to be improved, globally
 * Increases Eridium drop rates and quantities.
 * Guarantees specific legendary drops from nearly all the bosses which
-have unique drops.  This has been updated through DLC5 (Designer's Cut).
+have unique drops.  This has been updated through DLC6 (Director's Cut).
 * Unlocks Mayhem 4/Mayhem 6 drops for the named enemies as well.  Not sure if this
 unlocks world Mayhem 4 drops or not, but you can use my Expanded Legendary Pools
 mod for that.
 * Guarantees anointments on all gear which supports anointments
+* Improves a few specific containers:
+* The start-game Porta Potties in The Droughts will now have the usual Porta
+Potty loot.
+* Ava's chest in Invasion of Privacy will always have a legendary item in the
+second slot.
+* Prisa's pop's stash at the end of Get Quick, Slick will have one guaranteed
+legendary.
+* The Jakobs chests in Knotty Peak (when you first meet Wainwright) will only
+contain Jakobs gear, and be at least blue rarity.
+* All Eridian ammo chests in Vault of the Serpent (in Tazendeer -- the vault
+which Typhon and Leda opened) will contain only Eridium.
 
 Like the BL2+TPS versions of Better Loot, bosses which have more than one drop
 assigned to them will drop from the pool that many times.  For instance, the Skrakk
@@ -78,6 +89,10 @@ If you use Boss Drop Randomizer along with this mod, make sure this mod is
 This mod includes the functionality in my "Unlock Mayhem-Specific Drops" mod,
 so there's no reason to use both together (though it shouldn't hurt anything
 if you do).
+
+This mod also includes the functionality of my "Droughts Stocked Porta-Potties"
+mod, so there's no reason to use both together (though it shouldn't hurt
+anything if you do).
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/better_loot/README.md)
 
@@ -113,6 +128,21 @@ if you do).
 
 
 ## Changelog
+
+**v1.3.0** - Apr 13, 2021
+* Updated with DLC6 (Director's Cut) enemies.
+* Buffed up non-unique loot drops for Hemovorous the Invincible and The Seer
+* Some tweaks/improvements to a few "special" chests throughout the game:
+* Incorporated Droughts Stocked Porta-Potties mod, to make all porta-potties
+in The Droughts have standard loot definitions.
+* Ava's chest in Invasion of Privacy will always have a legendary item in the
+second slot.
+* Prisa's pop's stash at the end of Get Quick, Slick will have one guaranteed
+legendary.
+* Set the two chests in Knotty Peak (when you first meet Wainwright) to be
+at least blue-quality Jakobs gear.
+* All Eridian ammo chests in Vault of the Serpent (in Tazendeer) will contain
+only Eridium.
 
 **v1.2.2** - Mar 11, 2021
 * Updated to include loot changes with today's hotfixes, namely moving
