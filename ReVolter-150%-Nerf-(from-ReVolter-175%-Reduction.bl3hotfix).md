@@ -45,7 +45,7 @@
 
 ## Description (from inside mod)
 
-    Nerfs the bonus damage the ReVolter provides from 200% to 50%.
+    Nerfs the bonus damage the ReVolter.
     This is to balance the fact that this shield is the most over powered shield
     and completely negates using almost anything else for a large number of builds.
     
