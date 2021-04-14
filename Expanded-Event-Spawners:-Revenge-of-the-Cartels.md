@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 12, 2020
+**Last Updated:** April 14, 2021
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Timed%20Event%20Changes">Timed Event Changes</a>, <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
@@ -48,7 +48,7 @@ mod just expands the range that the spawn modifications can show up in.
 
 Note also that these still don't seem to work inside Covenant Pass and The
 Droughts, so those are the main known exceptions.  This has been updated through
-DLC5 (Designer's Cut), though.
+DLC6 (Director's Cut), though.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/timed_events/expanded_event_spawners/README.md)
 
@@ -68,6 +68,9 @@ DLC5 (Designer's Cut), though.
 
 
 ## Changelog
+
+**v1.3.0** - Apr 14, 2020
+* Addition of DLC6 (Director's Cut) maps
 
 **v1.2.0** - Nov 11, 2020
 * Addition of DLC5 (Designer's Cut) map
