@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 11, 2020
+**Last Updated:** April 14, 2021
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
 
@@ -75,6 +75,10 @@ the size scaling.
 
 
 ## Changelog
+
+**v1.3.0** - Apr 14, 2020
+* Updated with DLC6 BPChars
+* Correctly exclude FL4K's Loader Pet from alterations
 
 **v1.2.0** - Nov 11, 2020
 * Updated with DLC5 BPChars
