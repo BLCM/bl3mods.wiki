@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** October 03, 2020
+**Last Updated:** April 14, 2021
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
@@ -79,6 +79,9 @@ don't care about overt cheating, that'd be the quicker option.
 
 
 ## Changelog
+
+**v1.2.0** - Apr 14, 2020
+* Updated for DLC6
 
 **v1.1.0** - Oct 3, 2020
 * Updated for DLC4
