@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 11, 2020
+**Last Updated:** April 14, 2021
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
@@ -45,6 +45,11 @@ weirdly non-aggressive in general, such as some Belliks in Obsidian Forest.
 
 Amusingly, DLC3 riders can end up attacking their own mounts!
 
+Varkid evolutions might reset their usual allegiances; all the enemies in
+the Hemovorous fight seem to continue to focus on you.  The Revenants in
+Scryer's Crypt (and the adds during The Seer battle) likewise always attack
+the player.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/enemy_spawn_changes/infighting/README.md)
 
 ## Description (from inside mod)
@@ -59,6 +64,9 @@ Amusingly, DLC3 riders can end up attacking their own mounts!
 
 
 ## Changelog
+
+**v1.3.0** - Apr 14, 2020
+* Updated with DLC6 enemies
 
 **v1.2.0** - Nov 11, 2020
 * Updated with DLC5 enemies
