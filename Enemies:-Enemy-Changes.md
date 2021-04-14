@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chubby%20Mayhem">Chubby Mayhem</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>, by <a href="SSpyR">SSpyR</a>

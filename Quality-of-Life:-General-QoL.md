@@ -7,6 +7,7 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_WithModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_WithModifiers.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_NoModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_NoModifiers.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
