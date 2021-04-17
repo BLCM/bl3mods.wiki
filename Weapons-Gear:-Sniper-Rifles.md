@@ -9,4 +9,5 @@
 - <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Soleki%20Orion">Soleki Orion</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Stronger%20Snipers">Stronger Snipers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 

@@ -9,3 +9,4 @@
 - <a href="The%20Not%20So%20Fakobs%20-%20Redux%20Compatible">The Not So Fakobs - Redux Compatible</a>
 - <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>
 - <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>
+- <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>

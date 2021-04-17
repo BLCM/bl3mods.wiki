@@ -29,4 +29,5 @@
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unlock%20Part%20Restrictions%20on%20Uniques%20and%20Legendaries">Unlock Part Restrictions on Uniques and Legendaries</a>, by <a href="Jalokin333">Jalokin333</a>
+- <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 

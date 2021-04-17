@@ -11,4 +11,5 @@
 - <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Non%20Slippery%20Crit">Non Slippery Crit</a>, by <a href="Rumo">Rumo</a>
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 

@@ -12,4 +12,5 @@
 - <a href="Recursion%20Buff">Recursion Buff</a>, by <a href="niol">niol</a>
 - <a href="The%20Not%20So%20Fakobs">The Not So Fakobs</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="The%20Not%20So%20Fakobs%20-%20Redux%20Compatible">The Not So Fakobs - Redux Compatible</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 
