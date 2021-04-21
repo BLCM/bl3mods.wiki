@@ -2,9 +2,9 @@
 
 **Author:** <a href="TheGigaMaster">TheGigaMaster</a>
 
-**Last Updated:** April 18, 2021
+**Last Updated:** April 21, 2021
 
-**Most Recent Version:** 0.1.8.2
+**Most Recent Version:** 0.1.8.3
 
 **In Categories:** <a href="Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Weapons%20Gear%3A%20Heavy%20Weapons">Heavy Weapons</a>, <a href="Weapons%20Gear%3A%20Packs">Packs</a>, <a href="Weapons%20Gear%3A%20Pistols">Pistols</a>, <a href="Weapons%20Gear%3A%20Shotguns">Shotguns</a>, <a href="Weapons%20Gear%3A%20SMGs">SMGs</a>, <a href="Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
