@@ -2,9 +2,9 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** April 19, 2021
+**Last Updated:** April 22, 2021
 
-**Most Recent Version:** 0.1.0
+**Most Recent Version:** 0.1.1
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
@@ -39,6 +39,9 @@ Bosses! With their loot! Spawns named enemies in the place of normal
 Arm's race mobs, except for Skags and Spider Ants. Also makes Chubby
 Skags common in arm's race.
 
+I win 10% of the games. It's hard. You should also try different seeds by
+clicking the read more link 42 different configurations are available to try.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace/README.md)
 
 ## Description (from inside mod)
@@ -50,7 +53,9 @@ Skags common in arm's race.
 
 ## Changelog
 
+**v0.1.1** - 2021-04-22
+* Trying to avoid lockups in Plunderdome and Watertreatment plant
+
 **v0.1.0** - 2021-04-18
 * Boss Race released
 * Tiers of enemy difficulty
-*

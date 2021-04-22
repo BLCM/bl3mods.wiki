@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **April 21, 2021 03:35 PM +0000 (UTC)**
+this site was: **April 22, 2021 02:55 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -19,6 +19,8 @@ in the `#bl-modding` channel.
 - WARNING: Unknown key in "based-on in `chubby.bl3hotfix`
 - WARNING: Unknown key in "* the raid on bloodsun canyon in `raid.bl3hotfix`
 - WARNING: Unknown key in "credit in `UndoMayhemLootHotfix.bl3hotfix`
+- WARNING: Unknown key in "link in `Guardian Angel Nerf 250%.bl3hotfix`
+- WARNING: Unknown key in "link in `Guardian Angel Nerf 400%.bl3hotfix`
 - WARNING: Invalid category "gear-changes" in `Weapon_Balance_Overhaul.bl3hotfix`
 - WARNING: Invalid category "gear-shotguns" in `OneOrphan.bl3hotfix`
 - WARNING: Invalid category "gear-changes" in `Borderlands_3_Redux.bl3hotfix`
