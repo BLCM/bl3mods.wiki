@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** April 14, 2021
+**Last Updated:** April 23, 2021
 
-**Most Recent Version:** 1.3.0
+**Most Recent Version:** 1.3.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 
@@ -76,6 +76,9 @@ Better Loot in your mod list.
 
 
 ## Changelog
+
+**v1.3.1** - Apr 23, 2021
+* Updated for new DLC2 drops added by yesterday's hotfixes
 
 **v1.3.0** - Apr 14, 2021
 * Updated for DLC6 (Director's Cut)
