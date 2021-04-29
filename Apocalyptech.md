@@ -145,5 +145,6 @@
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>
 - <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>
+- <a href="Unlocked%20Vermivorous">Unlocked Vermivorous</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>
 - <a href="World%20Drop%20Designer%27s%20Cut%20COMs">World Drop Designer&#x27;s Cut COMs</a>
