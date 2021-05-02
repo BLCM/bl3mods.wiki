@@ -2,6 +2,14 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Anointment%20Re-Roll%20Cost%3A%201">Anointment Re-Roll Cost: 1</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2010">Anointment Re-Roll Cost: 10</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20100">Anointment Re-Roll Cost: 100</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20150">Anointment Re-Roll Cost: 150</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20200">Anointment Re-Roll Cost: 200</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2025">Anointment Re-Roll Cost: 25</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2050">Anointment Re-Roll Cost: 50</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>

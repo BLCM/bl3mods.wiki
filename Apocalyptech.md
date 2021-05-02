@@ -9,6 +9,14 @@
 - <a href="Alternate%20Scaling%3A%20BL2">Alternate Scaling: BL2</a>
 - <a href="Alternate%20Scaling%3A%20TPS">Alternate Scaling: TPS</a>
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%201">Anointment Re-Roll Cost: 1</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2010">Anointment Re-Roll Cost: 10</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20100">Anointment Re-Roll Cost: 100</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20150">Anointment Re-Roll Cost: 150</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20200">Anointment Re-Roll Cost: 200</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2025">Anointment Re-Roll Cost: 25</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2050">Anointment Re-Roll Cost: 50</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>
 - <a href="Atlas%20HQ%20Courtyard%20Shortcut">Atlas HQ Courtyard Shortcut</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>
