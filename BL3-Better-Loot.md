@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** April 23, 2021
+**Last Updated:** May 03, 2021
 
-**Most Recent Version:** 1.3.2
+**Most Recent Version:** 1.3.3
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -128,6 +128,10 @@ anything if you do).
 
 
 ## Changelog
+
+**v1.3.3** - May 3, 2021
+* Guaranteed boss drop when you kill Ipswitch Dunne's Saurian (we had an
+invalid object path for that, previously)
 
 **v1.3.2** - Apr 23, 2021
 * Updated with extra drop sources added in GBX's 2021-04-22 hotfix (for DLC2
