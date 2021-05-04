@@ -67,6 +67,7 @@
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Post%20Mortem">Disable Mayhem Modifier (Very Hard): Post Mortem</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Rogue%20Lite">Disable Mayhem Modifier (Very Hard): Rogue Lite</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>
+- <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>
@@ -132,8 +133,10 @@
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>
+- <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>
+- <a href="Reopenable%20Gear%20Chests">Reopenable Gear Chests</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>
 - <a href="Single-Element%20Maliwan">Single-Element Maliwan</a>
