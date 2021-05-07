@@ -27,6 +27,8 @@
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>
 - <a href="Better%20Slots">Better Slots</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>
+- <a href="Black%20Market%20World%20Drops">Black Market World Drops</a>
+- <a href="Black%20Markets%20Everywhere">Black Markets Everywhere</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>
 - <a href="Cheaper%20Eridium%20Economy">Cheaper Eridium Economy</a>
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>
