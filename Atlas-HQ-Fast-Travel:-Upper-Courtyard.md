@@ -2,9 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** March 15, 2021
+**Last Updated:** May 08, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -41,7 +41,13 @@ Troopers or Katagawa Jr.  In all cases, it swaps out another New-U station
 in place of the fast travel machine ordinarily in the bank, so your map
 state will be remembered properly at the beginning of the level.
 
-There are three variants:
+There's one bug with this that I still haven't been able to figure out: when
+you first Fast Travel into the map from outside, you'll wind up in the
+bank area as if the Fast Travel station was still there.  You can then do
+a quick in-level Fast Travel to get where you want to be, at least.  Perhaps
+eventually I'll figure out how to get around that problem.
+
+Regardless, there are three variants:
 
 * **Courtyard** - Moves the Fast Travel to the promenade level, just
 outside the entrance to the main Atlas HQ building.  The New-U machine
@@ -74,6 +80,14 @@ main Atlas HQ elevator.
 
 
 ## Changelog
+
+**v1.0.1** - May 8, 2021
+* Move FT icon to the proper place when viewing the map from other
+locations (though the icon disappears when you're actually in Atlas
+HQ).
+* Also made a note about the initial-fast-travelling issue; apparently
+I'd not noticed that until now.  Perhaps the April patch changed
+something?  Unlikely; I probably just missed it.
 
 **v1.0.0** - Mar 15, 2021
 * Initial release
