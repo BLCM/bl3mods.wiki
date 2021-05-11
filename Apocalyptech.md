@@ -115,6 +115,10 @@
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>
 - <a href="Mission%20Reward%20Randomizer">Mission Reward Randomizer</a>
 - <a href="Modtest%20Char%20Setup%20%28at%20beginning%20of%20the%20game%29">Modtest Char Setup (at beginning of the game)</a>
+- <a href="Money%20Grenade%20Changes%3A%20Diamond%20Keys">Money Grenade Changes: Diamond Keys</a>
+- <a href="Money%20Grenade%20Changes%3A%20Eridium">Money Grenade Changes: Eridium</a>
+- <a href="Money%20Grenade%20Changes%3A%20Grenades">Money Grenade Changes: Grenades</a>
+- <a href="Money%20Grenade%20Changes%3A%20Loot">Money Grenade Changes: Loot</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>

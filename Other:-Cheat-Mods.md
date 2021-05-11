@@ -37,6 +37,10 @@
 - <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Modtest%20Char%20Setup%20%28at%20beginning%20of%20the%20game%29">Modtest Char Setup (at beginning of the game)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Diamond%20Keys">Money Grenade Changes: Diamond Keys</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Eridium">Money Grenade Changes: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Grenades">Money Grenade Changes: Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Loot">Money Grenade Changes: Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Max%20Ammo">More Max Ammo</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Extreme%20Improvements">Movement Speed Cheats - Extreme Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
