@@ -3,5 +3,6 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Fixed%20Weapon%20Cards">Fixed Weapon Cards</a>, by <a href="lollixlii">lollixlii</a>
+- <a href="Map%20De-fogger">Map De-fogger</a>, by <a href="Novenic">Novenic</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 
