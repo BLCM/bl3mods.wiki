@@ -2,7 +2,7 @@
 
 **Author:** <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 
-**Last Updated:** March 30, 2021
+**Last Updated:** May 15, 2021
 
 **Most Recent Version:** 1.0.0
 
