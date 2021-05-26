@@ -2,9 +2,9 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** April 27, 2021
+**Last Updated:** May 25, 2021
 
-**Most Recent Version:** 0.1.2
+**Most Recent Version:** 0.2.0
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
@@ -39,10 +39,15 @@ Bosses! With their loot! Spawns named enemies in the place of normal
 Arm's race mobs, except for Skags and Spider Ants. Also makes Chubby
 Skags common in arm's race.
 
-I win 10% of the games. It's hard. You should also try different seeds by
-clicking the read more link 42 different configurations are available to try.
+I win 10% of the games. It's hard. You should also try different seeds
+by clicking the read more link 42 different configurations are
+available to try.
 
-For more seeds visit this page: https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace
+For more seeds visit this page:
+https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace
+
+Dying too much? Go find some chubby skags, go to the sewer arena, and
+then go from there.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace/README.md)
 
@@ -54,6 +59,10 @@ For more seeds visit this page: https://github.com/BLCM/bl3mods/tree/master/skru
 
 
 ## Changelog
+
+**v0.2.0** - 2021-05-25
+* Green Chests! Your starting chest is green.
+* Added new mobs, removed a bunch of mobs that block Plunderdome and Watertreatment plant
 
 **v0.1.2** - 2021-04-27
 * More tuning and removal of enemies that cause problems
