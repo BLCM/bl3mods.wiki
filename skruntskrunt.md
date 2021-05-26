@@ -3,6 +3,10 @@
 [(Go directly to skruntskrunt's BL3 Mods Github mod directory)](https://github.com/BLCM/bl3mods/tree/master//skruntskrunt)
 
 
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20blue">Arm&#x27;s Race Starter Chest: blue</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>
 - <a href="Boss%20Race">Boss Race</a>
 - <a href="Boss%20Rush%20Slaughter%203000%3A%20Billy%20and%20the%20Clone-a-saurus">Boss Rush Slaughter 3000: Billy and the Clone-a-saurus</a>
 - <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>

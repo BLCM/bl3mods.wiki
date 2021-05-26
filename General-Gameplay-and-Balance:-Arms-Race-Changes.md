@@ -2,6 +2,10 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20blue">Arm&#x27;s Race Starter Chest: blue</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 
