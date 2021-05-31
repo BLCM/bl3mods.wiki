@@ -28,6 +28,7 @@ starting point.
   - <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>
   - <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>
   - <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>
+  - <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>
 - Weapons/Gear
   - <a href="Weapons%20Gear%3A%20General">General</a>
   - <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>
@@ -62,6 +63,7 @@ starting point.
 - Quality of Life
   - <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
   - <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
+  - <a href="Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
 - Other
   - <a href="Other%3A%20Bugfixes">Bugfixes</a>
   - <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>

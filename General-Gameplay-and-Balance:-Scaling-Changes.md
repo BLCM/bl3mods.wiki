@@ -16,4 +16,5 @@
 - <a href="NVHM%20GameStage%20Follows%20Player%20Level">NVHM GameStage Follows Player Level</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="TVHM%20Scale%20From%20Level%201">TVHM Scale From Level 1</a>, by <a href="Phenom">Phenom</a>
 

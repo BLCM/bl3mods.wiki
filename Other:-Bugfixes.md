@@ -7,4 +7,5 @@
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="True%20Melee%20Amara">True Melee Amara</a>, by <a href="CZ47">CZ47</a>
 

@@ -16,4 +16,5 @@
 - <a href="Cheaper%20Slots">Cheaper Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>, by <a href="Phenom">Phenom</a>
 

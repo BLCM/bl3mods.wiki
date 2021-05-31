@@ -52,4 +52,6 @@
 - <a href="Slide%20Jumper">Slide Jumper</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>, by <a href="Phenom">Phenom</a>
+- <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
 
