@@ -70,3 +70,6 @@ The current list of valid categories you can put into your mod headers follows:
 | `translation-fr` | Other: Translations (French)
 | `joke` | Other: Joke Mods
 | `resource` | Other: Resource Mods
+
+If you're doing a translation for a language which doesn't have a specific
+category here yet, please contact Apocalyptech to get it added in.
