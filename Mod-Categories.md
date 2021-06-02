@@ -67,5 +67,6 @@ The current list of valid categories you can put into your mod headers follows:
 | `cheat` | Other: Cheat Mods
 | `modpack` | Other: Mod Packs
 | `translation` | Other: Translations
+| `translation-fr` | Other: Translations (French)
 | `joke` | Other: Joke Mods
 | `resource` | Other: Resource Mods
