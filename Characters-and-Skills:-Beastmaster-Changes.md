@@ -3,4 +3,8 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Fl4k">Fl4k</a>, by <a href="Grimm">Grimm</a>
+- <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
+- <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
+- <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
 
