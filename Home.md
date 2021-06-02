@@ -68,6 +68,7 @@ starting point.
   - <a href="Other%3A%20Bugfixes">Bugfixes</a>
   - <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
   - <a href="Other%3A%20Translations">Translations</a>
+  - <a href="Other%3A%20Translations%20%28French%29">Translations (French)</a>
   - <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
   - <a href="Other%3A%20Resource%20Mods">Resource Mods</a>
 
