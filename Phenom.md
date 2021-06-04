@@ -8,6 +8,8 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>
 - <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>
+- <a href="PetZilla">PetZilla</a>
+- <a href="PokePet">PokePet</a>
 - <a href="Trial%20Names%20FR">Trial Names FR</a>
 - <a href="TVHM%20Scale%20From%20Level%201">TVHM Scale From Level 1</a>
 - <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>

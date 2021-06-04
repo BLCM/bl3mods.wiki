@@ -2,7 +2,7 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 02, 2021
+**Last Updated:** June 04, 2021
 
 **Most Recent Version:** 2.0.0
 
@@ -44,7 +44,7 @@ Phenom's Borderlands 3 Mods
     Tediore has created for you The Portable Digistruct Backpack, a new thecnology which digitize your stuff and give you an unlimited space to store them.
     You say cheated ? We say totaly lore friendly.
     Who is useless now ?
-    *By using our technolgy you are agree to our confidentiality agreement (which mean we know everything about you and we can sell your personal data's infos).
+    *By using our technolgy you agree to our confidentiality agreement (which mean we know everything about you and we can sell your personal data's infos).
     
     Modify the base backpack space to unlimited.
     Modify the bank SDU Lv1 to unlimited.

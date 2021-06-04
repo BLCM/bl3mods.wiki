@@ -2,7 +2,7 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 02, 2021
+**Last Updated:** June 04, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Phenom/Beastmaster/Instant_Pet_Respawn.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Phenom/Beastmaster/Pets/Instant_Pet_Respawn.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/Phenom/Beastmaster">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Phenom/Beastmaster/Pets">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>

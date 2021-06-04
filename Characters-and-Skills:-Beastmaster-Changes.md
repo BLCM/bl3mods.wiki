@@ -7,4 +7,6 @@
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
+- <a href="PetZilla">PetZilla</a>, by <a href="Phenom">Phenom</a>
+- <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
 
