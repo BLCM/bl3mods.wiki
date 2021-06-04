@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Phenom/Unlimited_Bank_Backpack.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Phenom/General/Unlimited_Bank_Backpack.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -25,18 +25,12 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/Phenom">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Phenom/General">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>
-
-## README
-
-Phenom's Borderlands 3 Mods
-
-[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Phenom/README.md)
 
 ## Description (from inside mod)
 
@@ -44,14 +38,9 @@ Phenom's Borderlands 3 Mods
     Tediore has created for you The Portable Digistruct Backpack, a new thecnology which digitize your stuff and give you an unlimited space to store them.
     You say cheated ? We say totaly lore friendly.
     Who is useless now ?
-    *By using our technolgy you agree to our confidentiality agreement (which mean we know everything about you and we can sell your personal data's infos).
+    By using our technolgy you agree to our confidentiality agreement (which mean we know everything about you and we can sell your personal data's infos).
     
     Modify the base backpack space to unlimited.
     Modify the bank SDU Lv1 to unlimited.
     
     The unlimited space also reduce the lags in huge inventory.
-
-
-## Changelog
-
-Phenom's Borderlands 3 Mods

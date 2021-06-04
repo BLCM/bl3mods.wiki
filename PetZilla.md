@@ -41,5 +41,3 @@
     Change the pets size scaling while in Gamma Burst, from x1.7 to x10.0.
     
     It's a joke mod, not totally tested, use at your own risk.
-    
-    PetZilla

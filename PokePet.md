@@ -41,5 +41,3 @@
     Change the pets size scaling from x1.0 to x0.3.
     
     It's a joke mod, not totally tested, use at your own risk.
-    
-    PokePet
