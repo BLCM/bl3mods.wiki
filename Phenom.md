@@ -3,6 +3,7 @@
 [(Go directly to Phenom's BL3 Mods Github mod directory)](https://github.com/BLCM/bl3mods/tree/master//Phenom)
 
 
+- <a href="Better%20Vending%20Machines">Better Vending Machines</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>
@@ -13,3 +14,4 @@
 - <a href="Trial%20Names%20FR">Trial Names FR</a>
 - <a href="TVHM%20Scale%20From%20Level%201">TVHM Scale From Level 1</a>
 - <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>
+- <a href="Unlimited%20Vehicles%20Boost">Unlimited Vehicles Boost</a>
