@@ -3,6 +3,8 @@
 [[Borderlands 3 Mods]]
 
 - <a href="%22Fixing%22%20Commitment%20and%20Phalanx%20Stacking">&quot;Fixing&quot; Commitment and Phalanx Stacking</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Zane%20Anarchy">Zane Anarchy</a>, by <a href="SSpyR">SSpyR</a>
 

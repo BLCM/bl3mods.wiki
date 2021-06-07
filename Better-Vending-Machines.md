@@ -2,7 +2,7 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 05, 2021
+**Last Updated:** June 07, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -47,6 +47,6 @@
     	-Expanded Legendary Pools (Apocalyptech)
     	-Uniques Are Legendary (Apocalyptech)
     
-    	All credits go to: Apocalyptech, SsPyr, EpicNNG
+    All credits go to: Apocalyptech, SsPyr, EpicNNG
     
     Adjusting Veterans Machine Pool to Only Have Quest Rewards (SsPyr)

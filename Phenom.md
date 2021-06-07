@@ -6,9 +6,12 @@
 - <a href="Better%20Vending%20Machines">Better Vending Machines</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>
+- <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>
+- <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>
 - <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>
 - <a href="PetZilla">PetZilla</a>
 - <a href="PokePet">PokePet</a>
 - <a href="Trial%20Names%20FR">Trial Names FR</a>

@@ -2,7 +2,7 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 04, 2021
+**Last Updated:** June 07, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -36,4 +36,4 @@
 
     TVHM now scale from level 1 instead of 30.
     
-    You can start a new game directly in TVHM by unlocking it with a save editor.
+    You can start a new game directly in TVHM by unlocking it with a save editor, the mayhem menu will be available from start.
