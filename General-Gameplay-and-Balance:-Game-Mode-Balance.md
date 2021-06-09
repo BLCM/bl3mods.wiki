@@ -10,5 +10,5 @@
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
-- <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 

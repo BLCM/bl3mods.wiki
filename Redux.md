@@ -1,10 +1,10 @@
-# Redux Mod
+# Redux
 
 **Author:** <a href="EpicNNG">EpicNNG</a>
 
-**Last Updated:** March 14, 2021
+**Last Updated:** June 09, 2021
 
-**Most Recent Version:** 1.0.9
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
@@ -34,9 +34,5 @@
 
 ## Description (from inside mod)
 
-    Want to the full changelog?? -
-    
-    Please remember that I,  (EpicNNG) did NOT make ALL of these changes.. If anything, I just tweaked other people's values.
-    The correct people to credit are listed below.. Please go and thank them over on Twitter or Discord.
-    
-    Thanks to CodyCode, SsPyR, Apocalyptech, 10 FPS, HackerSmasher, FromDarkHell, Apple1417, Grimm
+    Thanks to CodyCode, Grimm - SsPyR - 10 FPS - Apocalyptech - HackerSmasher - Apple1417 - FromDarkHell
+    DexManly - LoneMasterino - NexusMistress - SkruntSkrunt - Nexus Mistress - Madara - Chastroyer

@@ -13,7 +13,7 @@
 - <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

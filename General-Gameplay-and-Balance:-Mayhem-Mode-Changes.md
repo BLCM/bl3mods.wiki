@@ -42,7 +42,7 @@
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
-- <a href="Redux%20Mod">Redux Mod</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Slayer%20Modifier%20Booster%20Change">Slayer Modifier Booster Change</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Undo%20Mayhem%20Loot%20Hotfix%20%28April%208%2C%202021%29">Undo Mayhem Loot Hotfix (April 8, 2021)</a>, by <a href="notrixatenza">notrixatenza</a>
