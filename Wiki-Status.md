@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **June 09, 2021 01:45 PM +0000 (UTC)**
+this site was: **June 09, 2021 09:05 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -23,6 +23,8 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - WARNING: Invalid category "gear-changes" in `Weapon_Balance_Overhaul.bl3hotfix`
 - WARNING: Invalid category "gear-shotguns" in `OneOrphan.bl3hotfix`
 - WARNING: Invalid category "gear-changes" in `Borderlands_3_Redux.bl3hotfix`
+- WARNING: Unknown key in "contact (email) in `StygianEmperor_Consistent_Mitigated_Element_Influence.bl3hotfix`
+- WARNING: Unknown key in "contact (discord) in `StygianEmperor_Consistent_Mitigated_Element_Influence.bl3hotfix`
 - WARNING: Unknown key in "huge overhaul that includes in `B3&2_VanillaMayhem_WithModifiers.bl3hotfix`
 - WARNING: Unknown key in "qol stuff in `B3&2_VanillaMayhem_WithModifiers.bl3hotfix`
 - WARNING: Unknown key in "changes in this version only in `B3&2_VanillaMayhem_WithModifiers.bl3hotfix`

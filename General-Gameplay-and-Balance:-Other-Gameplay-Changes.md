@@ -11,6 +11,7 @@
 - <a href="Boss%20Race">Boss Race</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Rush%20Slaughter%203000%3A%20Billy%20and%20the%20Clone-a-saurus">Boss Rush Slaughter 3000: Billy and the Clone-a-saurus</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>

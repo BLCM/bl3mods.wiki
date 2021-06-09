@@ -9,6 +9,7 @@ Categories:
   - <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Arms%20Race%20Changes">Arms Race Changes</a>
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Timed%20Event%20Changes">Timed Event Changes</a>
