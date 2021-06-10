@@ -10,6 +10,7 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>
 - <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>
 - <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>
+- <a href="Moxxi%27s%20Tipping%20Jar%20Rewards">Moxxi&#x27;s Tipping Jar Rewards</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>
 - <a href="PetZilla">PetZilla</a>

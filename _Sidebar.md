@@ -48,6 +48,7 @@
   - <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
   - <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
   - <a href="Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
+  - <a href="Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
 - Enemies
   - <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
   - <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
