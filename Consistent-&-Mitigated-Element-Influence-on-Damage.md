@@ -2,9 +2,9 @@
 
 **Author:** <a href="Stygian%20Emperor">Stygian Emperor</a>
 
-**Last Updated:** June 09, 2021
+**Last Updated:** June 11, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
@@ -32,9 +32,12 @@
 </tr>
 </table>
 
+[Download from Nexus](https://www.nexusmods.com/borderlands3/mods/263) |
+----|
+
 ## README
 
-This edit was created by Stygian Emperor based on the original mod, No Elemental Penalties, by CZ47. By default, this reduces elemental penalties & bonuses vs, health, armor, and shields, but does not remove them entirely. It primarily brings TVHM and Mayhem mode in-line with playthrough 1, but shifts the balance subtly to generally make corrosive more useful throughout the game.
+This edit was created by **Stygian Emperor** based on the original mod, *No Elemental Penalties*, by **CZ47**. By default, this reduces elemental penalties & bonuses vs, health, armor, and shields, but does not remove them entirely. It primarily brings TVHM and Mayhem mode in-line with playthrough 1, but shifts the balance subtly to generally make non-elemental and corrosive damage more useful throughout the game.
 
 I made this setup specifically because I did not enjoy swapping weapons constantly against every single non-boss enemy in higher Mayhem levels, but uploaded it in case anyone else wanted an easy way to mess with these numbers.
 
@@ -42,31 +45,44 @@ I made this setup specifically because I did not enjoy swapping weapons constant
 
 ## Description (from inside mod)
 
+    CHANGELOG
+    	v1.0.1: Made non-elemental damage have the same penalty to armor as other elements, but increased its
+    bonus against flesh by 20% to balance it against cryogenic and radiation damage. Increased corrosive's
+    bonus against armor by 5% to (imperceptibly) further push it toward being actually useful.
+    
+    DESCRIPTION
     Based on the original mod, "No Elemental Penalties," by CZ47.
     This mod reduces elemental penalties & bonuses vs, health, armor, and shields, but does not remove them
     entirely. It primarily brings TVHM and Mayhem mode in-line with playthrough 1, but shifts the balance
-    subtly to generally make corrosive more useful throughout the game. I made this because I did not
-    enjoy swapping weapons constantly against every single non-boss enemy in Mayhem.
+    subtly to generally make non-elemental and corrosive damage more useful throughout the game. I made this
+    because I did not enjoy swapping weapons constantly against every single non-boss enemy in Mayhem.
+    
     This .bl3hotfix file can be edited in a text editor such as Notepad++ to easily alter the influence
     of elemental damage to your own liking.
-    The elemental damage values of the unmodded game can be found here:
-    https://borderlands.fandom.com/wiki/Elemental_damage#Borderlands_3
     The following is a chart showing the values in this mod (all playthroughs and Mayhem levels):
     
                  ELEMENTAL DAMAGE CHART
                | FLESH | SHIELD | ARMOR |
-          NONE |  100% |  100%  |  85%  |
-    INCENDIARY |  150% |   80%  |  75%  |
-         SHOCK |   80% |  150%  |  75%  |
-     CORROSIVE |   80% |   80%  | 150%  |
-     CRYOGENIC |  100% |   80%  | 120%  |
-     RADIATION |  100% |  120%  |  75%  |
+          NONE |  120% |   100% |   75% |
+    INCENDIARY |  150% |    80% |   75% |
+         SHOCK |   80% |   150% |   75% |
+     CORROSIVE |   80% |    80% |  155% |
+     CRYOGENIC |  100% |    80% |  120% |
+     RADIATION |  100% |   120% |   75% |
+    
+    The elemental damage values of the unmodded game can be found here:
+    https://borderlands.fandom.com/wiki/Elemental_damage#Borderlands_3
     
     Feel free to adjust the last numbers on each line below (after ",,") to suit your own needs.
 
 
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/wFfUJmM.png)](https://i.imgur.com/wFfUJmM.png)
+
+
+
 ## Changelog
 
-This edit was created by Stygian Emperor based on the original mod, No Elemental Penalties, by CZ47. By default, this reduces elemental penalties & bonuses vs, health, armor, and shields, but does not remove them entirely. It primarily brings TVHM and Mayhem mode in-line with playthrough 1, but shifts the balance subtly to generally make corrosive more useful throughout the game.
-
-I made this setup specifically because I did not enjoy swapping weapons constantly against every single non-boss enemy in higher Mayhem levels, but uploaded it in case anyone else wanted an easy way to mess with these numbers.
+**v1.0.1:** Made non-elemental damage have the same penalty to armor as other elements, but increased its bonus against flesh by 20% to balance it against cryogenic and radiation damage. Increased corrosive's bonus against armor by 5% to (imperceptibly) further push it toward being actually useful.
