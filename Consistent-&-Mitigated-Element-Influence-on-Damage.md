@@ -4,7 +4,7 @@
 
 **Last Updated:** June 11, 2021
 
-**Most Recent Version:** 1.0.1
+**Most Recent Version:** 1.0.2
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
