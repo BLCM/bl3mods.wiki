@@ -2,6 +2,10 @@
 
 **Author:** <a href="Stygian%20Emperor">Stygian Emperor</a>
 
+**Contact (email):** `stygianemperor at gmail dot com`
+
+**Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
+
 **Last Updated:** June 11, 2021
 
 **Most Recent Version:** 1.0.2
