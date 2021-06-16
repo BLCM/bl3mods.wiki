@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** May 10, 2021
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 0.9.1
 
@@ -82,6 +84,9 @@ my current TODO!
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v0.9.1** - May 10, 2021
 * Mod file was rebuilt using some updated backend infrastructure; no

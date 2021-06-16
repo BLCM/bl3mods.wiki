@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** December 24, 2020
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -52,6 +54,9 @@ so you should be able to wear out those pants in no time.
 
 
 ## Changelog
+
+June 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.0.0** - December 24, 2020
 * Initial release

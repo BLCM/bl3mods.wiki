@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** March 19, 2021
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.0.2
 
@@ -63,6 +65,9 @@ Probably only of interest to mod authors under specific circumstances.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.0.2** - Mar 19, 2021
 * Added FL4K's Pet Loaders, from DLC5 (Designer's Cut)

@@ -2,9 +2,11 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Contact:** https://apocalyptech.com/contact.php
 
-**Most Recent Version:** 1.0.0
+**Last Updated:** June 16, 2021
+
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Weapons%20Gear%3A%20Shields">Shields</a>
 
@@ -47,6 +49,10 @@ I really dislike that part and tend to auto-trash shields which use it.
 
 
 ## Changelog
+
+**v1.1.0** - Jun 16, 2021
+* Updated with relevant DLC5 (Gas Mask) and DLC6 (Re-Volter) shields
+* Added contact info to mod header
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release

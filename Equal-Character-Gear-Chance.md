@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 24, 2020
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -62,6 +64,9 @@ overpowering all other loot.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.0.0** - Nov 24, 2020
 * Initial Release

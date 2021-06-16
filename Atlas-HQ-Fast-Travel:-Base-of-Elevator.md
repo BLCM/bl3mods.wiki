@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** May 08, 2021
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.0.1
 
@@ -77,6 +79,9 @@ main Atlas HQ elevator.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.0.1** - May 8, 2021
 * Move FT icon to the proper place when viewing the map from other

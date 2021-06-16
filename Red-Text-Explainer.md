@@ -2,9 +2,11 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** April 12, 2021
+**Contact:** https://apocalyptech.com/contact.php
 
-**Most Recent Version:** 1.3.0
+**Last Updated:** June 16, 2021
+
+**Most Recent Version:** 1.3.1
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -79,6 +81,9 @@ me if you have any questions about that!
 
 
 ## Changelog
+
+**v1.3.1** - Jun 16, 2021
+* Added contact info to mod header and translation files
 
 **v1.3.0** - Apr 12, 2021
 * Updated for DLC6 (Director's Cut) and Vault Card 1 items.

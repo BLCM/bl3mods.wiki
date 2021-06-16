@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 10, 2020
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.1.0
 
@@ -58,6 +60,9 @@ touch the same vars.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.1.0** - Nov 10, 2020
 * Updated with Mayhem 11 Scaling Tweak

@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** May 10, 2021
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.0.1
 
@@ -89,6 +91,9 @@ to make the parts available to yourself.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.0.1** - May 10, 2021
 * No functionality changes, just updating the README and in-mod

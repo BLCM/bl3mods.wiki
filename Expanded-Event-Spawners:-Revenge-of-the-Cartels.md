@@ -2,9 +2,11 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** April 14, 2021
+**Contact:** https://apocalyptech.com/contact.php
 
-**Most Recent Version:** 1.3.0
+**Last Updated:** June 16, 2021
+
+**Most Recent Version:** 1.3.1
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Timed%20Event%20Changes">Timed Event Changes</a>, <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
@@ -68,6 +70,11 @@ DLC6 (Director's Cut), though.
 
 
 ## Changelog
+
+**v1.3.1** - Jun 16, 2021
+* Added contact info to mod header
+* Due to the nature of the mod-construction script, this does rebuild
+the mod, though there shouldn't be any functionality differences.
 
 **v1.3.0** - Apr 14, 2020
 * Addition of DLC6 (Director's Cut) maps

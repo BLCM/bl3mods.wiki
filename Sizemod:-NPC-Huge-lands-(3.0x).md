@@ -2,9 +2,11 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** April 14, 2021
+**Contact:** https://apocalyptech.com/contact.php
 
-**Most Recent Version:** 1.3.0
+**Last Updated:** June 16, 2021
+
+**Most Recent Version:** 1.3.1
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
 
@@ -75,6 +77,10 @@ the size scaling.
 
 
 ## Changelog
+
+**v1.3.1** - Jun 16, 2021
+* Tweaked some scaling values due to data patches we must've missed with DLC6
+* Added contact info to mod header
 
 **v1.3.0** - Apr 14, 2020
 * Updated with DLC6 BPChars

@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 30, 2020
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.1.0
 
@@ -87,6 +89,9 @@ myself anymore, but I'm keeping it here for old time's sake.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.1.0** - Sep 30, 2020
 * Updated for level bump in DLC4 (should take you to 65 now)

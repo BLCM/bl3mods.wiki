@@ -2,9 +2,11 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 28, 2020
+**Contact:** https://apocalyptech.com/contact.php
 
-**Most Recent Version:** 1.0.0
+**Last Updated:** June 16, 2021
+
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
@@ -49,6 +51,10 @@ it!
 
 
 ## Changelog
+
+**v1.1.0** - Jun 16, 2021
+* Added support for DLC5 and DLC6
+* Added contact info to mod header
 
 **v1.0.0** - Sep 26, 2020
 * First versioned release

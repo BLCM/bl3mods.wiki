@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** October 03, 2020
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.1.0
 
@@ -65,6 +67,9 @@ it serves that purpose as well.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.1.0** - Oct 3, 2020
 * Renamed to be non-DLC2 specific, and added fixes for DLC4.

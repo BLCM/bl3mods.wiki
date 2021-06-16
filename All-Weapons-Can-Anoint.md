@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 10, 2020
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.2.0
 
@@ -54,6 +56,9 @@ Should be up to date with DLC5 (Designer's Cut).
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.2.0** - Sep 26, 2020
 * Updated with DLC5 (Designer's Cut) items (which is just Res)

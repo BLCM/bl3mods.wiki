@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** May 03, 2021
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.3.3
 
@@ -128,6 +130,9 @@ anything if you do).
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.3.3** - May 3, 2021
 * Guaranteed boss drop when you kill Ipswitch Dunne's Saurian (we had an

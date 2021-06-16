@@ -2,7 +2,9 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** April 12, 2021
+**Contact:** https://apocalyptech.com/contact.php
+
+**Last Updated:** June 16, 2021
 
 **Most Recent Version:** 1.2.0
 
@@ -60,6 +62,9 @@ skins/heads will still reward those cosmetics.
 
 
 ## Changelog
+
+Jun 16, 2021 *(no version number change)*
+* Added contact info to mod header
 
 **v1.2.0** - Apr 12, 2021
 * Updated with DLC6 (Director's Cut) missions (which is just the
