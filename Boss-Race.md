@@ -2,11 +2,11 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** May 25, 2021
+**Last Updated:** June 17, 2021
 
-**Most Recent Version:** 0.2.0
+**Most Recent Version:** 0.2.1
 
-**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
+**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Arms%20Race%20Changes">Arms Race Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
@@ -59,6 +59,10 @@ then go from there.
 
 
 ## Changelog
+
+**v0.2.1** - 2021-06-16
+* Fixed some spawn issues.
+* Added new mobs, removed a bunch of mobs that block Plunderdome and Watertreatment plant
 
 **v0.2.0** - 2021-05-25
 * Green Chests! Your starting chest is green.
