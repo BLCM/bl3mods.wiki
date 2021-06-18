@@ -13,6 +13,11 @@
 - <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20All%20World%20Drops">Enemy Equips: All World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>

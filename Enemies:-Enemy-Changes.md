@@ -6,6 +6,11 @@
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chubby%20Mayhem">Chubby Mayhem</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20All%20World%20Drops">Enemy Equips: All World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>

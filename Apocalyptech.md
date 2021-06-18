@@ -73,6 +73,11 @@
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>
+- <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>
+- <a href="Enemy%20Equips%3A%20All%20World%20Drops">Enemy Equips: All World Drops</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>
+- <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>
