@@ -6,7 +6,7 @@
 
 **Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
 
-**Last Updated:** June 16, 2021
+**Last Updated:** June 20, 2021
 
 **Most Recent Version:** 1.0.1
 
@@ -65,12 +65,18 @@ This mod has not been tested with every single COV weapon, so there may be a leg
     
     This mod has not been tested with every single COV weapon, so there may be a legendary
     or unique which still ready at their unmodded speed. Let me know if anything is amiss.
+    
+    CREDITS
+    Lions-666 on DeviantArt for recreating the COV logo in HD, used for the mod's image.
+    https://www.deviantart.com/lions-666/art/Cov-821199043
+    Apocalyptech for doing a fantastic job with documentation on the modding process and
+    helping out in Discord wherever I had questions.
 
 
 ## Screenshots
 
 
-[![screenshot](https://i.imgur.com/KGwDLNF.png)](https://i.imgur.com/KGwDLNF.png)
+[![screenshot](https://i.imgur.com/W5p6II1.png)](https://i.imgur.com/W5p6II1.png)
 
 
 
