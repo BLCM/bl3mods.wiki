@@ -20,6 +20,7 @@
 - <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="No%20Elemental%20Penalties%20Bonuses">No Elemental Penalties/Bonuses</a>, by <a href="CZ47">CZ47</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>

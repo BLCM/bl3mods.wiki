@@ -2,7 +2,7 @@
 
 **Author:** <a href="CZ47">CZ47</a>
 
-**Last Updated:** May 30, 2021
+**Last Updated:** June 22, 2021
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>
 
