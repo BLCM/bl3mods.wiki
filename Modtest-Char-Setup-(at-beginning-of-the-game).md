@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** June 24, 2021
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
@@ -62,7 +62,7 @@ myself anymore, but I'm keeping it here for old time's sake.
     Does a couple of things:
     
     1) Discovering the first zone (right after Claptrap gets sucked
-       up by the magnet) will level your char to 65.  (This will
+       up by the magnet) will level your char to 72.  (This will
        need tweaking as the game's level cap gets raised.)  Note that
        any future zone discoveries will produce massive amounts of
        Guardian Rank, so make sure to restart without this mod once
@@ -71,10 +71,10 @@ myself anymore, but I'm keeping it here for old time's sake.
     2) Alters the first gun chest to contain a Crader's EM-P5 and a
        Transformer shield (identical to first_gun_testing_gear.bl3hotfix).
     
-    3) Sets Covenant Pass's Game Stage to be 65, so the gear should
+    3) Sets Covenant Pass's Game Stage to be 72, so the gear should
        be levelled that far.
     
-    So, basisically, open that starting chest to get a set of level-65
+    So, basisically, open that starting chest to get a set of level-72
     starting gear, then hop in to the first fight area to level up your
     character.  Exit the game, disable this mod, and hop back in.
     You'll have yourself a max-levelled character with max-level testing
@@ -89,6 +89,9 @@ myself anymore, but I'm keeping it here for old time's sake.
 
 
 ## Changelog
+
+**v1.2.0** - Jun 24, 2020
+* Updated for the level bump in today's patch (should take you to 72 now)
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
