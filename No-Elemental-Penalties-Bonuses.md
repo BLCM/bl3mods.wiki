@@ -2,7 +2,7 @@
 
 **Author:** <a href="CZ47">CZ47</a>
 
-**Last Updated:** June 22, 2021
+**Last Updated:** June 23, 2021
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/No%20Elemental%20Penalties%20or%20Bonuses.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Utility/No%20Elemental%20Penalties%20or%20Bonuses.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47/Utility">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>

@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Amara%202.0">Amara 2.0</a>, by <a href="CZ47">CZ47</a>
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>, by <a href="Apocalyptech">Apocalyptech</a>

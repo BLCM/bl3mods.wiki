@@ -4,7 +4,7 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** June 22, 2021
+**Last Updated:** June 23, 2021
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/4P%20Enemy%20Health%20in%20Solo%20Mode.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Mayhem/4P%20Enemy%20Health%20in%20Solo%20Mode.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47/Mayhem">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>

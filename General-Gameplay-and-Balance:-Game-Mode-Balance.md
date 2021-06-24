@@ -15,8 +15,10 @@
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="MayhemScaled%20StatuseffectDamage">MayhemScaled StatuseffectDamage</a>, by <a href="CZ47">CZ47</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="Stronger%20Enemies%20Arms%20Race">Stronger Enemies Arms Race</a>, by <a href="CZ47">CZ47</a>
 

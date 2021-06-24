@@ -4,7 +4,7 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** June 22, 2021
+**Last Updated:** June 23, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Increased%20Mayhem8%2B%20Enemy%20Health.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Mayhem/Increased%20Mayhem8%2B%20Enemy%20Health.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47/Mayhem">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>

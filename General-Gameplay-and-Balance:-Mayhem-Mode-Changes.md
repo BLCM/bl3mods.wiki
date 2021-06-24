@@ -42,6 +42,7 @@
 - <a href="Mayhem%202%20No%20Modifiers">Mayhem 2 No Modifiers</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="MayhemScaled%20StatuseffectDamage">MayhemScaled StatuseffectDamage</a>, by <a href="CZ47">CZ47</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>

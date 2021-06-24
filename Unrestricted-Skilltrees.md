@@ -2,7 +2,7 @@
 
 **Author:** <a href="CZ47">CZ47</a>
 
-**Last Updated:** May 30, 2021
+**Last Updated:** June 23, 2021
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
 
@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Unrestricted%20Skilltrees.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Utility/Unrestricted%20Skilltrees.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47/Utility">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
