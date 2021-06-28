@@ -21,4 +21,5 @@
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Stronger%20Enemies%20Arms%20Race">Stronger Enemies Arms Race</a>, by <a href="CZ47">CZ47</a>
+- <a href="World%20Drop%20scales%20with%20your%20level">World Drop scales with your level</a>, by <a href="Grimm">Grimm</a>
 
