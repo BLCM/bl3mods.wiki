@@ -115,7 +115,6 @@
 - <a href="Manufacturer%20Lock%3A%20Tediore">Manufacturer Lock: Tediore</a>
 - <a href="Manufacturer%20Lock%3A%20Torgue">Manufacturer Lock: Torgue</a>
 - <a href="Manufacturer%20Lock%3A%20Vladof">Manufacturer Lock: Vladof</a>
-- <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>
 - <a href="Mayhem%20Mode%20Configurator">Mayhem Mode Configurator</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>

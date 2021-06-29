@@ -38,7 +38,6 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
-- <a href="Mayhem%20Level%20Cheats">Mayhem Level Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Modtest%20Char%20Setup%20%28at%20beginning%20of%20the%20game%29">Modtest Char Setup (at beginning of the game)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Money%20Grenade%20Changes%3A%20Diamond%20Keys">Money Grenade Changes: Diamond Keys</a>, by <a href="Apocalyptech">Apocalyptech</a>
