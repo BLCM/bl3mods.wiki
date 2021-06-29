@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** June 29, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>
 
@@ -51,6 +51,10 @@ high.
 
 
 ## Changelog
+
+**v1.1.0** - Jun 29, 2021
+* Added some missing SDU levels which were added all the way back
+in last September
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
