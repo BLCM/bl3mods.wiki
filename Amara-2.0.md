@@ -4,11 +4,11 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** June 23, 2021
+**Last Updated:** July 01, 2021
 
 **Most Recent Version:** 4.0.0
 
-**In Categories:** <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Weapons%20Gear%3A%20COMs">COMs</a>
+**In Categories:** <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Weapons%20Gear%3A%20COMs">COMs</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 

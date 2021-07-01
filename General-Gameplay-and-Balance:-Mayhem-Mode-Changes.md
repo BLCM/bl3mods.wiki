@@ -38,6 +38,7 @@
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Not%20the%20Face">Disable Mayhem Modifier (Very Hard): Not the Face</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Post%20Mortem">Disable Mayhem Modifier (Very Hard): Post Mortem</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Rogue%20Lite">Disable Mayhem Modifier (Very Hard): Rogue Lite</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enhanced%20Enemies%20Mayhem10">Enhanced Enemies Mayhem10</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
 - <a href="Mayhem%202%20No%20Modifiers">Mayhem 2 No Modifiers</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Mayhem%20Mode%20Configurator">Mayhem Mode Configurator</a>, by <a href="Apocalyptech">Apocalyptech</a>
