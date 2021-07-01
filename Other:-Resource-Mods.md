@@ -4,6 +4,7 @@
 
 - <a href="3rdP%20XYZ%20Changer">3rdP XYZ Changer</a>, by <a href="screen%20names">screen names</a>
 - <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
 - <a href="Testing%20Enemy%20Spawns">Testing Enemy Spawns</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Testing%20Loot%20Drops">Testing Loot Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
