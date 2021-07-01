@@ -24,6 +24,7 @@
 - <a href="Reduced%20SpawnDelay%20MTD">Reduced SpawnDelay MTD</a>, by <a href="CZ47">CZ47</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
+- <a href="True%20Trials">True Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

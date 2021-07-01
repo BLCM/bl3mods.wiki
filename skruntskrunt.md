@@ -14,3 +14,4 @@
 - <a href="Mitosis%20Harker">Mitosis Harker</a>
 - <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>
+- <a href="True%20Trials">True Trials</a>
