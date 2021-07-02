@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** July 02, 2021
 
-**Most Recent Version:** 1.3.3
+**Most Recent Version:** 1.3.4
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -130,6 +130,13 @@ anything if you do).
 
 
 ## Changelog
+
+**v1.3.4** - Jul 2, 2021
+* Fixed guaranteed drops for Muldock, the Anointed (and possibly also Artemis,
+Mincemeat, and the runnable version of Private Beans, though I didn't
+verify if those were broken).
+* Updated "expected drops" list to include event cosmetics, for Captain Haunt
+and Joey Ultraviolet.
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
