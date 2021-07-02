@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** July 02, 2021
 
-**Most Recent Version:** 1.2.0
+**Most Recent Version:** 1.2.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
@@ -83,6 +83,10 @@ don't care about overt cheating, that'd be the quicker option.
 
 
 ## Changelog
+
+**v1.2.1** - Jul 2, 2021
+* `None` variant now blocks dropping of seasonal event cosmetics from
+Joey Ultraviolet, Captain Haunt, Loot Ghosts, and Loot Hearts.
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
