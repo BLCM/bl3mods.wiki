@@ -79,6 +79,12 @@
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>
 - <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>
+- <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282019%29">Event Rewards: Bloody Harvest (2019)</a>
+- <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282020%29">Event Rewards: Bloody Harvest (2020)</a>
+- <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282020%29">Event Rewards: Broken Hearts (2020)</a>
+- <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282021%29">Event Rewards: Broken Hearts (2021)</a>
+- <a href="Event%20Rewards%3A%20Revenge%20of%20the%20Cartels%20%282020%29">Event Rewards: Revenge of the Cartels (2020)</a>
+- <a href="Event%20Rewards%3A%20Revenge%20of%20the%20Cartels%20%282021%29">Event Rewards: Revenge of the Cartels (2021)</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%2C%20Earl%27s%20Shop%2C%20and%20Vault%20Cards">Expanded Customization Pools: All but Mission Rewards, Earl&#x27;s Shop, and Vault Cards</a>

@@ -4,6 +4,12 @@
 
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Clear%20Skies%20Event%20Enabler">Clear Skies Event Enabler</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282019%29">Event Rewards: Bloody Harvest (2019)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282020%29">Event Rewards: Bloody Harvest (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282020%29">Event Rewards: Broken Hearts (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282021%29">Event Rewards: Broken Hearts (2021)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Revenge%20of%20the%20Cartels%20%282020%29">Event Rewards: Revenge of the Cartels (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Revenge%20of%20the%20Cartels%20%282021%29">Event Rewards: Revenge of the Cartels (2021)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
