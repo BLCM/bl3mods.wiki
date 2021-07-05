@@ -4,9 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** July 01, 2021
+**Last Updated:** July 05, 2021
 
-**Most Recent Version:** 4.0.0
+**Most Recent Version:** 4.0.1
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Weapons%20Gear%3A%20COMs">COMs</a>
 

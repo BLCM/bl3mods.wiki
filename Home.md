@@ -62,6 +62,7 @@ starting point.
   - <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
   - <a href="Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
   - <a href="Audio%20and%20Visual%3A%20Character%20Visuals">Character Visuals</a>
+  - <a href="Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 - Quality of Life
   - <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
   - <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
