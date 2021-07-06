@@ -13,13 +13,15 @@ The current list of valid categories you can put into your mod headers follows:
 | `mode-balance` | General Gameplay and Balance: Game Mode Balance
 | `scaling` | General Gameplay and Balance: Scaling Changes
 | `mayhem` | General Gameplay and Balance: Mayhem Mode Changes
-| `armsrace` | General Gameplay and Balance: Arms Race Changes
 | `element` | General Gameplay and Balance: Elements and Damage Types
 | `quest-changes` | General Gameplay and Balance: Quest Changes
 | `economy` | General Gameplay and Balance: Economy Changes
-| `event` | General Gameplay and Balance: Timed Event Changes
 | `gameplay` | General Gameplay and Balance: Other Gameplay Changes
 | `randomizer` | General Gameplay and Balance: Randomizers
+| `trials` | Activities: Trials / Proving Grounds
+| `takedowns` | Activities: Takedowns
+| `event` | Activities: Seasonal Events
+| `armsrace` | Activities: Arms Race
 | `char-overhaul` | Characters and Skills: Full Character Overhauls
 | `skill-system` | Characters and Skills: Skill System Changes
 | `char-beastmaster` | Characters and Skills: Beastmaster Changes

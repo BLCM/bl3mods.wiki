@@ -16,13 +16,14 @@ starting point.
   - <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
-  - <a href="General%20Gameplay%20and%20Balance%3A%20Arms%20Race%20Changes">Arms Race Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>
-  - <a href="General%20Gameplay%20and%20Balance%3A%20Timed%20Event%20Changes">Timed Event Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
+- Activities
+  - <a href="Activities%3A%20Seasonal%20Events">Seasonal Events</a>
+  - <a href="Activities%3A%20Arms%20Race">Arms Race</a>
 - Characters and Skills
   - <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
   - <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>

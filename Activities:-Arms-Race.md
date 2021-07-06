@@ -1,4 +1,4 @@
-# Borderlands 3: General Gameplay and Balance: Arms Race Changes
+# Borderlands 3: Activities: Arms Race
 
 [[Borderlands 3 Mods]]
 

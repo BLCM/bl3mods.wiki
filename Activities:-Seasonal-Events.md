@@ -1,4 +1,4 @@
-# Borderlands 3: General Gameplay and Balance: Timed Event Changes
+# Borderlands 3: Activities: Seasonal Events
 
 [[Borderlands 3 Mods]]
 
