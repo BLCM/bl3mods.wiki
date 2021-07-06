@@ -6,7 +6,7 @@
 
 **Most Recent Version:** 0.2.0
 
-**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Arms%20Race%20Changes">Arms Race Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
+**In Categories:** <a href="Activities%3A%20Arms%20Race">Arms Race</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 

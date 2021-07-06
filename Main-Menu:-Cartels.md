@@ -8,7 +8,7 @@
 
 **Most Recent Version:** 1.0.1
 
-**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Timed%20Event%20Changes">Timed Event Changes</a>, <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
+**In Categories:** <a href="Activities%3A%20Seasonal%20Events">Seasonal Events</a>, <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
