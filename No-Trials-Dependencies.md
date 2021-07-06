@@ -4,11 +4,11 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** July 06, 2021
 
 **Most Recent Version:** 1.0.0
 
-**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
+**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>, <a href="Activities%3A%20Trials%20%20%20Proving%20Grounds">Trials / Proving Grounds</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
@@ -67,6 +67,9 @@ out to the main menu and it should work then.
 
 
 ## Changelog
+
+Jul 6, 2021 *(no version number change)*
+* Added new `trials` mod category to mod header
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header

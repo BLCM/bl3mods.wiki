@@ -22,6 +22,7 @@ starting point.
   - <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 - Activities
+  - <a href="Activities%3A%20Trials%20%20%20Proving%20Grounds">Trials / Proving Grounds</a>
   - <a href="Activities%3A%20Seasonal%20Events">Seasonal Events</a>
   - <a href="Activities%3A%20Arms%20Race">Arms Race</a>
 - Characters and Skills
