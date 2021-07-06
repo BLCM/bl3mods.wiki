@@ -2,11 +2,11 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** July 01, 2021
+**Last Updated:** July 06, 2021
 
 **Most Recent Version:** 0.1.1
 
-**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
+**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Activities%3A%20Trials%20%20%20Proving%20Grounds">Trials / Proving Grounds</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
