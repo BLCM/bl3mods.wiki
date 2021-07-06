@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** July 06, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -45,6 +45,11 @@ for Siren COMs, Siren Skins/Heads, an Siren-specific anointments (you *will* sti
 This *should* adjust itself automatically whenever players enter/leave a co-op session,
 though that is currently untested by myself.
 
+**Note:** This does *not* apply to situations where a boss (or boss-like enemy) has a
+specific legendary COM drop.  For instance, the Hag of Fervor will continue to drop
+Zane's Shockerator COM.  My Boss Drop Randomizer mod would take care of those instances,
+but of course that also affects all other boss drops, so possibly not what you want.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/no_wasted_equipment/README.md)
 
 ## Description (from inside mod)
@@ -56,9 +61,14 @@ though that is currently untested by myself.
     customizations, or anointments for any character other than the one
     you're currently playing.  Theoretically this should work just fine
     in multiplayer, though I haven't tested it at all in that mode.
+    
+    This does *not* affect specific gear drops from named enemies/bosses!
 
 
 ## Changelog
+
+Jul 6, 2021 *(no version number change)*
+* Clarified named enemy drops in the mod header
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
