@@ -36,6 +36,7 @@
 - <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel">Iron Bear - Unlimited Fuel</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>

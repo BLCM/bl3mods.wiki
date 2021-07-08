@@ -5,3 +5,4 @@
 
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>
 - <a href="Faster%20COV%20Equip%20Speed">Faster COV Equip Speed</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel">Iron Bear - Unlimited Fuel</a>

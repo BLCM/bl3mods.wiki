@@ -1,0 +1,65 @@
+# Iron Bear - Unlimited Fuel
+
+**Author:** <a href="Stygian%20Emperor">Stygian Emperor</a>
+
+**Contact (email):** `stygianemperor at gmail dot com`
+
+**Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
+
+**Last Updated:** July 08, 2021
+
+**Most Recent Version:** 1.0.0
+
+**In Categories:** <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
+
+**License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/StygianEmperor_IronBearUnlimitedFuel.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+[Download from Nexus](https://www.nexusmods.com/borderlands3/mods/271) |
+----|
+
+## README
+
+Makes Iron Bear/Iron Cub use no fuel, so it will only leave if destroyed through damage or if exited by Moze.
+**Note:** This mod does not alter action skill cooldown; if Iron Bear leaves, it will take the normal amount of time to be usable again.
+
+[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/README.md)
+
+## Description (from inside mod)
+
+    DESCRIPTION
+    Makes Iron Bear/Iron Cub use no fuel, so it will only leave if destroyed through
+    damage or if exited by Moze. Note: This mod does not alter action skill cooldown;
+    if Iron Bear leaves, it will take the normal amount of time to be usable again.
+    
+    TO DO
+    - See if I can unlock Iron Cub's hardpoints while it is active, as otherwise
+      changing them will require Iron Cub to be destroyed or the player to zone.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/OeXFfKZ.png)](https://i.imgur.com/OeXFfKZ.png)
+
