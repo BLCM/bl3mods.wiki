@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** July 09, 2021
 
-**Most Recent Version:** 1.3.1
+**Most Recent Version:** 1.3.2
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 
@@ -78,6 +78,9 @@ Better Loot in your mod list.
 
 
 ## Changelog
+
+**v1.3.2** - Jul 9, 2021
+* Added Loot Hearts and Loot Ghosts
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
