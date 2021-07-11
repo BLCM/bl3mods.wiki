@@ -6,20 +6,25 @@
 
 **Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
 
-**Last Updated:** July 08, 2021
+**Last Updated:** July 11, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.0 FullRefund
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
+**Other mods with the same name:**
+
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by Stygian Emperor
+
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/StygianEmperor_IronBearUnlimitedFuel.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -42,7 +47,6 @@
 ## README
 
 Makes Iron Bear/Iron Cub use no fuel, so it will only leave if destroyed through damage or if exited by Moze.
-**Note:** This mod does not alter action skill cooldown; if Iron Bear leaves, it will take the normal amount of time to be usable again.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/README.md)
 
@@ -50,8 +54,12 @@ Makes Iron Bear/Iron Cub use no fuel, so it will only leave if destroyed through
 
     DESCRIPTION
     Makes Iron Bear/Iron Cub use no fuel, so it will only leave if destroyed through
-    damage or if exited by Moze. Note: This mod does not alter action skill cooldown;
-    if Iron Bear leaves, it will take the normal amount of time to be usable again.
+    damage or if exited by Moze.
+    
+    FULL REFUND
+    This version also makes Iron Bear have no cooldown time if you exit it early.
+    However, if Iron Bear is destroyed, it will take the normal amount of time to be
+    usable again.
     
     TO DO
     - See if I can unlock Iron Cub's hardpoints while it is active, as otherwise
@@ -61,5 +69,5 @@ Makes Iron Bear/Iron Cub use no fuel, so it will only leave if destroyed through
 ## Screenshots
 
 
-[![screenshot](https://i.imgur.com/OeXFfKZ.png)](https://i.imgur.com/OeXFfKZ.png)
+[![screenshot](https://i.imgur.com/N1PVWLT.png)](https://i.imgur.com/N1PVWLT.png)
 

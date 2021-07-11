@@ -5,4 +5,5 @@
 
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>
 - <a href="Faster%20COV%20Equip%20Speed">Faster COV Equip Speed</a>
-- <a href="Iron%20Bear%20-%20Unlimited%20Fuel">Iron Bear - Unlimited Fuel</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>
