@@ -2,11 +2,11 @@
 
 **Author:** <a href="Litch">Litch</a>
 
-**Last Updated:** January 11, 2021
+**Last Updated:** July 15, 2021
 
 **Most Recent Version:** 2.0.0
 
-**In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
+**In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Activities%3A%20Slaughters">Slaughters</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
