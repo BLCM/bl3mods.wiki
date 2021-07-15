@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
 - <a href="MayhemScaled%20StatuseffectDamage">MayhemScaled StatuseffectDamage</a>, by <a href="CZ47">CZ47</a>
 - <a href="No%20Elemental%20Penalties%20Bonuses">No Elemental Penalties/Bonuses</a>, by <a href="CZ47">CZ47</a>
 
