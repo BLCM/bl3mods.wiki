@@ -1,0 +1,27 @@
+# Authors
+
+- <a href="altef-4">altef-4</a>
+- <a href="Apocalyptech">Apocalyptech</a>
+- <a href="CZ47">CZ47</a>
+- <a href="DexManly">DexManly</a>
+- <a href="Elektrohund">Elektrohund</a>
+- <a href="EpicNNG">EpicNNG</a>
+- <a href="Grimm">Grimm</a>
+- <a href="Jalokin333">Jalokin333</a>
+- <a href="Litch">Litch</a>
+- <a href="lollixlii">lollixlii</a>
+- <a href="Lonemasterino">Lonemasterino</a>
+- <a href="niol">niol</a>
+- <a href="notrixatenza">notrixatenza</a>
+- <a href="Novenic">Novenic</a>
+- <a href="Phenom">Phenom</a>
+- <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="Rumo">Rumo</a>
+- <a href="screen%20names">screen names</a>
+- <a href="shadowevil">shadowevil</a>
+- <a href="skruntskrunt">skruntskrunt</a>
+- <a href="SSpyR">SSpyR</a>
+- <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="TheNiTrex">TheNiTrex</a>
+- <a href="ZetaDaemon">ZetaDaemon</a>
