@@ -93,6 +93,9 @@
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>
+- <a href="Fabricator%3A%20Eridium">Fabricator: Eridium</a>
+- <a href="Fabricator%3A%20Rapid-Fire">Fabricator: Rapid-Fire</a>
+- <a href="Fabricator%3A%20Replicator">Fabricator: Replicator</a>
 - <a href="Fast%20Levelling%3A%20Fast%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Fast Variant (very cheaty!)</a>
 - <a href="Fast%20Levelling%3A%20Faster%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Faster Variant (very cheaty!)</a>
 - <a href="Fast%20Levelling%3A%20Insane%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Insane Variant (very cheaty!)</a>

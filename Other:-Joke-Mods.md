@@ -5,6 +5,9 @@
 - <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fabricator%3A%20Eridium">Fabricator: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fabricator%3A%20Rapid-Fire">Fabricator: Rapid-Fire</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fabricator%3A%20Replicator">Fabricator: Replicator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
