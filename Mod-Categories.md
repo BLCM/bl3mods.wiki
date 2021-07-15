@@ -19,6 +19,7 @@ The current list of valid categories you can put into your mod headers follows:
 | `gameplay` | General Gameplay and Balance: Other Gameplay Changes
 | `randomizer` | General Gameplay and Balance: Randomizers
 | `trials` | Activities: Trials / Proving Grounds
+| `slaughters` | Activities: Slaughters
 | `takedowns` | Activities: Takedowns
 | `event` | Activities: Seasonal Events
 | `armsrace` | Activities: Arms Race
