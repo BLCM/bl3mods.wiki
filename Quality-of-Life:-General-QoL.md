@@ -37,5 +37,6 @@
 - <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Weighted%20Ammo%20Drop">Weighted Ammo Drop</a>, by <a href="Grimm">Grimm</a>
 - <a href="World%20Drop%20scales%20with%20your%20level">World Drop scales with your level</a>, by <a href="Grimm">Grimm</a>
 
