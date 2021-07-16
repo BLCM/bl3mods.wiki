@@ -6,6 +6,7 @@
 - <a href="DexManly">DexManly</a>
 - <a href="Elektrohund">Elektrohund</a>
 - <a href="EpicNNG">EpicNNG</a>
+- <a href="Freezer">Freezer</a>
 - <a href="Grimm">Grimm</a>
 - <a href="Jalokin333">Jalokin333</a>
 - <a href="Litch">Litch</a>
