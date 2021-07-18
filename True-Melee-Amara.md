@@ -2,7 +2,11 @@
 
 **Author:** <a href="CZ47">CZ47</a>
 
-**Last Updated:** June 23, 2021
+**Contact:** =]#7647
+
+**Last Updated:** July 18, 2021
+
+**Most Recent Version:** 1.0.2
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>
 
@@ -34,7 +38,7 @@
 
     This mod buffs Amara to be able to do True melee at endgame.
     Some changes:
-    -Find your center is 50% mult now (+1 point from the Breaker COM, makes this 200%)
+    -Find your center is 100% mult melee and 200% with +1 point from COM
     -no cooldown on Blitz
     -Personal space's V2 now applies to everything, including melee and Action skills
     -Forceful Expression also applies to everything
@@ -42,6 +46,7 @@
     -Kensei duration increase and other com buffs (COMs rework is planned)
     -Augments no longer penalize you for equipping them
     -Tempest shock %, Expedite and samsara is fixed to reflect their card values.
+    -Added Cryo and Slow immunity to Clear the Mind.
     
     Special thanks to Lonemasterino (PS hotfix help), RamenDeliveryTruck (FE hotfix) and the creators of the Redux mod (used as a reference to get started)
     
