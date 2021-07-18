@@ -2,7 +2,7 @@
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
-**Last Updated:** February 21, 2021
+**Last Updated:** July 18, 2021
 
 **Most Recent Version:** 1.0.0
 
