@@ -2,7 +2,7 @@
 
 **Author:** <a href="Grimm">Grimm</a>
 
-**Last Updated:** July 15, 2021
+**Last Updated:** July 20, 2021
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
