@@ -4,6 +4,7 @@
 
 
 - <a href="Bekah%20Buff">Bekah Buff</a>
+- <a href="Better%20Brainstormer">Better Brainstormer</a>
 - <a href="Full%20Auto%20Anarchy">Full Auto Anarchy</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>
 - <a href="More%20Max%20Ammo">More Max Ammo</a>
