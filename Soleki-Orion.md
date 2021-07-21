@@ -2,9 +2,9 @@
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
-**Last Updated:** July 18, 2021
+**Last Updated:** July 21, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
