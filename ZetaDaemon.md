@@ -10,6 +10,7 @@
 - <a href="More%20Max%20Ammo">More Max Ammo</a>
 - <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>
 - <a href="Orphan%20Maker">Orphan Maker</a>
+- <a href="Radiation%20Fire%20in%20the%20Skag%20Den%20%28Nuclear%20Fallout%29">Radiation Fire in the Skag Den (Nuclear Fallout)</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>
 - <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>
 - <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>
