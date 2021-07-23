@@ -7,6 +7,7 @@
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>, by <a href="Phenom">Phenom</a>
+- <a href="Melee%20Amara%20Adjustments">Melee Amara Adjustments</a>, by <a href="Freezer">Freezer</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
 - <a href="Nuclear%20Moze">Nuclear Moze</a>, by <a href="Freezer">Freezer</a>
