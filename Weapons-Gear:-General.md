@@ -33,4 +33,5 @@
 - <a href="Unlock%20Part%20Restrictions%20on%20Uniques%20and%20Legendaries">Unlock Part Restrictions on Uniques and Legendaries</a>, by <a href="Jalokin333">Jalokin333</a>
 - <a href="Ward%20Reborn">Ward Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="White%20Elephant%20Rework">White Elephant Rework</a>, by <a href="Freezer">Freezer</a>
 

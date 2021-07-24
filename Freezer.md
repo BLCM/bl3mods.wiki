@@ -7,3 +7,4 @@
 - <a href="Nuclear%20Moze">Nuclear Moze</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>
 - <a href="Ward%20Reborn">Ward Reborn</a>
+- <a href="White%20Elephant%20Rework">White Elephant Rework</a>
