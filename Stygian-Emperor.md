@@ -7,3 +7,4 @@
 - <a href="Faster%20COV%20Equip%20Speed">Faster COV Equip Speed</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>
+- <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>
