@@ -30,6 +30,7 @@
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Silent%20ActionSkill%20Cooldowns">Silent ActionSkill Cooldowns</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>

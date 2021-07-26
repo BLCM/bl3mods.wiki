@@ -7,6 +7,7 @@
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
+- <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Ward%20Reborn">Ward Reborn</a>, by <a href="Freezer">Freezer</a>
 
