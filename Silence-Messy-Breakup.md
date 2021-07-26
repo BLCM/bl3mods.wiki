@@ -12,6 +12,8 @@
 
 **In Categories:** <a href="Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>, <a href="Weapons%20Gear%3A%20Shields">Shields</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
 ## Download Methods
 
 <table>
@@ -44,12 +46,6 @@ Removes the GenIVIV-themed voice module from the Messy Breakup.
 
 ## Description (from inside mod)
 
-    Screenshot:
-    Nexus:
-    
-    License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-    License URL: https://creativecommons.org/licenses/by-sa/4.0/
-    
     DESCRIPTION
     Removes the GenIVIV-themed voice module from the Messy Breakup. Reverse-engineered
     from Apocalyptech's Silent Sellout mod.

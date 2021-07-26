@@ -12,6 +12,8 @@
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Weapons%20Gear%3A%20Heavy%20Weapons">Heavy Weapons</a>
 
+**License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
 ## Download Methods
 
 <table>
@@ -44,12 +46,6 @@ Removes player movement speed reduction from heavy weapons which cause it. (only
 
 ## Description (from inside mod)
 
-    Screenshot:
-    Nexus:
-    
-    License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-    License URL: https://creativecommons.org/licenses/by-sa/4.0/
-    
     DESCRIPTION
     Removes player movement speed reduction from Heavy Weapons which have it.
 
