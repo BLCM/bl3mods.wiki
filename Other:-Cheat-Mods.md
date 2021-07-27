@@ -55,6 +55,7 @@
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Really%20Lucky%207">Really Lucky 7</a>, by <a href="CZ47">CZ47</a>
+- <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

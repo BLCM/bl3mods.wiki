@@ -12,6 +12,7 @@
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
 - <a href="Nuclear%20Moze">Nuclear Moze</a>, by <a href="Freezer">Freezer</a>
 - <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
+- <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
 - <a href="Zane%20Anarchy">Zane Anarchy</a>, by <a href="SSpyR">SSpyR</a>
 
