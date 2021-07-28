@@ -6,9 +6,9 @@
 
 **Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
 
-**Last Updated:** July 26, 2021
+**Last Updated:** July 27, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
 
@@ -40,10 +40,9 @@
 
 Created by **Stygian Emperor**
 
-Replaces Moze's tier-4 passive skill, *Why Can't I Carry All These Grenades?*, with a skill that is actually useful to her at high levels: *Reactive Armor*, which increases Moze's and Iron Bear's/Cub's resistance to splash, fire, and radiation damage - including self-damage. I tried to get it to scale better and not have
-the in-game skill card basically *lie to you,* but it was not possible for someone like me who doesn't know what coding even is.
+Replaces Moze's tier-4 passive skill, *Why Can't I Carry All These Grenades?*, with a skill that is actually useful to her at high levels: *Reactive Armor*, which increases Moze's and Iron Bear's resistance to splash, fire, and radiation damage - including self-damage.
 
-If anyone knows how to make that happen, please let me know, and I'll give you **50%** of all the **store credit** this mod makes.
+Because **Grimm** helped me so much with the stats scaling, he gets **50%** of all the **store credit** this mod makes.
 
 **£££ LODS of EMONE £££**
 
@@ -51,23 +50,31 @@ If anyone knows how to make that happen, please let me know, and I'll give you *
 
 ## Description (from inside mod)
 
+    CHANGELOG
+    v1.0.1: Special thanks to Grimm for helping me with the code! He basically rewrote
+    the actual stats modification part for me so the rank curve is more satisfying and
+    so the real numbers are more accurate to the skill card.
+    
     DESCRIPTION
     Replaces Moze's tier 4 passive skill, Why Can't I Carry All These Grenades?, with a
     skill that's actually useful to her at high levels: Reactive Armor, which increases
-    Moze's and Iron Bear's/Cub's resistance to splash, fire, and radiation damage;
-    including self-damage. I tried to get it to scale better and not have the in-game
-    skill card lie to you but it was not possible for someone who doesn't know coding.
+    Moze's and Iron Bear's resistance to splash, fire, and radiation damage; including
+    self-damage.
     
-    Refer to the following table for actual numbers:
-                          ___________________________________________
-                          |              REACTIVE ARMOR             ‡
-                          |            RESISTANCE BY RANK           ‡                       --> off the charts! -->
-                          |------1------|------2------|------3------‡-----*4*-----|-----*5*-----|-----*6*-----|-----*7*-----|-----*8*-----|
-    SPLASH/RADIATION/FIRE | 27%/ 6%/ 6% | 30%/12%/12% | 33%/17%/17% ‡ 36%/21%/21% | 39%/25%/25% | 41%/29%/29% | 43%/32%/32% | 45%/35%/35% |
+    Refer to the following chart for actual numbers, as the splash resistance varies
+    slightly from the value displayed in-game (except for at rank 3):
+              ___________________
+              |  REACTIVE ARMOR ‡
+              | RESISTANCE/RANK ‡   --> off the charts! -->
+    (TYPE)    |---1---|---2---|---3---‡--*4*--|--*5*--|--*6*--|--*7*--|--*8*--|
+    SPLASH    | 14.3% | 25.0% | 33.3% ‡ 40.0% | 45.5% | 50.0% | 53.8% | 57.1% |
+    RADIATION |  6.2% | 11.8% | 16.7% ‡ 21.1% | 25.0% | 28.6% | 31.8% | 34.8% |
+    FIRE      |  6.2% | 11.8% | 16.7% ‡ 21.1% | 25.0% | 28.6% | 31.8% | 34.8% |
     
     *Ranks above 3 can only be legitimately attained through the Grenadier class mod.*
     
     MECHANICS
+    
     Damage resistance is calculated with diminishing returns. Formula: 1-(1/(1+Value)) where Value is a decimal (Thanks CZ47)
 
 
@@ -80,11 +87,4 @@ If anyone knows how to make that happen, please let me know, and I'll give you *
 
 ## Changelog
 
-Created by **Stygian Emperor**
-
-Replaces Moze's tier-4 passive skill, *Why Can't I Carry All These Grenades?*, with a skill that is actually useful to her at high levels: *Reactive Armor*, which increases Moze's and Iron Bear's/Cub's resistance to splash, fire, and radiation damage - including self-damage. I tried to get it to scale better and not have
-the in-game skill card basically *lie to you,* but it was not possible for someone like me who doesn't know what coding even is.
-
-If anyone knows how to make that happen, please let me know, and I'll give you **50%** of all the **store credit** this mod makes.
-
-**£££ LODS of EMONE £££**
+**v1.0.1** (7/27/2021)**:** The stats increase more satisfyingly per rank, and the skill card's claim that your splash resistance is only double your fire/rad resistance until rank 3 is more accurate.
