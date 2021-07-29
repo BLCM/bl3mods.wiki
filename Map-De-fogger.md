@@ -2,7 +2,7 @@
 
 **Author:** <a href="Novenic">Novenic</a>
 
-**Last Updated:** May 12, 2021
+**Last Updated:** July 29, 2021
 
 **Most Recent Version:** 1.0
 
@@ -52,7 +52,7 @@ To have all crew challenges revealed, use Apocalyptech's [Always Visible Challen
 ## Screenshots
 
 
-[![screenshot](https://imgur.com/LLVmCw3)](https://imgur.com/LLVmCw3)
+[![screenshot](https://i.imgur.com/LLVmCw3.png)](https://i.imgur.com/LLVmCw3.png)
 
 
 
