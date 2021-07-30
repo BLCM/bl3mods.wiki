@@ -6,7 +6,7 @@
 
 **Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
 
-**Last Updated:** July 29, 2021
+**Last Updated:** July 30, 2021
 
 **Most Recent Version:** 1.0.1
 
@@ -76,7 +76,7 @@ Because **Grimm** helped me so much with the stats scaling, he gets **50%** of a
     
     *Ranks above 3 can only be legitimately attained through the Grenadier class mod.*
     
-    (From my testing, it seems like the splash and other elemental resistances stack when hit by an elemental splash, though I'm not sure whether that's linearly.)
+    (From my testing, it seems like the splash and other elemental resistances stack when hit by an elemental splash, though I'm not sure whether that's additively.)
     
     MECHANICS
     
