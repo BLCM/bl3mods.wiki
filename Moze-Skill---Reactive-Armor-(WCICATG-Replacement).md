@@ -6,7 +6,7 @@
 
 **Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
 
-**Last Updated:** July 27, 2021
+**Last Updated:** July 29, 2021
 
 **Most Recent Version:** 1.0.1
 
@@ -36,6 +36,9 @@
 </tr>
 </table>
 
+[Download from Nexus](https://www.nexusmods.com/borderlands3/mods/274) |
+----|
+
 ## README
 
 Created by **Stygian Emperor**
@@ -63,15 +66,17 @@ Because **Grimm** helped me so much with the stats scaling, he gets **50%** of a
     
     Refer to the following chart for actual numbers, as the splash resistance varies
     slightly from the value displayed in-game (except for at rank 3):
-              ___________________
-              |  REACTIVE ARMOR ‡
-              | RESISTANCE/RANK ‡   --> off the charts! -->
+              _________________________
+              |     REACTIVE ARMOR    ‡
+              |    RESISTANCE/RANK    ‡        --> off the charts! -->
     (TYPE)    |---1---|---2---|---3---‡--*4*--|--*5*--|--*6*--|--*7*--|--*8*--|
     SPLASH    | 14.3% | 25.0% | 33.3% ‡ 40.0% | 45.5% | 50.0% | 53.8% | 57.1% |
     RADIATION |  6.2% | 11.8% | 16.7% ‡ 21.1% | 25.0% | 28.6% | 31.8% | 34.8% |
     FIRE      |  6.2% | 11.8% | 16.7% ‡ 21.1% | 25.0% | 28.6% | 31.8% | 34.8% |
     
     *Ranks above 3 can only be legitimately attained through the Grenadier class mod.*
+    
+    (From my testing, it seems like the splash and other elemental resistances stack when hit by an elemental splash, though I'm not sure whether that's linearly.)
     
     MECHANICS
     
