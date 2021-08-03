@@ -15,3 +15,4 @@
 - <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>
 - <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>
 - <a href="Soleki%20Orion">Soleki Orion</a>
+- <a href="Stacking%20Rage%20And%20Recover">Stacking Rage And Recover</a>

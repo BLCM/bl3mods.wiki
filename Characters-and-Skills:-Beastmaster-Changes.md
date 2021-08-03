@@ -13,4 +13,5 @@
 - <a href="PetZilla">PetZilla</a>, by <a href="Phenom">Phenom</a>
 - <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
 - <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
+- <a href="Stacking%20Rage%20And%20Recover">Stacking Rage And Recover</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 
