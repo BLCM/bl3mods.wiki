@@ -38,6 +38,7 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Leave%20No%20Trace%20No%20Cooldown">Leave No Trace No Cooldown</a>, by <a href="CZ47">CZ47</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>

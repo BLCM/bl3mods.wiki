@@ -4,7 +4,7 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** July 18, 2021
+**Last Updated:** August 03, 2021
 
 **Most Recent Version:** 1.0.2
 
