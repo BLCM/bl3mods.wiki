@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** August 06, 2021
 
-**Most Recent Version:** 1.3.1
+**Most Recent Version:** 1.4.0
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -81,6 +81,9 @@ me if you have any questions about that!
 
 
 ## Changelog
+
+**v1.4.0** - Aug 6, 2021
+* Updated for Vault Card 2 items.
 
 **v1.3.1** - Jun 16, 2021
 * Added contact info to mod header and translation files
