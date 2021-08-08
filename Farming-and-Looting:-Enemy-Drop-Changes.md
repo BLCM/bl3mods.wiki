@@ -11,6 +11,7 @@
 - <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customizations%3A%20Only%20Heads%20and%20Skins">Customizations: Only Heads and Skins</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Drop%20fixes%20-%20Soulrender">Drop fixes - Soulrender</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>, by <a href="Apocalyptech">Apocalyptech</a>
