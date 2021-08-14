@@ -9,15 +9,11 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
-- <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_WithModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_WithModifiers.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
-- <a href="Borderlands%203%262%20%28from%20B3%262_VanillaMayhem_NoModifiers.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_VanillaMayhem_NoModifiers.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
-- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
-- <a href="Borderlands%203%262%20%28from%20B3%262_NoMayhem.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_NoMayhem.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
-- <a href="Borderlands%203%262%20%28from%20B3%262_RescaledMayhem_LessWorldDrop.bl3hotfix%29">Borderlands 3&amp;2 (from B3&amp;2_RescaledMayhem_LessWorldDrop.bl3hotfix)</a>, by <a href="Grimm">Grimm</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Main%20Quest%20Dialog%20Skip">Main Quest Dialog Skip</a>, by <a href="Grimm">Grimm</a>
 - <a href="Map%20De-fogger">Map De-fogger</a>, by <a href="Novenic">Novenic</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
