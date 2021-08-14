@@ -6,7 +6,7 @@
 
 **Contact (Discord):** 𝔖𝔱𝔶𝔤𝔦𝔞𝔫 𝔈𝔪𝔭𝔢𝔯𝔬𝔯#1500 (also try Stygian Emperor#1500)
 
-**Last Updated:** August 04, 2021
+**Last Updated:** August 13, 2021
 
 **Most Recent Version:** 1.0.0
 
@@ -35,6 +35,9 @@
 </td>
 </tr>
 </table>
+
+[Download from Nexus](https://www.nexusmods.com/borderlands3/mods/274) |
+----|
 
 ## README
 
