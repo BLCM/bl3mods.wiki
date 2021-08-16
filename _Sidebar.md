@@ -32,6 +32,7 @@
   - <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>
   - <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>
   - <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>
+  - <a href="Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>
 - Weapons/Gear
   - <a href="Weapons%20Gear%3A%20General">General</a>
   - <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>

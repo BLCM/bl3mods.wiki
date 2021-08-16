@@ -21,6 +21,7 @@
 - <a href="screen%20names">screen names</a>
 - <a href="shadowevil">shadowevil</a>
 - <a href="skruntskrunt">skruntskrunt</a>
+- <a href="SpiderLenny">SpiderLenny</a>
 - <a href="SSpyR">SSpyR</a>
 - <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="TheGigaMaster">TheGigaMaster</a>

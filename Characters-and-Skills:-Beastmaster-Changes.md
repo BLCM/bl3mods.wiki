@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Custom%20Loader%20Names">Custom Loader Names</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>

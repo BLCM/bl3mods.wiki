@@ -18,6 +18,7 @@
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guardian%20Rank%20Effect%20Changes">Guardian Rank Effect Changes</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="No%20Elemental%20Penalties%20Bonuses">No Elemental Penalties/Bonuses</a>, by <a href="CZ47">CZ47</a>

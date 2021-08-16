@@ -11,6 +11,7 @@
 - <a href="Anointment%20Re-Roll%20Cost%3A%2050">Anointment Re-Roll Cost: 50</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Slots">Better Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -39,6 +40,7 @@
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Modtest%20Char%20Setup%20%28at%20beginning%20of%20the%20game%29">Modtest Char Setup (at beginning of the game)</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -55,6 +57,7 @@
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Really%20Lucky%207">Really Lucky 7</a>, by <a href="CZ47">CZ47</a>
 - <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

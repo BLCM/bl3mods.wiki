@@ -10,6 +10,8 @@
 - <a href="Gear%20Randomizer%3A%20Grenades">Gear Randomizer: Grenades</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Shields">Gear Randomizer: Shields</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Weapons">Gear Randomizer: Weapons</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gun%20Gun">Gun Gun</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Less%20Guaranteed%20Gun%20Accessoires">Less Guaranteed Gun Accessoires</a>, by <a href="Jalokin333">Jalokin333</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>

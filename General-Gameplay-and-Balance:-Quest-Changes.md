@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mission%20Reward%20Randomizer">Mission Reward Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Trials%20Dependencies">No Trials Dependencies</a>, by <a href="Apocalyptech">Apocalyptech</a>
