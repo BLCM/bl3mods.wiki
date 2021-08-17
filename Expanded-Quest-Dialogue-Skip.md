@@ -2,7 +2,7 @@
 
 **Author:** <a href="SpiderLenny">SpiderLenny</a>
 
-**Last Updated:** August 16, 2021
+**Last Updated:** August 17, 2021
 
 **In Categories:** <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 

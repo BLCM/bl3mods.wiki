@@ -9,4 +9,5 @@
 - <a href="Gun%20Gun">Gun Gun</a>
 - <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>
 - <a href="Muze%20COM%20Buff">Muze COM Buff</a>
+- <a href="Non-Maliwan%20Charge%20Speed">Non-Maliwan Charge Speed</a>
 - <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>

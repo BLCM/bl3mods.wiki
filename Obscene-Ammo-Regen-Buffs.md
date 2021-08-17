@@ -2,7 +2,7 @@
 
 **Author:** <a href="SpiderLenny">SpiderLenny</a>
 
-**Last Updated:** August 16, 2021
+**Last Updated:** August 17, 2021
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>, <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
