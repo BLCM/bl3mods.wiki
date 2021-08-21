@@ -3,5 +3,6 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
+- <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 
