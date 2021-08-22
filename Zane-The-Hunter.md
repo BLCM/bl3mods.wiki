@@ -2,9 +2,9 @@
 
 **Author:** <a href="PHM2D">PHM2D</a>
 
-**Last Updated:** August 19, 2021
+**Last Updated:** August 21, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
 
@@ -34,16 +34,15 @@
 
 ## Description (from inside mod)
 
-    This is my first hotfix mod after learning how to mod Borderlands 3 yesterday.
-    It makes the following changes related to Zane's skills:
-    
+    This hotfix mod makes the following changes related to Zane's skills:
     - Commitment Stack 5x
+    - Donnybrook Stack 5x
     - Violent Speed Stack 5x
     - Violent Violence Stack 5x
     - Death Follows Close 50% Bonus
-    - Death Follows Close 15 Seconds Cooldown
+    - Death Follows Close 17 Seconds Cooldown
     
-    Thanks to these people I was able to understand how most of the things work:
+    Kudos to:
     Eklipze
     CraZy Marty 695
     Bra2ha

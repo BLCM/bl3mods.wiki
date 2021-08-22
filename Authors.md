@@ -2,6 +2,7 @@
 
 - <a href="altef-4">altef-4</a>
 - <a href="Apocalyptech">Apocalyptech</a>
+- <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
 - <a href="CZ47">CZ47</a>
 - <a href="DexManly">DexManly</a>
 - <a href="Elektrohund">Elektrohund</a>

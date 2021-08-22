@@ -39,6 +39,7 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Key%20Eridium%20Fabricator">Key Eridium Fabricator</a>, by <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
