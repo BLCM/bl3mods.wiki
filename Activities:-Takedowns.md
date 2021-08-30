@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>

@@ -12,6 +12,7 @@
 - <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Slots">Better Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
