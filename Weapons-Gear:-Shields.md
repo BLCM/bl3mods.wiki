@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
 - <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
 - <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="No%20Projected%20Shields">No Projected Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
