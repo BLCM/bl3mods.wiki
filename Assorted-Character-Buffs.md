@@ -2,7 +2,7 @@
 
 **Author:** <a href="SpiderLenny">SpiderLenny</a>
 
-**Last Updated:** August 16, 2021
+**Last Updated:** August 31, 2021
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 

@@ -5,6 +5,7 @@
 - <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fastball%20buff">Fastball buff</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Gear%20Randomizer%3A%20Artifacts">Gear Randomizer: Artifacts</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Class%20Mods">Gear Randomizer: Class Mods</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Grenades">Gear Randomizer: Grenades</a>, by <a href="SSpyR">SSpyR</a>

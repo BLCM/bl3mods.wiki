@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Advanced%20Damage%20Avoidance">Advanced Damage Avoidance</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%201">Anointment Re-Roll Cost: 1</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%2010">Anointment Re-Roll Cost: 10</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%20100">Anointment Re-Roll Cost: 100</a>, by <a href="Apocalyptech">Apocalyptech</a>
