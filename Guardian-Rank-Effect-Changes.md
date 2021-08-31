@@ -2,7 +2,7 @@
 
 **Author:** <a href="SpiderLenny">SpiderLenny</a>
 
-**Last Updated:** August 16, 2021
+**Last Updated:** August 31, 2021
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 

@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **August 31, 2021 01:35 PM +0000 (UTC)**
+this site was: **August 31, 2021 09:25 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -24,5 +24,5 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - WARNING: Unknown key "credits" in `lollixlii/Oldschool Mayhem/Oldschool Mayhem.bl3hotfix`
 - WARNING: Unknown key "link" in `TheGigaMaster/Guardian Angel Nerf/Guardian Angel Nerf 250%.bl3hotfix`
 - WARNING: Unknown key "link" in `TheGigaMaster/Guardian Angel Nerf/Guardian Angel Nerf 400%.bl3hotfix`
-- WARNING: Unknown key "note" in `SpiderLenny/Expanded_Dialog_Skip.bl3hotfix`
+- WARNING: Unknown key "note 2" in `SpiderLenny/Expanded_Dialog_Skip.bl3hotfix`
 - WARNING: Unknown key "usage" in `screen names/Standalone Third Person.bl3hotfix`
