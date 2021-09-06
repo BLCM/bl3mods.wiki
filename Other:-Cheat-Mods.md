@@ -21,6 +21,10 @@
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cheaper%20Slots">Cheaper Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Diamond%20Chest%3A%20Eridium%20Cost">Diamond Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Free%20Cost">Diamond Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Golden%20Key%20Cost">Diamond Chest: Golden Key Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Money%20Cost">Diamond Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Fast%20Levelling%3A%20Fast%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Fast Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fast%20Levelling%3A%20Faster%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Faster Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fast%20Levelling%3A%20Insane%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Insane Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -33,6 +37,9 @@
 - <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gold%20Chest%3A%20Eridium%20Cost">Gold Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Gold%20Chest%3A%20Free%20Cost">Gold Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Gold%20Chest%3A%20Money%20Cost">Gold Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Health%20Gate%20Remover">Health Gate Remover</a>, by <a href="Lonemasterino">Lonemasterino</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>

@@ -3,6 +3,10 @@
 [[Borderlands 3 Mods]]
 
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Diamond%20Chest%3A%20Eridium%20Cost">Diamond Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Free%20Cost">Diamond Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Golden%20Key%20Cost">Diamond Chest: Golden Key Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Money%20Cost">Diamond Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -11,6 +15,9 @@
 - <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%2C%20Earl%27s%20Shop%2C%20and%20Vault%20Cards">Expanded Customization Pools: All but Mission Rewards, Earl&#x27;s Shop, and Vault Cards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Gold%20Chest%3A%20Eridium%20Cost">Gold Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Gold%20Chest%3A%20Free%20Cost">Gold Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Gold%20Chest%3A%20Money%20Cost">Gold Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Legendaries%20No%20World%20Drop">Legendaries No World Drop</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Manufacturer%20Lock%3A%20Atlas">Manufacturer Lock: Atlas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Manufacturer%20Lock%3A%20COV">Manufacturer Lock: COV</a>, by <a href="Apocalyptech">Apocalyptech</a>
