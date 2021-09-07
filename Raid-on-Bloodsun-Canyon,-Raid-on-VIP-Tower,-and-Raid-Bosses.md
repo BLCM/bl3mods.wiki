@@ -2,9 +2,9 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
-**Last Updated:** March 15, 2021
+**Last Updated:** September 06, 2021
 
-**Most Recent Version:** 1.4.0
+**Most Recent Version:** 1.4.1
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
@@ -77,34 +77,6 @@ spongey raid boss fight makes you deserving of dedicated drops.
     stronger, and drop a lot more loot.
     
     Balance help is appreciated
-    
-    TODOS:
-    [X] Captain Traunt Drops
-    [X] Demoskagon Drops
-    [X] Urist McEnforcer
-    [X] One punch drops?
-    [X] Trufflemunch drops
-    [X] Lavender Crawly seemed broken?
-    [X] Multiplayer demoskagon weird
-    [X] add kratch
-    [X] Beans?
-    [X] Buff Chupab
-    [X] Trials?
-    [X] Rax
-    [X] Max
-    [X] El Dragon
-    [X] Power Rangers
-    [X] Psycho Billies
-    [X] Sera of whatever isn't dropping loot?
-    [X] Katagawa Ball
-    [X] Arbalist weak
-    [X] Chupa drops too much
-    [X] Demoskagon drops too much
-    [X] Test Trials again
-    [X] Test Traunt again
-    [ ] Heckle?
-    [ ] Too strong militant near one punch
-    [ ] Eista spawns loot in a meaningful way
     
     This stuff is all bespoke stolen code ##################
 

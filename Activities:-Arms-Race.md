@@ -11,5 +11,8 @@
 - <a href="Boss%20Race">Boss Race</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="MurdercaneTime_doublemurdertime.csv">MurdercaneTime_doublemurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="MurdercaneTime_fastmurdertime.csv">MurdercaneTime_fastmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="MurdercaneTime_growmurdertime.csv">MurdercaneTime_growmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Stronger%20Enemies%20Arms%20Race">Stronger Enemies Arms Race</a>, by <a href="CZ47">CZ47</a>
 

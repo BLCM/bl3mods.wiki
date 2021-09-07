@@ -12,6 +12,9 @@
 - <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>
 - <a href="Chubby%20Mayhem">Chubby Mayhem</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>
+- <a href="MurdercaneTime_doublemurdertime.csv">MurdercaneTime_doublemurdertime.csv</a>
+- <a href="MurdercaneTime_fastmurdertime.csv">MurdercaneTime_fastmurdertime.csv</a>
+- <a href="MurdercaneTime_growmurdertime.csv">MurdercaneTime_growmurdertime.csv</a>
 - <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>
 - <a href="True%20Trials">True Trials</a>
