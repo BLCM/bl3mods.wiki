@@ -40,6 +40,7 @@
 - <a href="Gold%20Chest%3A%20Eridium%20Cost">Gold Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Gold%20Chest%3A%20Free%20Cost">Gold Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Gold%20Chest%3A%20Money%20Cost">Gold Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Guardian%204N631%20No%20Longer%20Long%20Distance">Guardian 4N631 No Longer Long Distance</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Health%20Gate%20Remover">Health Gate Remover</a>, by <a href="Lonemasterino">Lonemasterino</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>

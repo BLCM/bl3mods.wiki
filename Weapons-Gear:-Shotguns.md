@@ -5,6 +5,7 @@
 - <a href="Better%20Brainstormer">Better Brainstormer</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Full%20Auto%20Anarchy">Full Auto Anarchy</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Garcia%20goes%20RATATATATATA">Garcia goes RATATATATATA</a>, by <a href="Grimm">Grimm</a>
+- <a href="Guardian%204N631%20No%20Longer%20Long%20Distance">Guardian 4N631 No Longer Long Distance</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Guardian%20Angel%20250%25%20Nerf">Guardian Angel 250% Nerf</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Guardian%20Angel%20400%25%20Nerf">Guardian Angel 400% Nerf</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Orphan%20Maker">Orphan Maker</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

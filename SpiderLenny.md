@@ -7,6 +7,7 @@
 - <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>
 - <a href="Fastball%20buff">Fastball buff</a>
+- <a href="Guardian%204N631%20No%20Longer%20Long%20Distance">Guardian 4N631 No Longer Long Distance</a>
 - <a href="Guardian%20Rank%20Effect%20Changes">Guardian Rank Effect Changes</a>
 - <a href="Gun%20Gun">Gun Gun</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>
