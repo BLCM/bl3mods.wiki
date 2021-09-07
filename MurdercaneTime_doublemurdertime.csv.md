@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/skruntskrunt/bossrace/doublemurdertime.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/skruntskrunt/murdertime/doublemurdertime.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace">View on Github</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/murdertime">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -34,22 +34,19 @@
 
 ## README
 
-So do you want to get in a boss race? Arm's Race with different mobs!
-Bosses! With their loot! Spawns named enemies in the place of normal
-Arm's race mobs, except for Skags and Spider Ants. Also makes Chubby
-Skags common in arm's race.
+Changes the timing of the Arm's Race murdercane and its radius.
 
-I win 10% of the games. It's hard. You should also try different seeds
-by clicking the read more link 42 different configurations are
-available to try.
+Choose fast, double, or grow for different timings and behaviours.
 
-For more seeds visit this page:
-https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace
+* Fast: 30 seconds per change and transition
+* Grow: it grows quickly and stays there a while before it collapses on itself and shrinks quickly.
+* Double: Doubles the transitions and stable times of the mudercane
 
-Dying too much? Go find some chubby skags, go to the sewer arena, and
-then go from there.
+Using a simple CSV file you can also specify your own time and generate your own mod!
 
-[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bossrace/README.md)
+This is best used with bossrace, where you might need a little more time to deal with those heavy mobs.
+
+[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/murdertime/README.md)
 
 ## Description (from inside mod)
 
@@ -60,21 +57,8 @@ then go from there.
 
 ## Changelog
 
-**v0.2.1** - 2021-06-16
-* Fixed some spawn issues.
-* Added new mobs, removed a bunch of mobs that block Plunderdome and Watertreatment plant
-
-**v0.2.0** - 2021-05-25
-* Green Chests! Your starting chest is green.
-* Added new mobs, removed a bunch of mobs that block Plunderdome and Watertreatment plant
-
-**v0.1.2** - 2021-04-27
-* More tuning and removal of enemies that cause problems
-* Trying to avoid lockups in Plunderdome and Watertreatment plant
-
-**v0.1.1** - 2021-04-22
-* Trying to avoid lockups in Plunderdome and Watertreatment plant
-
 **v0.1.0** - 2021-04-18
-* Boss Race released
-* Tiers of enemy difficulty
+* MurderCaneTime released
+* Fast: 30 seconds per change and transition
+* Grow: it grows quickly and stays there a while before it collapses on itself and shrinks quickly.
+* Double: Doubles the transitions and stable times of the mudercane
