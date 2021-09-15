@@ -2,9 +2,9 @@
 
 **Author:** <a href="PHM2D">PHM2D</a>
 
-**Last Updated:** September 12, 2021
+**Last Updated:** September 15, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Weapons%20Gear%3A%20COMs">COMs</a>
 
@@ -34,6 +34,9 @@
 
 ## Description (from inside mod)
 
-    This hotfix mod makes the following changes to the skills of the operative class mods:
+    This hotfix mod makes the following changes to the skills of the operative class mod Seein' Dead:
     Violent Violence	replaced by	Commitment
     Playing Dirty	replaced by	Good Misfortune
+    
+    Kudos to:
+    dex_manly
