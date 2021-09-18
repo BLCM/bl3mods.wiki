@@ -7,6 +7,7 @@
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
