@@ -1,0 +1,37 @@
+# Terror no effects
+
+**Author:** <a href="Bra2ha">Bra2ha</a>
+
+**Last Updated:** September 27, 2021
+
+**Most Recent Version:** 1.0.1
+
+**In Categories:** <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
+
+**License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Bra2ha/Terror_no_FX.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Bra2ha">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    Disables the applied terror sound and visual effects
