@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="4P%20Health%20in%20Solo%20Mode">4P Health in Solo Mode</a>, by <a href="CZ47">CZ47</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Big%20Kick%20Energy">Disable Mayhem Modifier (Easy): Big Kick Energy</a>, by <a href="Apocalyptech">Apocalyptech</a>
