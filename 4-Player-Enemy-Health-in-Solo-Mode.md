@@ -1,10 +1,10 @@
-# 4 Player Health in Solo Mode
+# 4 Player Enemy Health in Solo Mode
 
 **Author:** <a href="CZ47">CZ47</a>
 
 **Contact:** =]#7647
 
-**Last Updated:** September 28, 2021
+**Last Updated:** September 29, 2021
 
 **Most Recent Version:** 2.0.0
 

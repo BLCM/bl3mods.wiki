@@ -4,7 +4,7 @@
 
 - <a href="3000%20hyperion%20slaughter">3000 hyperion slaughter</a>, by <a href="altef-4">altef-4</a>
 - <a href="3000%20mobs%20count%20scale%20%20%20spawn%20randomizer">3000 mobs count scale / spawn randomizer</a>, by <a href="altef-4">altef-4</a>
-- <a href="4%20Player%20Health%20in%20Solo%20Mode">4 Player Health in Solo Mode</a>, by <a href="CZ47">CZ47</a>
+- <a href="4%20Player%20Enemy%20Health%20in%20Solo%20Mode">4 Player Enemy Health in Solo Mode</a>, by <a href="CZ47">CZ47</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20blue">Arm&#x27;s Race Starter Chest: blue</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>, by <a href="skruntskrunt">skruntskrunt</a>

@@ -4,7 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** September 18, 2021
+**Last Updated:** September 29, 2021
+
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>, <a href="Activities%3A%20Takedowns">Takedowns</a>
 
