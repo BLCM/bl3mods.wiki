@@ -17,7 +17,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Mayhem/4P%20Health%20in%20Solo%20Mode.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Mayhem/4P%20Enemy%20Health%20in%20Solo%20Mode.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
