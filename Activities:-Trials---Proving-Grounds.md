@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Boss%20Trials%3A%20All%20Trials">Boss Trials: All Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Trials%3A%20Cunning%20seed%201">Boss Trials: Cunning seed 1</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Trials%3A%20Cunning%20seed%2042">Boss Trials: Cunning seed 42</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Trials%3A%20Fervor%20seed%201">Boss Trials: Fervor seed 1</a>, by <a href="skruntskrunt">skruntskrunt</a>
