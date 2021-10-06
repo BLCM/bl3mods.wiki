@@ -15,6 +15,7 @@
 - <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Less%20Guaranteed%20Gun%20Accessoires">Less Guaranteed Gun Accessoires</a>, by <a href="Jalokin333">Jalokin333</a>
 - <a href="Less%20Snowball">Less Snowball</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>

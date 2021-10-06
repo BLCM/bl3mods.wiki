@@ -29,6 +29,7 @@
 - <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guardian%20Rank%20Effect%20Changes">Guardian Rank Effect Changes</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="No%20Elemental%20Penalties%20Bonuses">No Elemental Penalties/Bonuses</a>, by <a href="CZ47">CZ47</a>
 - <a href="Reduced%20SpawnDelay%20MTD">Reduced SpawnDelay MTD</a>, by <a href="CZ47">CZ47</a>

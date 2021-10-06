@@ -8,6 +8,7 @@
 - <a href="Drop%20fixes%20-%20Soulrender">Drop fixes - Soulrender</a>
 - <a href="Full%20Auto%20Anarchy">Full Auto Anarchy</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>
+- <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>
 - <a href="More%20Max%20Ammo">More Max Ammo</a>
 - <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>
 - <a href="Orphan%20Maker">Orphan Maker</a>

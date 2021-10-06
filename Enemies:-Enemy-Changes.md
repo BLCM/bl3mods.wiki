@@ -21,6 +21,7 @@
 - <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Overhaul">Mayhem Overhaul</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
