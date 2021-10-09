@@ -5,6 +5,8 @@
 - <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Custom%20Loader%20Names">Custom Loader Names</a>, by <a href="CZ47">CZ47</a>
 - <a href="Drop%20fixes%20-%20Soulrender">Drop fixes - Soulrender</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Fix%20DLC%20Shield%20Drops">Fix DLC Shield Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>

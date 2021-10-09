@@ -4,9 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** July 01, 2021
+**Last Updated:** October 09, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>
 

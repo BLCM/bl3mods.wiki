@@ -5,6 +5,8 @@
 
 - <a href="Bekah%20Buff">Bekah Buff</a>
 - <a href="Better%20Brainstormer">Better Brainstormer</a>
+- <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>
+- <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>
 - <a href="Drop%20fixes%20-%20Soulrender">Drop fixes - Soulrender</a>
 - <a href="Full%20Auto%20Anarchy">Full Auto Anarchy</a>
 - <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>

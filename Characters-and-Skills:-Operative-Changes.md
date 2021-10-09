@@ -4,6 +4,8 @@
 
 - <a href="%22Fixing%22%20Commitment%20and%20Phalanx%20Stacking">&quot;Fixing&quot; Commitment and Phalanx Stacking</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="CalmCoolCollected%20Techspert">CalmCoolCollected Techspert</a>, by <a href="DexManly">DexManly</a>
 - <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
