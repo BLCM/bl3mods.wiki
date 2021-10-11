@@ -38,4 +38,6 @@
 - <a href="True%20Trials">True Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
