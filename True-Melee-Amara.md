@@ -40,8 +40,8 @@
     
     Personal space's V2 bonus now applies to everything instead of just bullets, including melee and Action skills.
     Forceful Expression now grants Amara 40% bonus elemental damage. This bonus element applies to all damagesources.
-    Fixed Samsara to now grant Amara Max### Health % Regen instead of Missing Health % Regen.
-    Fixed Deep Well to grant ### 20% Heat per Shot for COV weapons instead of ### 15% =)
+    Fixed Samsara to now grant Amara Max-Health % Regen instead of Missing Health % Regen.
+    Fixed Deep Well to grant -20% Heat per Shot for COV weapons instead of -15% =)
     Fixed Tempest to now grant Amara 10% shock per point instead of 8%.
     Fixed Expedite to grant Amara 30% AS Cooldown per AS Damage kill. Ascendant currently does NOT boost this further.
     Buffed Restless from 5% to 12% per point.
