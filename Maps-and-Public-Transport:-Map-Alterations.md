@@ -17,5 +17,4 @@
 - <a href="Less%20Punishing%20Guardian%20Takedown%20Platforming">Less Punishing Guardian Takedown Platforming</a>, by <a href="DexManly">DexManly</a>
 - <a href="No%20Hidden%20Eridium">No Hidden Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
-- <a href="QuickChange%20Station%20in%20Slaughters%20and%20Trials">QuickChange Station in Slaughters and Trials</a>, by <a href="CZ47">CZ47</a>
 
