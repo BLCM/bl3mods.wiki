@@ -6,7 +6,7 @@
 
 **Last Updated:** October 11, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Other%3A%20Joke%20Mods">Joke Mods</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>
 
