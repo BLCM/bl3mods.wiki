@@ -142,6 +142,7 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>
 - <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>
+- <a href="No%20Hidden%20Eridium">No Hidden Eridium</a>
 - <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>
 - <a href="No%20Panting">No Panting</a>
 - <a href="No%20Projected%20Shields">No Projected Shields</a>

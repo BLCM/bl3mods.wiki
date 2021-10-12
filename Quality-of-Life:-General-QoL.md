@@ -21,6 +21,7 @@
 - <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="No%20DOT%20Screams">No DOT Screams</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="No%20Guardian%20Skill%20Point%20Notification%20or%20XP%20bar">No Guardian/Skill Point Notification or XP bar</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="No%20Hidden%20Eridium">No Hidden Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20More%20Sparkles">No More Sparkles</a>, by <a href="Novenic">Novenic</a>
 - <a href="No%20Panting">No Panting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
