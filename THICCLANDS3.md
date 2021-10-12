@@ -33,3 +33,17 @@
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    This mod replaces the Mayhem Modifier "Galaxy Brain" with "Taste of Defeet".
+    
+    This modifier scales up the feet of all entities that make use of the "L_Foot" and "R_Foot" Bone by x3.
+    (When scaling the number too high up, you'll find that characters sink into the floor.)
+    This mod also adds the ability to increase feetsize dynamically when equipping either the Girth Blaster or the Buttplug.
+    
+    No, this was not my idea, don't ask.
+     
+    IMPORTANT NOTE: The mayhem modifier sometimes only applies after you load into a map, swap away and back to this modifier 
+    OR swap to this modifier if you weren't already on it.
+    This modifier will then persist on map travel etc, but will be removed again on save quitting at which time you need to reapply the process above.
