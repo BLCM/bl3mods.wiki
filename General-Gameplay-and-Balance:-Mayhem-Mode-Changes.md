@@ -45,6 +45,8 @@
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Slayer%20Modifier%20Booster%20Change">Slayer Modifier Booster Change</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Taste%20of%20Defeet">Taste of Defeet</a>, by <a href="CZ47">CZ47</a>
+- <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
 - <a href="Undo%20Mayhem%20Loot%20Hotfix%20%28April%208%2C%202021%29">Undo Mayhem Loot Hotfix (April 8, 2021)</a>, by <a href="notrixatenza">notrixatenza</a>
 - <a href="World%20Drop%20scales%20with%20your%20level">World Drop scales with your level</a>, by <a href="Grimm">Grimm</a>
 
