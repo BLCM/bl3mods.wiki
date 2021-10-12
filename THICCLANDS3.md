@@ -33,3 +33,18 @@
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    This mod replaces the Mayhem Modifier "Galaxy Brain" with "THICCLANDS3".
+    
+    This modifier scales up the thighs of all entities that make use of the "L_Thigh", "R_Thigh", "L_Hip" and "R_Hip" Bone by x2. (Ava Excluded)
+    Don't ask.
+    (When scaling the number too high up, you'll find that characters sink into the floor.)
+    This mod also adds the ability to thicken thighs dynamically when equipping either the Girth Blaster or the Buttplug.
+    
+    Mayhem 11 has an easy modifier to get easier access this mod without having to deal with other modifiers.
+
+    IMPORTANT NOTE: The mayhem modifier sometimes only applies after you load into a map, swap away and back to this modifier 
+    OR swap to this modifier if you weren't already on it.
+    This modifier will then persist on map travel etc, but will be removed again on save quitting at which time you need to reapply the process above.
