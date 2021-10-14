@@ -10,5 +10,6 @@
 - <a href="Boss%20Trials%3A%20Fervor%20seed%2042">Boss Trials: Fervor seed 42</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Trials%3A%20Instinct%20seed%2042">Boss Trials: Instinct seed 42</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="No%20Trials%20Dependencies">No Trials Dependencies</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="QuickChange%20Station%20in%20Slaughters%20and%20Trials">QuickChange Station in Slaughters and Trials</a>, by <a href="CZ47">CZ47</a>
 - <a href="True%20Trials">True Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
 
