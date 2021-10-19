@@ -40,6 +40,8 @@ rushes!
 
 Works well with True Trials mod.
 
+Check out the modder's cut True Trials mod to have a thematicly nice experience.
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/skruntskrunt/bosstrials/README.md)
 
 ## Description (from inside mod)
@@ -50,6 +52,11 @@ Works well with True Trials mod.
 
 
 ## Changelog
+
+**v0.1.2** - 2021-10-19
+* Curate a 4 sets of working trials, all 6 trials work!
+* Made a creators cut where I hand chose mobs and kept the trials thematic.
+* Enables non-random generation of boss trials
 
 **v0.1.1** - 2021-10-02
 * Curate a set of working trials, all 6 trials work!
