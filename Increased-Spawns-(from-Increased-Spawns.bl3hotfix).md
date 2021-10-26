@@ -57,6 +57,7 @@
     However, as soon as you kill a Wotan completely, there will be no new spawns.
     Every 2s a new Kraken appears, same reason. Kraken keeps spawning until you killed them all.
     In 2 and 3 player, you get +1 Wotan and Kraken, in 4 player/true takedown you get +2 Wotans/Kraken.
+    This value is before the multiplier of the mod. (So upto 5 x 3 = 15 Wotans in True Takedown with this mod).
     
     To increase/decrease the spawns to your liking,
     change "BaseValueScale=5" to "BaseValueScale=x"
