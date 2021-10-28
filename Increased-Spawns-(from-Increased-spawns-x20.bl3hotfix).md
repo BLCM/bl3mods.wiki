@@ -4,9 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** October 25, 2021
+**Last Updated:** October 28, 2021
 
-**Most Recent Version:** 1.2.1
+**Most Recent Version:** 1.2.2
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>, <a href="Activities%3A%20Takedowns">Takedowns</a>
 
@@ -53,11 +53,11 @@
 
     By Default all spawns are multiplied by 20.
     Wotan and Kraken also multiply now, but with a delay.
-    Every 5s a new Wotan appears, the game gets too laggy if he spawns instantly over and over again.
+    Every 6s a new Wotan appears, the game gets too laggy if he spawns instantly over and over again.
     However, as soon as you kill a Wotan completely, there will be no new spawns.
-    Every 2s a new Kraken appears, same reason. Kraken keeps spawning until you killed them all.
+    Every 3s a new Kraken appears, same reason. Kraken keeps spawning until you killed them all.
     In 2 and 3 player, you get +1 Wotan and Kraken, in 4 player/true takedown you get +2 Wotans/Kraken.
-    This value is before the multiplier of the mod. 
+    This value is before the multiplier of the mod. (So upto 5 x 3 = 15 Wotans in True Takedown with this mod).
     
     To increase/decrease the spawns to your liking,
     change "BaseValueScale=20" to "BaseValueScale=x"
@@ -73,5 +73,5 @@
     Maps this is verified to be working on: Both Takedowns, Circles of slaughter and Arms Race
     Currently doesn't work on the Proving grounds =(
     
-    Want more preset spawn changes?
+    Want more preset spawn changes other than x20?
     Check 'em out here: https://github.com/CZ-47/bl3mods-1/tree/master/CZ47/Increased%20Spawns
