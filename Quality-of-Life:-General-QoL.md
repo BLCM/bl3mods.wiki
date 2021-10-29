@@ -12,6 +12,7 @@
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Faster%20NPCs">Faster NPCs</a>, by <a href="CZ47">CZ47</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Quest%20Dialog%20Skip">Main Quest Dialog Skip</a>, by <a href="Grimm">Grimm</a>
