@@ -9,6 +9,7 @@
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Ascetic%20Pocket%20Knife%20-%20melee%20slam%20artifact">Ascetic Pocket Knife - melee slam artifact</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Boss%20Race">Boss Race</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Boss%20Rush%20Slaughter%203000%3A%20Billy%20and%20the%20Clone-a-saurus">Boss Rush Slaughter 3000: Billy and the Clone-a-saurus</a>, by <a href="skruntskrunt">skruntskrunt</a>
@@ -39,6 +40,7 @@
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
 - <a href="True%20Trials">True Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Universl%20coms%20in%20arms%20race%20starter%20chest">Universl coms in arms race starter chest</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>

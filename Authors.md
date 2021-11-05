@@ -10,6 +10,7 @@
 - <a href="EpicNNG">EpicNNG</a>
 - <a href="Freezer">Freezer</a>
 - <a href="Grimm">Grimm</a>
+- <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Jalokin333">Jalokin333</a>
 - <a href="Litch">Litch</a>
 - <a href="lollixlii">lollixlii</a>

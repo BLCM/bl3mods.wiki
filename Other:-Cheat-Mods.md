@@ -81,6 +81,8 @@
 - <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Taste%20of%20Defeet">Taste of Defeet</a>, by <a href="CZ47">CZ47</a>
 - <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
+- <a href="Universl%20COMS">Universl COMS</a>, by <a href="Itzsmugg">Itzsmugg</a>
+- <a href="Universl%20coms%20in%20arms%20race%20starter%20chest">Universl coms in arms race starter chest</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>, by <a href="Phenom">Phenom</a>
 - <a href="Unlimited%20Vehicles%20Boost">Unlimited Vehicles Boost</a>, by <a href="Phenom">Phenom</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
