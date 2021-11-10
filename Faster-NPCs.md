@@ -4,9 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** October 30, 2021
+**Last Updated:** November 09, 2021
 
-**Most Recent Version:** 1.0.1
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -36,7 +36,7 @@
 
 ## Description (from inside mod)
 
-    Sets the movespeed to twice that of the Vault Hunters for Typhon, Claptrap, Lilith, Clay, Maya and Ava.
+    Sets the movespeed to twice that of the Vault Hunters for Typhon, Claptrap, Lilith, Lorelei, Clay, Maya and Ava.
     
     Shoutout to Apocalyptech! Made use of his Movement Speed Cheats mod to create this mod.
     

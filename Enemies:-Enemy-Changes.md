@@ -25,6 +25,7 @@
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Raid%20on%20the%20Maliwan%20Takedown">Raid on the Maliwan Takedown</a>, by <a href="CZ47">CZ47</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Big-lands%20%282.0x%29">Sizemod: NPC Big-lands (2.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Giant-lands%20%285.0x%29">Sizemod: NPC Giant-lands (5.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
