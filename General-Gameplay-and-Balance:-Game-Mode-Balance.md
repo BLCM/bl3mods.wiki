@@ -2,7 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="4%20Player%20Enemy%20Health%20in%20Solo%20Mode">4 Player Enemy Health in Solo Mode</a>, by <a href="CZ47">CZ47</a>
+- <a href="4%20Player%20Health%20in%201P%2C%202P%20%26%203P%20Lobbies">4 Player Health in 1P, 2P &amp; 3P Lobbies</a>, by <a href="CZ47">CZ47</a>
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
