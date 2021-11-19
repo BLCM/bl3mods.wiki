@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** November 19, 2021
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -57,8 +57,12 @@ shields, grenade mods, COMs, and relics.
 
 ## Changelog
 
+**v1.1.0** - Nov 19, 2021
+* Updated with compatibility with yesterday's Vault Card 3 update, which
+changed how the machines decide their loot pools.
+
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header
 
-**v1.0.0** - May 7, 2020
+**v1.0.0** - May 7, 2021
 * Initial release
