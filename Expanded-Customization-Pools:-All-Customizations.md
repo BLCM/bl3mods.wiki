@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 11, 2021
+**Last Updated:** November 19, 2021
 
-**Most Recent Version:** 1.5.1
+**Most Recent Version:** 1.6.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -91,6 +91,9 @@ dropping from their vanilla pool.
 
 
 ## Changelog
+
+**v1.6.0** - Nov 19, 2021
+* Updated with Vault Card 3 (and related) cosmetics
 
 **v1.5.1** - Aug 11, 2021
 * Updated with some Heads that were bundled with the VC2 update but overlooked here.

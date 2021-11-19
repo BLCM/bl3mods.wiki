@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 06, 2021
+**Last Updated:** November 19, 2021
 
-**Most Recent Version:** 1.4.0
+**Most Recent Version:** 1.5.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -64,7 +64,7 @@ abbreviations are:
 * tor
 * vla
 
-This mod has been updated as far as DLC6 (Director's Cut).
+This mod has been updated as far as Vault Card 3.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/loot_changes/manufacturer_lock/README.md)
 
@@ -90,6 +90,9 @@ This mod has been updated as far as DLC6 (Director's Cut).
 
 
 ## Changelog
+
+**v1.5.0** - Nov 19, 2021
+* Updated with Vault Card 3 guns
 
 **v1.4.0** - Aug 6, 2021
 * Updated with Vault Card 2 guns
