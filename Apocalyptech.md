@@ -70,6 +70,7 @@
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Rogue%20Lite">Disable Mayhem Modifier (Very Hard): Rogue Lite</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>
 - <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>
+- <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>
