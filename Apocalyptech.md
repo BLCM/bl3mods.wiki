@@ -4,6 +4,7 @@
 
 
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>
+- <a href="All%20Weapons%20Can%20Anoint">All Weapons Can Anoint</a>
 - <a href="Alternate%20Scaling%3A%20BL1">Alternate Scaling: BL1</a>
 - <a href="Alternate%20Scaling%3A%20BL2">Alternate Scaling: BL2</a>
 - <a href="Alternate%20Scaling%3A%20TPS">Alternate Scaling: TPS</a>
