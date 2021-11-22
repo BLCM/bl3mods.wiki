@@ -64,6 +64,7 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Extreme%20Improvements">Movement Speed Cheats - Extreme Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Moze%20Skill%20-%20Reactive%20Armor%20-%2060%25%20Resistance%20Branch%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>

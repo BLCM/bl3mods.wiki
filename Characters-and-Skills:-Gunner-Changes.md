@@ -11,6 +11,7 @@
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Moze%20Skill%20-%20Reactive%20Armor%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Moze%20Skill%20-%20Reactive%20Armor%20-%2060%25%20Resistance%20Branch%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Nuclear%20Moze">Nuclear Moze</a>, by <a href="Freezer">Freezer</a>
 - <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Radiation%20Fire%20in%20the%20Skag%20Den%20%28Nuclear%20Fallout%29">Radiation Fire in the Skag Den (Nuclear Fallout)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

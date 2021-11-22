@@ -9,6 +9,7 @@
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>
 - <a href="Moze%20Skill%20-%20Reactive%20Armor%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor (WCICATG Replacement)</a>
+- <a href="Moze%20Skill%20-%20Reactive%20Armor%20-%2060%25%20Resistance%20Branch%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a>
 - <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>
 - <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>
 - <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>
