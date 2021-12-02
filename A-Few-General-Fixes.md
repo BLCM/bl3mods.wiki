@@ -4,9 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** November 18, 2021
+**Last Updated:** December 01, 2021
 
-**Most Recent Version:** 1.0.1
+**Most Recent Version:** 1.0.2
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Weapons%20Gear%3A%20Shields">Shields</a>
 

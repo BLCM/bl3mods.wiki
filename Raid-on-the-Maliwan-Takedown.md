@@ -4,9 +4,9 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** November 10, 2021
+**Last Updated:** December 01, 2021
 
-**Most Recent Version:** 1.0.1
+**Most Recent Version:** 1.1.1
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>, <a href="Activities%3A%20Takedowns">Takedowns</a>
 
@@ -38,12 +38,11 @@
 
     In this mod most enemies in the Maliwan Takedown have been replaced by enemies of the same class but higher difficulty
     or a unique variant of said class. (Regular Trooper > Atomic)
+    All mob spawns have been tripled too.
     
     Additionally The Valkyries had a buff to their combined health and now have 20B Armor and 10B Shield in True/4P MTD.
     Wotan has been buffed to have 100B health in total across all his phases and instead of just 1 Wotan, you'll be facing 2 in True TD (or 2P+ lobbies)
+    Wotan's healthpool has also been redistributed so that his shieldbars are tankier. Total health still 100B
     
     I highly recommend using my SpawnDelay remover mod so there's less downtime between fights:
     https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Takedown/Reduced%20SpawnDelay%20MTD.bl3hotfix
-    
-    If you want even more spawns/denser mobbing, use my Increased Spawns Mod alongside this.
-    https://github.com/BLCM/bl3mods/wiki/Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29

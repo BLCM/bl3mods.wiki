@@ -1,12 +1,12 @@
-# 4 Player Health in 1P, 2P & 3P Lobbies
+# 4 Player Enemy Health in 1P, 2P & 3P Lobbies
 
 **Author:** <a href="CZ47">CZ47</a>
 
 **Contact:** =]#7647
 
-**Last Updated:** November 12, 2021
+**Last Updated:** December 01, 2021
 
-**Most Recent Version:** 2.1.0
+**Most Recent Version:** 2.1.1
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
