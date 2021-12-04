@@ -11,4 +11,5 @@
 - <a href="Smaller%20HUD">Smaller HUD</a>, by <a href="Elektrohund">Elektrohund</a>
 - <a href="Smaller%20HUD%20-%20No%20XP%20Bar">Smaller HUD - No XP Bar</a>, by <a href="Elektrohund">Elektrohund</a>
 - <a href="Smaller%20HUD%20-%20No%20XP%20Bar%20or%20Crosshair">Smaller HUD - No XP Bar or Crosshair</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="Vendor%20Crash%20Temp%20Fix">Vendor Crash Temp Fix</a>, by <a href="CZ47">CZ47</a>
 

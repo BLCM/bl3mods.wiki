@@ -15,5 +15,6 @@
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
 - <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
+- <a href="Vendor%20Crash%20Temp%20Fix">Vendor Crash Temp Fix</a>, by <a href="CZ47">CZ47</a>
 - <a href="Woodblocker%27s%20lost%20buff">Woodblocker&#x27;s lost buff</a>, by <a href="CZ47">CZ47</a>
 
