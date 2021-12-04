@@ -4,7 +4,7 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** December 01, 2021
+**Last Updated:** December 04, 2021
 
 **Most Recent Version:** 1.1.1
 
@@ -46,3 +46,5 @@
     
     I highly recommend using my SpawnDelay remover mod so there's less downtime between fights:
     https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Takedown/Reduced%20SpawnDelay%20MTD.bl3hotfix
+    
+    Shoutout to SkruntSkrunt! Inspiration/idea based off of their mods.
