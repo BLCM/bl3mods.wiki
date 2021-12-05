@@ -6,7 +6,7 @@
 
 **Last Updated:** December 04, 2021
 
-**Most Recent Version:** 1.1.1
+**Most Recent Version:** 1.1.2
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>, <a href="Activities%3A%20Takedowns">Takedowns</a>
 
