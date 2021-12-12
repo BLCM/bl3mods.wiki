@@ -7,6 +7,8 @@
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>
+- <a href="Boss%20Guardian%20Takedown%3A%20DLC3%20Invasion">Boss Guardian Takedown: DLC3 Invasion</a>
+- <a href="Boss%20Guardian%20Takedown%3A%20Modders%20Cut">Boss Guardian Takedown: Modders Cut</a>
 - <a href="Boss%20Race">Boss Race</a>
 - <a href="Boss%20Rush%20Slaughter%203000%3A%20Billy%20and%20the%20Clone-a-saurus">Boss Rush Slaughter 3000: Billy and the Clone-a-saurus</a>
 - <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>

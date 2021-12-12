@@ -2,6 +2,8 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Boss%20Guardian%20Takedown%3A%20DLC3%20Invasion">Boss Guardian Takedown: DLC3 Invasion</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Guardian%20Takedown%3A%20Modders%20Cut">Boss Guardian Takedown: Modders Cut</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Guaranteed%20Rare%20Spawns">Guaranteed Rare Spawns</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
