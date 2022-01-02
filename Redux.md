@@ -2,7 +2,7 @@
 
 **Author:** <a href="EpicNNG">EpicNNG</a>
 
-**Last Updated:** January 01, 2022
+**Last Updated:** January 02, 2022
 
 **Most Recent Version:** 1.2.4
 
