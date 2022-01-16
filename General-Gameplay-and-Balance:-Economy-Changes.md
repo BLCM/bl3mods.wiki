@@ -10,6 +10,7 @@
 - <a href="Anointment%20Re-Roll%20Cost%3A%2025">Anointment Re-Roll Cost: 25</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%2050">Anointment Re-Roll Cost: 50</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Better%20Slots">Better Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cheaper%20Eridium%20Economy">Cheaper Eridium Economy</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -5,6 +5,7 @@
 - <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
 - <a href="Amara%202.0">Amara 2.0</a>, by <a href="CZ47">CZ47</a>
 - <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Melee%20Amara%20Adjustments">Melee Amara Adjustments</a>, by <a href="Freezer">Freezer</a>
 - <a href="Radiation%20Amara">Radiation Amara</a>, by <a href="CZ47">CZ47</a>

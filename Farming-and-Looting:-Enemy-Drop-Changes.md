@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chubby%20Mayhem">Chubby Mayhem</a>, by <a href="skruntskrunt">skruntskrunt</a>

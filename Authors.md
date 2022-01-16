@@ -1,5 +1,6 @@
 # Authors
 
+- <a href="Aaron0000">Aaron0000</a>
 - <a href="altef-4">altef-4</a>
 - <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Bra2ha">Bra2ha</a>

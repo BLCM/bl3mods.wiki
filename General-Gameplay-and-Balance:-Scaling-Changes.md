@@ -6,6 +6,7 @@
 - <a href="Alternate%20Scaling%3A%20BL1">Alternate Scaling: BL1</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Alternate%20Scaling%3A%20BL2">Alternate Scaling: BL2</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Alternate%20Scaling%3A%20TPS">Alternate Scaling: TPS</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
 - <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
