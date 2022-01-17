@@ -6,7 +6,7 @@
 
 **Last Updated:** January 17, 2022
 
-**Most Recent Version:** 1.0.3
+**Most Recent Version:** 1.0.4
 
 **In Categories:** <a href="Activities%3A%20Arms%20Race">Arms Race</a>, <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>, <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -59,7 +59,7 @@ Doubled the base melee damage and base slam damage, while base slide damage has 
     CREDITS:
     Apocalyptech - For lending a hand to figuring out some stuff, as well as the Mayhem Mode Config Tool, removing Mayhem bonuses on gear, full-auto Torgue assault rifles, full-tuao on the Edirian Fabricator, Beef Plisken's loot fix, ammo drop adjustments, the Siren COM blank part fix, some DLC enemies not dropping shields, and the database from which I obtained a lot of information.
     CZ47 - For lending a hand to figuring out some stuff, as well as the Monkey Do fixes, some changes to the Pet Loader pet bonuses, removing damage/cooldown penalties from Amara's augments, the Vendor Crash Pseudo-Fix, and Faster NPCs.
-    ZetaDaemon - For lending a hand to figuring out some stuff as well as fixing burst-fire delay getting increased by some skills instead of reduced.
+    ZetaDaemon - For lending a hand to figuring out some stuff as well as fixing burst-fire delay getting increased by some skills instead of reduced and providing a fix for the Action-Skill-End-Element anoints' number not changing to reflect the correct value.
     Grimm, apple 1417 - For lending a hand to figuring out some stuff.
     Stygian Emperor - For removing movement speed penalties on Atlas and Vladof heavy weapons.
     LoneMasterino - For making the Shooting Star shield's projectiles not collide with level geometry.
