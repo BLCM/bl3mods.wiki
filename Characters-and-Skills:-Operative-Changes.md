@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="%22Fixing%22%20Commitment%20and%20Phalanx%20Stacking">&quot;Fixing&quot; Commitment and Phalanx Stacking</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
 - <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

@@ -4,11 +4,11 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** December 01, 2021
+**Last Updated:** January 17, 2022
 
-**Most Recent Version:** 1.0.2
+**Most Recent Version:** 2.0.0
 
-**In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Weapons%20Gear%3A%20Shields">Shields</a>
+**In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Weapons%20Gear%3A%20Shields">Shields</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
@@ -43,6 +43,6 @@
     Deep well -20% Heat Per Shot instead of -15%
     Ion Loader now provides proper damagereduction instead of increased damage intake
     All Loaders scale with Barbaric Yawp
+    Sheer Will's on crit bonus now also applies to Mntis
     Shooting Star Shield works on all maps (Credits to Lonemasterino for this one)
-    
-    Amara
+    Plus Ultra, Loop of 4N631 and the All-in Shield now work with Zane's and Fl4k's purple Tree Action Skills
