@@ -36,9 +36,7 @@
 
 ## README
 
-Fixed The Iron Bank and Praemunitus not decreasing the heat rate of COV weapons and made them display the heat reduction on the skill card.
-
-Made Deep Well display the heat reduction on the skill card.
+Reverted most of the changes to the Flakker's explosions. It now shoots out slightly further away while accelerating slightly slower than normal. Damage has also been adjusted slightly.
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/README.md)
 
@@ -78,6 +76,4 @@ Made Deep Well display the heat reduction on the skill card.
 
 ## Changelog
 
-Fixed The Iron Bank and Praemunitus not decreasing the heat rate of COV weapons and made them display the heat reduction on the skill card.
-
-Made Deep Well display the heat reduction on the skill card.
+Reverted most of the changes to the Flakker's explosions. It now shoots out slightly further away while accelerating slightly slower than normal. Damage has also been adjusted slightly.
