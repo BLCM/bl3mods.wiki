@@ -10,6 +10,7 @@
 - <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
+- <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>

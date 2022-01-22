@@ -6,6 +6,7 @@
 - <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
 - <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="CalmCoolCollected%20Techspert">CalmCoolCollected Techspert</a>, by <a href="DexManly">DexManly</a>

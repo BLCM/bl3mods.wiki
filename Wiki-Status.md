@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **January 21, 2022 11:45 PM +0000 (UTC)**
+this site was: **January 22, 2022 11:05 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -27,6 +27,7 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - WARNING: Unknown key "credit" in `notrixatenza/UndoMayhemLootHotfix.bl3hotfix`
 - WARNING: Unknown key "credits" in `lollixlii/Fixed Weapon Cards/Fixed Weapon Cards.bl3hotfix`
 - WARNING: Unknown key "credits" in `lollixlii/Oldschool Mayhem/Oldschool Mayhem.bl3hotfix`
+- WARNING: Unknown key "credits" in `shadowevil/BL3UCP.bl3hotfix`
 - WARNING: Unknown key "link" in `TheGigaMaster/Guardian Angel Nerf/Guardian Angel Nerf 250%.bl3hotfix`
 - WARNING: Unknown key "link" in `TheGigaMaster/Guardian Angel Nerf/Guardian Angel Nerf 400%.bl3hotfix`
 - WARNING: Unknown key "note 2" in `SpiderLenny/Expanded_Dialog_Skip.bl3hotfix`
