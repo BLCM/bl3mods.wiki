@@ -36,6 +36,11 @@
 
 ## Description (from inside mod)
 
-    Main Mod Files
-    
-    Fl4k
+    Borderlands 3 Unofficial Community Patch is meant to be a simple and brief overhaul mod pack to improve the game without touching the balance of the weapons & items.
+
+It includes a lot of mods from around the community and it is meant to be a similar experience to a Gearbox patch, except this time, it is from people around the community.
+
+Credits: CZ47, Lonemastereno, EpicNNG, SSpyR, Apocalyptech, dex_manly, Elektrohund, ZetaDaemon
+
+
+Make sure to install B3HM to run this mod! https://www.nexusmods.com/borderlands3/mods/244/
