@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** January 21, 2022
+**Last Updated:** January 22, 2022
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.1.1
 
 **In Categories:** <a href="Activities%3A%20Arms%20Race">Arms Race</a>, <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>, <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -36,7 +36,7 @@
 
 ## README
 
-The numbers listed going from here down may not be 100% accurate in some cases. It may something like "Accuracy increased by 200%" but that doesn't mean it'll have an Accuracy of 200%+. Take the numbers with a grain of salt.
+(Includes the vast majority of the Unofficial Communty Patch's changes other than Red-Text Explainer and the smaller HUD Size, so you do not need to run the Unofficial Community Patch at the same time as this mod.)
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/README.md)
 
@@ -67,6 +67,7 @@ The numbers listed going from here down may not be 100% accurate in some cases. 
     tbj_quag, JoeForLong, ki11erSix, shadowevil - For playtesting and/or giving feedback.
     EpicNNG - For allowing me to use his code for making the Psycho Stabber's projectiles deal melee damage, for helping me fix an issue with the Nukem, and for making Redux which was useful for referring to when dealing with certain lines of code.
     SSpyR - For making the Borderlands 3 Object Explorer, which proved immensely useful for investigating almost everything adjusted in this file.
+    Any contributors to the Unofficial Community Patch (for Borderlands 3) that haven't already been previously mentioned.
     c0dycode - For making the Borderlands 3 Hotfix Manager.
     Lootlemon.com - Good information source for Borderlands 3 gear and skills.
     
@@ -77,4 +78,4 @@ The numbers listed going from here down may not be 100% accurate in some cases. 
 
 ## Changelog
 
-The numbers listed going from here down may not be 100% accurate in some cases. It may something like "Accuracy increased by 200%" but that doesn't mean it'll have an Accuracy of 200%+. Take the numbers with a grain of salt.
+(Includes the vast majority of the Unofficial Communty Patch's changes other than Red-Text Explainer and the smaller HUD Size, so you do not need to run the Unofficial Community Patch at the same time as this mod.)
