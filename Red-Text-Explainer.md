@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** November 19, 2021
+**Last Updated:** January 22, 2022
 
-**Most Recent Version:** 1.5.0
+**Most Recent Version:** 1.6.0
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -81,6 +81,13 @@ me if you have any questions about that!
 
 
 ## Changelog
+
+**v1.6.0** - Jan 22, 2022
+* Updated formatting:
+* Starts on the next line, rather than inline with the red text
+* Uses a pink color
+* Italicized
+* Changed Beacon to "all effects on card" text; our addition was redundant
 
 **v1.5.0** - Nov 19, 2021
 * Updated for Vault Card 3 items.
