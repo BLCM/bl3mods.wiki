@@ -7,7 +7,8 @@
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Boss%20Race">Boss Race</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>

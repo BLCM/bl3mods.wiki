@@ -2,7 +2,8 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
