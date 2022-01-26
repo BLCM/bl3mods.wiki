@@ -4,7 +4,7 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** January 25, 2022
+**Last Updated:** January 26, 2022
 
 **Most Recent Version:** 1.1.7
 
