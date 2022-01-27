@@ -31,6 +31,7 @@
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="SnS%20Replaces%20CoV">SnS Replaces CoV</a>, by <a href="Novenic">Novenic</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unlock%20Part%20Restrictions%20on%20Uniques%20and%20Legendaries">Unlock Part Restrictions on Uniques and Legendaries</a>, by <a href="Jalokin333">Jalokin333</a>
 - <a href="Ward%20Reborn">Ward Reborn</a>, by <a href="Freezer">Freezer</a>
