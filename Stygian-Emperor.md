@@ -13,3 +13,4 @@
 - <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>
 - <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>
 - <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>
+- <a href="SmartBear%20-%20Full-Size%20Iron%20Cub">SmartBear - Full-Size Iron Cub</a>

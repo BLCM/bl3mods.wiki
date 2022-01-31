@@ -18,4 +18,5 @@
 - <a href="Nuclear%20Moze">Nuclear Moze</a>, by <a href="Freezer">Freezer</a>
 - <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Radiation%20Fire%20in%20the%20Skag%20Den%20%28Nuclear%20Fallout%29">Radiation Fire in the Skag Den (Nuclear Fallout)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="SmartBear%20-%20Full-Size%20Iron%20Cub">SmartBear - Full-Size Iron Cub</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 
