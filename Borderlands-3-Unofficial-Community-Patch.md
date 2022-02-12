@@ -4,9 +4,9 @@
 
 **Contact:** shadowevil#9998
 
-**Last Updated:** January 22, 2022
+**Last Updated:** February 12, 2022
 
-**Most Recent Version:** 1.0.1
+**Most Recent Version:** 1.1
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
@@ -36,8 +36,7 @@
 
 ## README
 
-    1. Included a new version of Red Text Explainer (looks nicer now)
-    2. Removed Redundant Atlas Fast Travel mods.
+    INDIVIDUAL VERSION CHANGELOG:
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/shadowevil/readme.mb)
 
@@ -50,5 +49,4 @@
 
 ## Changelog
 
-1. Included a new version of Red Text Explainer (looks nicer now)
-2. Removed Redundant Atlas Fast Travel mods.
+INDIVIDUAL VERSION CHANGELOG:

@@ -34,12 +34,10 @@
 
 ## README
 
-    1. Included a new version of Red Text Explainer (looks nicer now)
-    2. Removed Redundant Atlas Fast Travel mods.
+    INDIVIDUAL VERSION CHANGELOG:
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/shadowevil/readme.mb)
 
 ## Changelog
 
-1. Included a new version of Red Text Explainer (looks nicer now)
-2. Removed Redundant Atlas Fast Travel mods.
+INDIVIDUAL VERSION CHANGELOG:
