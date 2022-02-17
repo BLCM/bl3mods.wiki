@@ -36,9 +36,13 @@
 
 ## README
 
-    INDIVIDUAL VERSION CHANGELOG:
+Borderlands 3 Unofficial Community Patch is meant to be a simple and brief overhaul mod pack to improve the game without touching the balance of the weapons & items.
 
-[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/shadowevil/readme.mb)
+It includes a lot of mods from around the community and it is meant to be a similar experience to a Gearbox patch, except this time, it is from people around the community.
+
+Credits: Aaron0000, CZ47, Lonemastereno, EpicNNG, SSpyR, Apocalyptech, dex_manly, Elektrohund, ZetaDaemon, Novenic, Grimm
+
+[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/shadowevil/README.md)
 
 ## Description (from inside mod)
 
@@ -49,4 +53,4 @@
 
 ## Changelog
 
-INDIVIDUAL VERSION CHANGELOG:
+A detailed BL3 UCP changelog can be found at [ucp-changelog.md](https://github.com/BLCM/bl3mods/blob/master/shadowevil/ucp-changelog.md)

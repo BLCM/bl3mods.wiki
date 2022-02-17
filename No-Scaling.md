@@ -34,10 +34,10 @@
 
 ## README
 
-    INDIVIDUAL VERSION CHANGELOG:
+Removes per-level scaling entirely.
 
-[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/shadowevil/readme.mb)
+[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/shadowevil/README.md)
 
 ## Changelog
 
-INDIVIDUAL VERSION CHANGELOG:
+A detailed BL3 UCP changelog can be found at [ucp-changelog.md](https://github.com/BLCM/bl3mods/blob/master/shadowevil/ucp-changelog.md)
