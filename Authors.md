@@ -31,4 +31,5 @@
 - <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="TheNiTrex">TheNiTrex</a>
+- <a href="Wayne-The-Brain-McClain">Wayne-The-Brain-McClain</a>
 - <a href="ZetaDaemon">ZetaDaemon</a>
