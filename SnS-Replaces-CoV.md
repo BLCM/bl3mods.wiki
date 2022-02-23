@@ -2,7 +2,7 @@
 
 **Author:** <a href="Novenic">Novenic</a>
 
-**Last Updated:** January 27, 2022
+**Last Updated:** February 23, 2022
 
 **Most Recent Version:** 4.0
 
@@ -50,7 +50,9 @@ Note: The hotfix only contains stat changes and UI changes. If you would like th
     Stat Changes:
     	All weapons deal less damage, but have higher elemental effect chance and elemental damage
     	ARs and Heavy Weapons have decreased heat per shot (increased magazine size)
+    Increased reload time
     Sawblade projectiles are now glowing disks (to look less bandit-y)
+    Weapons no longer have startup animations when equipping the weapon
     
     UI Changes:
     Weapon names, flavor text, manufacturer challenges, loyalty emails,
@@ -87,6 +89,16 @@ Note: The hotfix only contains stat changes and UI changes. If you would like th
 
 
 ## Changelog
+
+**v1.1** - Feb 23, 2022
+* Modified stats on S&S weapons
+* Decreased equip time
+* Increased reload time
+* Increased Tizzy/Thanatos magazine size
+* Changed some animations
+* Removed startup animation when equipping S&S weapons
+* Modified reload animations to get rid of water bottles, water pistols, and hoses
+* Changed flavor text to focus more on the weapons overheating, instead of breaking, to reflect the reload animation changes
 
 **v1.0** - Jan 27, 2022
 * Initial release on Github
