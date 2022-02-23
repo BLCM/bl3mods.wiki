@@ -13,6 +13,7 @@
 - <a href="Grimm">Grimm</a>
 - <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Jalokin333">Jalokin333</a>
+- <a href="LessHandsomeJack">LessHandsomeJack</a>
 - <a href="Litch">Litch</a>
 - <a href="lollixlii">lollixlii</a>
 - <a href="Lonemasterino">Lonemasterino</a>

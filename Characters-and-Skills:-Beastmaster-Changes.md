@@ -11,6 +11,7 @@
 - <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Custom%20Loader%20Names">Custom Loader Names</a>, by <a href="CZ47">CZ47</a>
+- <a href="Heavy%20Rain%20for%20Fl4k">Heavy Rain for Fl4k</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
