@@ -27,8 +27,8 @@
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="SnS%20Replaces%20CoV">SnS Replaces CoV</a>, by <a href="Novenic">Novenic</a>
