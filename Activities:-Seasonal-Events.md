@@ -4,6 +4,7 @@
 
 - <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Clear%20Skies%20Event%20Enabler">Clear Skies Event Enabler</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
 - <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282019%29">Event Rewards: Bloody Harvest (2019)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282020%29">Event Rewards: Bloody Harvest (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282020%29">Event Rewards: Broken Hearts (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>

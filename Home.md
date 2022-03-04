@@ -62,6 +62,7 @@ starting point.
   - <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 - Maps and Public Transport
   - <a href="Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
+  - <a href="Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>
   - <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 - Audio and Visual
   - <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>

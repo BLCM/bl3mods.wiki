@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **March 04, 2022 02:15 AM +0000 (UTC)**
+this site was: **March 04, 2022 10:25 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -16,6 +16,7 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 
 
 - WARNING: Invalid category "" in `Bra2ha/Terror_no_FX.bl3hotfix`
+- WARNING: Invalid category "coop" in `CZ47/Maps/Djira Ball.bl3hotfix`
 - WARNING: Invalid category "gear" in `Itzsmugg/gear/CoMs/Universal coms/Universal coms.bl3hotfix`
 - WARNING: Invalid category "gear" in `Itzsmugg/gear/CoMs/Universal coms/Universl coms in arms race starter chest.bl3hotfix`
 - WARNING: Invalid category "gear-changes" in `EpicNNG/Borderlands_3_Redux.bl3hotfix`

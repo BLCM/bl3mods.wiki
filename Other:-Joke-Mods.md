@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
 - <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
