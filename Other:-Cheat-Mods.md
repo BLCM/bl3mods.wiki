@@ -72,6 +72,11 @@
 - <a href="Non-Maliwan%20Charge%20Speed">Non-Maliwan Charge Speed</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Really%20Lucky%207">Really Lucky 7</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Corrosive%29">Really Lucky 7 (Always Corrosive)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Fire%29">Really Lucky 7 (Always Fire)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Shock%29">Really Lucky 7 (Always Shock)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28No%20element%20conversion%29">Really Lucky 7 (No element conversion)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Single%20Burst%20only%29">Really Lucky 7 (Single Burst only)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

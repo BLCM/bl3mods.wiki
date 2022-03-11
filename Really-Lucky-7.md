@@ -4,7 +4,7 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** June 22, 2021
+**Last Updated:** March 11, 2022
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Weapons%20Gear%3A%20Pistols">Pistols</a>
 
@@ -31,8 +31,3 @@
 </td>
 </tr>
 </table>
-
-## Description (from inside mod)
-
-    All rolls every reload on the Lucky 7
-    Reloading swaps between corr, fire and shock still.
