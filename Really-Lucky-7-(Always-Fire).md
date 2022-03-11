@@ -31,3 +31,8 @@
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    All rolls every reload on the Lucky 7
+    This mod guarantees the element to be Fire
