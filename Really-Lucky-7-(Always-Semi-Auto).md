@@ -1,4 +1,4 @@
-# Really Lucky 7 (Single Burst only)
+# Really Lucky 7 (Always Semi Auto)
 
 **Author:** <a href="CZ47">CZ47</a>
 
