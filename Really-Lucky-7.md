@@ -31,3 +31,9 @@
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    All rolls every reload on the Lucky 7
+    Reloading swaps between corr, fire and shock still.
+    Always Full Auto
