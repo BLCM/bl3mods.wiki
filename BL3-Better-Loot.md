@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** July 02, 2021
+**Last Updated:** March 30, 2022
 
-**Most Recent Version:** 1.3.4
+**Most Recent Version:** 1.3.5
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -130,6 +130,9 @@ anything if you do).
 
 
 ## Changelog
+
+**v1.3.5** - Mar 30, 2022
+* Updated to account for Anathema's new TNTina drop (added via GBX hotfix today)
 
 **v1.3.4** - Jul 2, 2021
 * Fixed guaranteed drops for Muldock, the Anointed (and possibly also Artemis,

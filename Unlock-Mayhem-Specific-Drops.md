@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** March 30, 2022
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -87,6 +87,9 @@ both of them together (though it shouldn't hurt anything if you *do*).
 
 
 ## Changelog
+
+**v1.0.1** - Mar 30, 2022
+* Updated to account for Anathema's new TNTina drop (added via GBX hotfix today)
 
 Jun 16, 2021 *(no version number change)*
 * Added contact info to mod header

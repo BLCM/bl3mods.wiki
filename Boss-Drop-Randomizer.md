@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** July 09, 2021
+**Last Updated:** March 30, 2022
 
-**Most Recent Version:** 1.3.2
+**Most Recent Version:** 1.3.3
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
 
@@ -78,6 +78,9 @@ Better Loot in your mod list.
 
 
 ## Changelog
+
+**v1.3.3** - Mar 30, 2022
+* Updated to account for Anathema's new TNTina drop (added via GBX hotfix today)
 
 **v1.3.2** - Jul 9, 2021
 * Added Loot Hearts and Loot Ghosts
