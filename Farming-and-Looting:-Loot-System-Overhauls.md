@@ -5,6 +5,7 @@
 - <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Classic%20Loot%20Beams">Classic Loot Beams</a>, by <a href="Novenic">Novenic</a>
 - <a href="Diamond%20Chest%3A%20Eridium%20Cost">Diamond Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Diamond%20Chest%3A%20Free%20Cost">Diamond Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Diamond%20Chest%3A%20Golden%20Key%20Cost">Diamond Chest: Golden Key Cost</a>, by <a href="DexManly">DexManly</a>
