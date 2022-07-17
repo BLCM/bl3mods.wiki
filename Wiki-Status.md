@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **June 17, 2022 08:15 PM +0000 (UTC)**
+this site was: **July 17, 2022 03:25 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -26,6 +26,7 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - WARNING: Unknown key "* the raid on bloodsun canyon" in `skruntskrunt/raid/raid.bl3hotfix`
 - WARNING: Unknown key "based-on" in `skruntskrunt/chubby/chubby.bl3hotfix`
 - WARNING: Unknown key "credit" in `notrixatenza/UndoMayhemLootHotfix.bl3hotfix`
+- WARNING: Unknown key "credits" in `hhking7/Hard Mode Arms Race/armsracehardmode.bl3hotfix`
 - WARNING: Unknown key "credits" in `lollixlii/Fixed Weapon Cards/Fixed Weapon Cards.bl3hotfix`
 - WARNING: Unknown key "credits" in `lollixlii/Oldschool Mayhem/Oldschool Mayhem.bl3hotfix`
 - WARNING: Unknown key "credits" in `shadowevil/BL3UCP.bl3hotfix`
