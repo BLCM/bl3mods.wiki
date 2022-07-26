@@ -2,9 +2,9 @@
 
 **Author:** <a href="EpicNNG">EpicNNG</a>
 
-**Last Updated:** February 21, 2022
+**Last Updated:** July 26, 2022
 
-**Most Recent Version:** 1.2.9
+**Most Recent Version:** 1.3.0
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
