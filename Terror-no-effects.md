@@ -2,6 +2,8 @@
 
 **Author:** <a href="Bra2ha">Bra2ha</a>
 
+**Other Authors:** Bra2ha & CZ47
+
 **Last Updated:** September 27, 2021
 
 **Most Recent Version:** 1.0.1

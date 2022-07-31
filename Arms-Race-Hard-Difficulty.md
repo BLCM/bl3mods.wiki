@@ -2,6 +2,8 @@
 
 **Author:** <a href="hhking7">hhking7</a>
 
+**Other Authors:** Hhking
+
 **Last Updated:** July 17, 2022
 
 **Most Recent Version:** 1.0.0

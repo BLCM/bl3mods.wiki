@@ -2,6 +2,8 @@
 
 **Author:** <a href="TheGigaMaster">TheGigaMaster</a>
 
+**Other Authors:** TheGigaMaster, EpicNNG
+
 **Last Updated:** April 21, 2021
 
 **Most Recent Version:** 0.1.8.3

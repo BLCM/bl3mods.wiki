@@ -2,6 +2,8 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
+**Other Authors:** Abram/skruntskrunt, Grimm, and more
+
 **Last Updated:** March 04, 2021
 
 **Most Recent Version:** 1.0.0

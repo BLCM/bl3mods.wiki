@@ -2,6 +2,8 @@
 
 **Author:** <a href="skruntskrunt">skruntskrunt</a>
 
+**Other Authors:** Abram/skruntskrunt,  Apocalyptech, EpicNNG, Grimm, alef-4, and more
+
 **Last Updated:** September 06, 2021
 
 **Most Recent Version:** 1.4.1
