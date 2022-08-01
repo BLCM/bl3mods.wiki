@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** October 14, 2021
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.0.1
 
@@ -56,6 +56,10 @@ spawns are ordinary, and don't require the Amulet to discover.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.0.1** - Oct 14, 2021
 * Updated description; the hidden/spectral eridium clusters *can*

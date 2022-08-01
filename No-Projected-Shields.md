@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.1.0
 
@@ -49,6 +49,10 @@ I really dislike that part and tend to auto-trash shields which use it.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.1.0** - Jun 16, 2021
 * Updated with relevant DLC5 (Gas Mask) and DLC6 (Re-Volter) shields

@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** June 16, 2021
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.3.1
 
@@ -70,6 +70,10 @@ DLC6 (Director's Cut), though.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.3.1** - Jun 16, 2021
 * Added contact info to mod header

@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 15, 2021
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.0.0
 
@@ -58,7 +58,7 @@ give you *quite* the freedom you were hoping for.
 ## Description (from inside mod)
 
     Allows the player to walk up (nearly) vertical walls (though true
-    90-degree walls or overhangs will still be impassable.  Note that
+    90-degree walls or overhangs will still be impassable).  Note that
     there are definitely circumstances where you can get flung
     extremely high in the air while using this, and you run an increased
     chance of getting stuck somewhere in the level.
@@ -67,6 +67,10 @@ give you *quite* the freedom you were hoping for.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.0.0** - Aug 15, 2021
 * Initial release

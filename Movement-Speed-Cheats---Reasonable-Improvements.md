@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 16, 2021
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.1.0
 
@@ -61,6 +61,10 @@ Probably only of interest to mod authors under specific circumstances.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.1.0** - Aug 16, 2021
 * Added speedups to:

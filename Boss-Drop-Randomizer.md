@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** March 30, 2022
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.3.3
 
@@ -78,6 +78,10 @@ Better Loot in your mod list.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.3.3** - Mar 30, 2022
 * Updated to account for Anathema's new TNTina drop (added via GBX hotfix today)

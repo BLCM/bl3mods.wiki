@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** November 19, 2021
+**Last Updated:** August 01, 2022
 
 **Most Recent Version:** 1.6.0
 
@@ -93,6 +93,10 @@ dropping from their vanilla pool.
 
 
 ## Changelog
+
+Aug 1, 2022 *(no version number change)*
+* Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
+(no functionality change)
 
 **v1.6.0** - Nov 19, 2021
 * Updated with Vault Card 3 (and related) cosmetics
