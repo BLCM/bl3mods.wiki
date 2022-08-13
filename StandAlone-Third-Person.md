@@ -2,7 +2,7 @@
 
 **Author:** <a href="screen%20names">screen names</a>
 
-**Last Updated:** July 02, 2021
+**Last Updated:** August 13, 2022
 
 **Most Recent Version:** 1.0
 
@@ -35,3 +35,4 @@
 ## Description (from inside mod)
 
     Special thanks to apocalyptech for helping me throughout the development of this mod, I couldn't have done this without him.
+    Special thanks to dead-jack#5739 for updating the mod with interaction distance and updating the camera modes patch to be better supported
