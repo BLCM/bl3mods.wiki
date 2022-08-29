@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 01, 2022
+**Last Updated:** August 28, 2022
 
 **Most Recent Version:** 2.0.0
 
@@ -17,7 +17,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/gameplay_changes/vehicle_unlocks/vehicle_unlocks.bl3hotfix.gz">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/gameplay_changes/vehicle_unlocks/vehicle_unlocks.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -127,6 +127,10 @@ though, you may just have to drop back to the Legacy version.
 
 
 ## Changelog
+
+Aug 28, 2022 *(no version number change)*
+* Updated "Vehicle Unlocks" and "Vehicle Unlocks+" to be regular files,
+instead of compressed, for OpenHotfixLoader compatibility.
 
 Aug 1, 2022 *(no version number change)*
 * Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
