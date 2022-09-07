@@ -2,7 +2,7 @@
 
 **Author:** <a href="RadiantArin">RadiantArin</a>
 
-**Last Updated:** August 25, 2022
+**Last Updated:** September 06, 2022
 
 **In Categories:** <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>, <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
 
@@ -51,6 +51,42 @@
     Thank you so much for downloading, and enjoy, fellow badass!
     
     CHANGELOG:
+    
+    1.0.2
+    
+    • Reduced the health of all enemies in the GTD by 50%.
+    
+    • Fixed a reported issue where early level Maliwan guns would spawn with no elemental parts. This has been fixed.
+    
+    • Fixed a bug where Muldock was accidentally given the Bulwark instead of Turnkey Tim. This has been fixed.
+    
+    • Added four new items! These will be the Trespasser, Love Thumper, Live Wire, and the Trash Cannon. The Trespasser will drop from Muldock the Anointed, Love Thumper from Archer Rowe, Live Wire from Killavolt, and Trash Cannon from Stanley.
+    
+    • Reduced the damage of the Long Musket by 28%.
+    
+    • Reduced the damage of the Insider by 20%.
+    
+    • Reduced the damage of the Cryophobia by 10%.
+    
+    • Increased the damage of the Yellowcake by 25%.
+    
+    • Increased the damage of ALL Dahl Legendary ARs. Barrage was increased by 10%, Breath of the Dying by 10%, Good Juju by 20%, Kaos by 25%, Star Helix by 15%, Soulrender by 10%, Warlord by 25%. This is to combat the decreased RoF for these types of weapons.
+    
+    • Increased the damage of the Unseen Threat by 60%. It was doing much less damage than what was intended.
+    
+    • Made the Seeker ACTUALLY have 6 projectiles. The x2 variant will have 12 projectiles.
+    
+    • Cleaned up a bit of code with non-elemental parts on some of the new weapons.
+    
+    • Changed Amara's Blitz skill to not show the cooldown and increased its damage by 50%.
+    
+    • Decreased Ebb and Flow's Life Steal from 21% to 3.33% per level.
+    
+    • Diamond Loot Room now actually spawns only Unique/Legendary items (except the Elemental Persistance Contact Grenade that drops from Jabbermogwai).
+    
+    • Cleaned up a bit of code surrounding quest rewards.
+    
+    • The O.P.Q. was removed from the game due to the Love Thumper. :(
     
     1.0.1
     
@@ -170,6 +206,42 @@ You can submit any reports to me via Discord @ RadiantArin#7156
 Thank you so much for downloading, and enjoy, fellow badass!
 
 CHANGELOG:
+
+1.0.2
+
+• Reduced the health of all enemies in the GTD by 50%.
+
+• Fixed a reported issue where early level Maliwan guns would spawn with no elemental parts. This has been fixed.
+
+• Fixed a bug where Muldock was accidentally given the Bulwark instead of Turnkey Tim. This has been fixed.
+
+• Added four new items! These will be the Trespasser, Love Thumper, Live Wire, and the Trash Cannon. The Trespasser will drop from Muldock the Anointed, Love Thumper from Archer Rowe, Live Wire from Killavolt, and Trash Cannon from Stanley.
+
+• Reduced the damage of the Long Musket by 28%.
+
+• Reduced the damage of the Insider by 20%.
+
+• Reduced the damage of the Cryophobia by 10%.
+
+• Increased the damage of the Yellowcake by 25%.
+
+• Increased the damage of ALL Dahl Legendary ARs. Barrage was increased by 10%, Breath of the Dying by 10%, Good Juju by 20%, Kaos by 25%, Star Helix by 15%, Soulrender by 10%, Warlord by 25%. This is to combat the decreased RoF for these types of weapons.
+
+• Increased the damage of the Unseen Threat by 60%. It was doing much less damage than what was intended.
+
+• Made the Seeker ACTUALLY have 6 projectiles. The x2 variant will have 12 projectiles.
+
+• Cleaned up a bit of code with non-elemental parts on some of the new weapons.
+
+• Changed Amara's Blitz skill to not show the cooldown and increased its damage by 50%.
+
+• Decreased Ebb and Flow's Life Steal from 21% to 3.33% per level.
+
+• Diamond Loot Room now actually spawns only Unique/Legendary items (except the Elemental Persistance Contact Grenade that drops from Jabbermogwai).
+
+• Cleaned up a bit of code surrounding quest rewards.
+
+• The O.P.Q. was removed from the game due to the Love Thumper. :(
 
 1.0.1
 
