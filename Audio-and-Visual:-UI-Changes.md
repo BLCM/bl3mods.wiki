@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="BL3%20No%20HUD%20mod">BL3 No HUD mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
