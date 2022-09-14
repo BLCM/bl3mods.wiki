@@ -1,0 +1,414 @@
+# Borderlands 3: All Mods
+
+[[Borderlands 3 Mods]]
+
+- <a href="%22Fixing%22%20Commitment%20and%20Phalanx%20Stacking">&quot;Fixing&quot; Commitment and Phalanx Stacking</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="3000%20hyperion%20slaughter">3000 hyperion slaughter</a>, by <a href="altef-4">altef-4</a>
+- <a href="3000%20mobs%20count%20scale%20%20%20spawn%20randomizer">3000 mobs count scale / spawn randomizer</a>, by <a href="altef-4">altef-4</a>
+- <a href="4%20Player%20Enemy%20Health%20in%201P%2C%202P%20%26%203P%20Lobbies">4 Player Enemy Health in 1P, 2P &amp; 3P Lobbies</a>, by <a href="CZ47">CZ47</a>
+- <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
+- <a href="Advanced%20Damage%20Avoidance">Advanced Damage Avoidance</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="All%20%28Limited-Time%29%20Event%20Spawns%20Active">All (Limited-Time) Event Spawns Active</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="All%20Weapons%20Can%20Anoint">All Weapons Can Anoint</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Alternate%20Scaling%3A%20BL1">Alternate Scaling: BL1</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Alternate%20Scaling%3A%20BL2">Alternate Scaling: BL2</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Alternate%20Scaling%3A%20TPS">Alternate Scaling: TPS</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Amara%202.0">Amara 2.0</a>, by <a href="CZ47">CZ47</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%201">Anointment Re-Roll Cost: 1</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2010">Anointment Re-Roll Cost: 10</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20100">Anointment Re-Roll Cost: 100</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20150">Anointment Re-Roll Cost: 150</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20200">Anointment Re-Roll Cost: 200</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2025">Anointment Re-Roll Cost: 25</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%2050">Anointment Re-Roll Cost: 50</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20blue">Arm&#x27;s Race Starter Chest: blue</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Arms%20Race%20Cheat">Arms Race Cheat</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Arms%20Race%20Hard%20Difficulty">Arms Race Hard Difficulty</a>, by <a href="hhking7">hhking7</a>
+- <a href="Assorted%20Character%20Buffs">Assorted Character Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Atlas%20HQ%20Courtyard%20Shortcut">Atlas HQ Courtyard Shortcut</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
+- <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Bekah%20Buff">Bekah Buff</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Better%20Brainstormer">Better Brainstormer</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
+- <a href="Better%20Slots">Better Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Better%20Vending%20Machines">Better Vending Machines</a>, by <a href="Phenom">Phenom</a>
+- <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL3%20No%20HUD%20mod">BL3 No HUD mod</a>, by <a href="RadiantArin">RadiantArin</a>
+- <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
+- <a href="Black%20Market%20World%20Drops">Black Market World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Black%20Markets%20Everywhere">Black Markets Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>
+- <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Boss%20Guardian%20Takedown%3A%20DLC3%20Invasion">Boss Guardian Takedown: DLC3 Invasion</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Guardian%20Takedown%3A%20Modders%20Cut">Boss Guardian Takedown: Modders Cut</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Race">Boss Race</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Rush%20Slaughter%203000%3A%20Billy%20and%20the%20Clone-a-saurus">Boss Rush Slaughter 3000: Billy and the Clone-a-saurus</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Rush%20slaughter%203000%3A%20Billy%20and%20the%20clone-a-saurus%20%28First-Try-Saurian-Edition%29">Boss Rush slaughter 3000: Billy and the clone-a-saurus (First-Try-Saurian-Edition)</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20All%20Trials">Boss Trials: All Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20All%20Trials%20Seed%202">Boss Trials: All Trials Seed 2</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20All%20Trials%20Seed%203">Boss Trials: All Trials Seed 3</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Cunning%20seed%201">Boss Trials: Cunning seed 1</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Cunning%20seed%2042">Boss Trials: Cunning seed 42</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Fervor%20seed%201">Boss Trials: Fervor seed 1</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Fervor%20seed%2041">Boss Trials: Fervor seed 41</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Fervor%20seed%2042">Boss Trials: Fervor seed 42</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Instinct%20seed%2042">Boss Trials: Instinct seed 42</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Boss%20Trials%3A%20Modders%20Cut">Boss Trials: Modders Cut</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Buff%20for%20DNA">Buff for DNA</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Buff%20for%20Webslinger">Buff for Webslinger</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
+- <a href="Burst%20Fire%20Skill%20Descriptions">Burst Fire Skill Descriptions</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="CalmCoolCollected%20Techspert">CalmCoolCollected Techspert</a>, by <a href="DexManly">DexManly</a>
+- <a href="Cheaper%20Eridium%20Economy">Cheaper Eridium Economy</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Cheaper%20SDUs">Cheaper SDUs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Cheaper%20Slots">Cheaper Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Chubby%20Mayhem">Chubby Mayhem</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Classic%20Loot%20Beams">Classic Loot Beams</a>, by <a href="Novenic">Novenic</a>
+- <a href="Clear%20Skies%20Event%20Enabler">Clear Skies Event Enabler</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Crit%20Manufacture">Crit Manufacture</a>, by <a href="Wayne-The-Brain-McClain">Wayne-The-Brain-McClain</a>
+- <a href="Custom%20Loader%20Names">Custom Loader Names</a>, by <a href="CZ47">CZ47</a>
+- <a href="Customization%20Drop%20Rate%3A%20Constant">Customization Drop Rate: Constant</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20Frequent">Customization Drop Rate: Frequent</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20Improved">Customization Drop Rate: Improved</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Customizations%3A%20Only%20Heads%20and%20Skins">Customizations: Only Heads and Skins</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Diamond%20Chest%3A%20Eridium%20Cost">Diamond Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Free%20Cost">Diamond Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Golden%20Key%20Cost">Diamond Chest: Golden Key Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Diamond%20Chest%3A%20Money%20Cost">Diamond Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Big%20Kick%20Energy">Disable Mayhem Modifier (Easy): Big Kick Energy</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Galaxy%20Brain">Disable Mayhem Modifier (Easy): Galaxy Brain</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Lootsplosion">Disable Mayhem Modifier (Easy): Lootsplosion</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20More%20Than%20Okay%20Boomer">Disable Mayhem Modifier (Easy): More Than Okay Boomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Slayer">Disable Mayhem Modifier (Easy): Slayer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Speed%20Demon">Disable Mayhem Modifier (Easy): Speed Demon</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Hard%29%3A%20Boundary%20Issues">Disable Mayhem Modifier (Hard): Boundary Issues</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Hard%29%3A%20Chain%20Gang">Disable Mayhem Modifier (Hard): Chain Gang</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Hard%29%3A%20Drone%20Ranger">Disable Mayhem Modifier (Hard): Drone Ranger</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Hard%29%3A%20Laser%20Fare">Disable Mayhem Modifier (Hard): Laser Fare</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Hard%29%3A%20Pool%20Party">Disable Mayhem Modifier (Hard): Pool Party</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Hard%29%3A%20Ticked%20Off">Disable Mayhem Modifier (Hard): Ticked Off</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Acid%20Reign">Disable Mayhem Modifier (Medium): Acid Reign</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Charred%20Mode">Disable Mayhem Modifier (Medium): Charred Mode</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Chilling%20Them%20Softly">Disable Mayhem Modifier (Medium): Chilling Them Softly</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Floor%20is%20Lava">Disable Mayhem Modifier (Medium): Floor is Lava</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Freeze%20Tag">Disable Mayhem Modifier (Medium): Freeze Tag</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Healy%20Avenger">Disable Mayhem Modifier (Medium): Healy Avenger</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20High%20Voltage">Disable Mayhem Modifier (Medium): High Voltage</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Mob%20Mentality">Disable Mayhem Modifier (Medium): Mob Mentality</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Pain%20Tolerance">Disable Mayhem Modifier (Medium): Pain Tolerance</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Medium%29%3A%20Totally%20Radical">Disable Mayhem Modifier (Medium): Totally Radical</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Buddy%20System">Disable Mayhem Modifier (Very Hard): Buddy System</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Dazed%20and%20Infused">Disable Mayhem Modifier (Very Hard): Dazed and Infused</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Holy%20Crit">Disable Mayhem Modifier (Very Hard): Holy Crit</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Not%20the%20Face">Disable Mayhem Modifier (Very Hard): Not the Face</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Post%20Mortem">Disable Mayhem Modifier (Very Hard): Post Mortem</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Rogue%20Lite">Disable Mayhem Modifier (Very Hard): Rogue Lite</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
+- <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Drop%20fixes%20-%20Soulrender">Drop fixes - Soulrender</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
+- <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20and%20Skill%20Randomizers">Enemy and Skill Randomizers</a>, by <a href="SSpyR">SSpyR</a> and HackerSmacker
+- <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20All%20World%20Drops">Enemy Equips: All World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enemy%20Gear%20Drops">Enemy Gear Drops</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Enhanced%20Enemies%20Mayhem10">Enhanced Enemies Mayhem10</a>, by <a href="CZ47">CZ47</a>
+- <a href="Equal%20Character%20Gear%20Chance">Equal Character Gear Chance</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282019%29">Event Rewards: Bloody Harvest (2019)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Bloody%20Harvest%20%282020%29">Event Rewards: Bloody Harvest (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282020%29">Event Rewards: Broken Hearts (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Broken%20Hearts%20%282021%29">Event Rewards: Broken Hearts (2021)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Revenge%20of%20the%20Cartels%20%282020%29">Event Rewards: Revenge of the Cartels (2020)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Event%20Rewards%3A%20Revenge%20of%20the%20Cartels%20%282021%29">Event Rewards: Revenge of the Cartels (2021)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards">Expanded Customization Pools: All but Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%20and%20Earl%27s%20Shop">Expanded Customization Pools: All but Mission Rewards and Earl&#x27;s Shop</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20but%20Mission%20Rewards%2C%20Earl%27s%20Shop%2C%20and%20Vault%20Cards">Expanded Customization Pools: All but Mission Rewards, Earl&#x27;s Shop, and Vault Cards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Customization%20Pools%3A%20All%20Customizations">Expanded Customization Pools: All Customizations</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Fabricator%3A%20Eridium">Fabricator: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fabricator%3A%20Rapid-Fire">Fabricator: Rapid-Fire</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fabricator%3A%20Replicator">Fabricator: Replicator</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fast%20Levelling%3A%20Fast%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Fast Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fast%20Levelling%3A%20Faster%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Faster Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fast%20Levelling%3A%20Insane%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Insane Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fastball%20buff">Fastball buff</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Faster%20COV%20Equip%20Speed">Faster COV Equip Speed</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Faster%20NPCs">Faster NPCs</a>, by <a href="CZ47">CZ47</a>
+- <a href="Faster%20Slide">Faster Slide</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="First%20Gun%20Chest%3A%20Full%20Loadout">First Gun Chest: Full Loadout</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="First%20Gun%20Chest%3A%20Testing%20Gear">First Gun Chest: Testing Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fix%20DLC%20Shield%20Drops">Fix DLC Shield Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fixed%20Weapon%20Cards">Fixed Weapon Cards</a>, by <a href="lollixlii">lollixlii</a>
+- <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
+- <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Full%20Auto%20Anarchy">Full Auto Anarchy</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Garcia%20goes%20RATATATATATA">Garcia goes RATATATATATA</a>, by <a href="Grimm">Grimm</a>
+- <a href="Gear%20Randomizer%3A%20Artifacts">Gear Randomizer: Artifacts</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gear%20Randomizer%3A%20Class%20Mods">Gear Randomizer: Class Mods</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gear%20Randomizer%3A%20Grenades">Gear Randomizer: Grenades</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gear%20Randomizer%3A%20Shields">Gear Randomizer: Shields</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gear%20Randomizer%3A%20Weapons">Gear Randomizer: Weapons</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gold%20Chest%3A%20Eridium%20Cost">Gold Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Gold%20Chest%3A%20Free%20Cost">Gold Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Gold%20Chest%3A%20Money%20Cost">Gold Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Guaranteed%20Ghosts">Guaranteed Ghosts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guaranteed%20Rare%20Spawns">Guaranteed Rare Spawns</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guardian%204N631%20No%20Longer%20Long%20Distance">Guardian 4N631 No Longer Long Distance</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Guardian%20Angel%20250%25%20Nerf">Guardian Angel 250% Nerf</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Guardian%20Angel%20400%25%20Nerf">Guardian Angel 400% Nerf</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Guardian%20Rank%20Effect%20Changes">Guardian Rank Effect Changes</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gun%20Gun">Gun Gun</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Health%20Gate%20Remover">Health Gate Remover</a>, by <a href="Lonemasterino">Lonemasterino</a>
+- <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Heavy%20Rain%20for%20Fl4k">Heavy Rain for Fl4k</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
+- <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
+- <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
+- <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
+- <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
+- <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
+- <a href="Iron%20Bear%20-%20No%20Self-Damage">Iron Bear - No Self-Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Key%20Eridium%20Fabricator">Key Eridium Fabricator</a>, by <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
+- <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>, by <a href="Phenom">Phenom</a>
+- <a href="Legendaries%20No%20World%20Drop">Legendaries No World Drop</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Legendary%20Arms%20Race">Legendary Arms Race</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>, by <a href="Phenom">Phenom</a>
+- <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Less%20Guaranteed%20Gun%20Accessoires">Less Guaranteed Gun Accessoires</a>, by <a href="Jalokin333">Jalokin333</a>
+- <a href="Less%20Punishing%20Guardian%20Takedown%20Platforming">Less Punishing Guardian Takedown Platforming</a>, by <a href="DexManly">DexManly</a>
+- <a href="Less%20Snowball">Less Snowball</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
+- <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
+- <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Main%20Menu%3A%20Normal">Main Menu: Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Main%20Quest%20Dialog%20Skip">Main Quest Dialog Skip</a>, by <a href="Grimm">Grimm</a>
+- <a href="Manufacturer%20Lock%3A%20Atlas">Manufacturer Lock: Atlas</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20COV">Manufacturer Lock: COV</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Dahl">Manufacturer Lock: Dahl</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Hyperion">Manufacturer Lock: Hyperion</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Jakobs">Manufacturer Lock: Jakobs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Maliwan">Manufacturer Lock: Maliwan</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Tediore">Manufacturer Lock: Tediore</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Torgue">Manufacturer Lock: Torgue</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Manufacturer%20Lock%3A%20Vladof">Manufacturer Lock: Vladof</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Map%20De-fogger">Map De-fogger</a>, by <a href="Novenic">Novenic</a>
+- <a href="Mayhem%202%20No%20Modifiers">Mayhem 2 No Modifiers</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Mayhem%20Mode%20Configurator">Mayhem Mode Configurator</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Mayhem%20Overhaul">Mayhem Overhaul</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="MayhemScaled%20StatuseffectDamage">MayhemScaled StatuseffectDamage</a>, by <a href="CZ47">CZ47</a>
+- <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Melee%20Amara%20Adjustments">Melee Amara Adjustments</a>, by <a href="Freezer">Freezer</a>
+- <a href="Mission%20Reward%20Randomizer">Mission Reward Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Modtest%20Char%20Setup%20%28at%20beginning%20of%20the%20game%29">Modtest Char Setup (at beginning of the game)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Diamond%20Keys">Money Grenade Changes: Diamond Keys</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Eridium">Money Grenade Changes: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Grenades">Money Grenade Changes: Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Money%20Grenade%20Changes%3A%20Loot">Money Grenade Changes: Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="More%20Max%20Ammo">More Max Ammo</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="More%20Visible%20ECHO%20Logs">More Visible ECHO Logs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Mountaineer">Mountaineer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Movement%20Speed%20Cheats%20-%20Extreme%20Improvements">Movement Speed Cheats - Extreme Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Moxxi%27s%20Tipping%20Jar%20Rewards">Moxxi&#x27;s Tipping Jar Rewards</a>, by <a href="Phenom">Phenom</a>
+- <a href="Moze%20Skill%20-%20Reactive%20Armor%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Moze%20Skill%20-%20Reactive%20Armor%20-%2060%25%20Resistance%20Branch%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="MurdercaneTime_doublemurdertime.csv">MurdercaneTime_doublemurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="MurdercaneTime_fastmurdertime.csv">MurdercaneTime_fastmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="MurdercaneTime_growmurdertime.csv">MurdercaneTime_growmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Muze%20COM%20Buff">Muze COM Buff</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Anoint%20Balance%20Pass">No Anoint Balance Pass</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20DOT%20Screams">No DOT Screams</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="No%20DOT%20Screams%20For%20Enemies">No DOT Screams For Enemies</a>, by <a href="deadjack133">deadjack133</a>
+- <a href="No%20Elemental%20Penalties%20Bonuses">No Elemental Penalties/Bonuses</a>, by <a href="CZ47">CZ47</a>
+- <a href="No%20Guardian%20Skill%20Point%20Notification%20or%20XP%20bar">No Guardian/Skill Point Notification or XP bar</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="No%20Hidden%20Eridium">No Hidden Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Mayhem%20Drop%20Scaling">No Mayhem Drop Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20More%20Sparkles">No More Sparkles</a>, by <a href="Novenic">Novenic</a>
+- <a href="No%20Panting">No Panting</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Projected%20Shields">No Projected Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Scaling">No Scaling</a>, by <a href="shadowevil">shadowevil</a>
+- <a href="No%20Slam-based%20Artifacts">No Slam-based Artifacts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Trials%20Dependencies">No Trials Dependencies</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Non%20Slippery%20Crit">Non Slippery Crit</a>, by <a href="Rumo">Rumo</a>
+- <a href="Non-Maliwan%20Charge%20Speed">Non-Maliwan Charge Speed</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Nuclear%20Moze">Nuclear Moze</a>, by <a href="Freezer">Freezer</a>
+- <a href="NVHM%20GameStage%20Follows%20Player%20Level">NVHM GameStage Follows Player Level</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
+- <a href="OmegaMantakoreRaid">OmegaMantakoreRaid</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Only%20Atlas%20Grenades">Only Atlas Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Operative%20Com-Combo">Operative Com-Combo</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Orphan%20Maker">Orphan Maker</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
+- <a href="PetZilla">PetZilla</a>, by <a href="Phenom">Phenom</a>
+- <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
+- <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
+- <a href="Radiation%20Amara">Radiation Amara</a>, by <a href="CZ47">CZ47</a>
+- <a href="Radiation%20Fire%20in%20the%20Skag%20Den%20%28Nuclear%20Fallout%29">Radiation Fire in the Skag Den (Nuclear Fallout)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Raid%20on%20the%20Maliwan%20Takedown">Raid on the Maliwan Takedown</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207">Really Lucky 7</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Corrosive%29">Really Lucky 7 (Always Corrosive)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Fire%29">Really Lucky 7 (Always Fire)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Semi%20Auto%29">Really Lucky 7 (Always Semi Auto)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28Always%20Shock%29">Really Lucky 7 (Always Shock)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Really%20Lucky%207%20%28No%20element%20conversion%29">Really Lucky 7 (No element conversion)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Recursion%20Buff">Recursion Buff</a>, by <a href="niol">niol</a>
+- <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Reduced%20SpawnDelay%20MTD">Reduced SpawnDelay MTD</a>, by <a href="CZ47">CZ47</a>
+- <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Reopenable%20Gear%20Chests">Reopenable Gear Chests</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
+- <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Silent%20ActionSkill%20Cooldowns">Silent ActionSkill Cooldowns</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Single-Element%20Maliwan">Single-Element Maliwan</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Sisterly%20Love%3A%20More%20Money">Sisterly Love: More Money</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Sizemod%3A%20NPC%20Big-lands%20%282.0x%29">Sizemod: NPC Big-lands (2.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Sizemod%3A%20NPC%20Giant-lands%20%285.0x%29">Sizemod: NPC Giant-lands (5.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Sizemod%3A%20NPC%20Huge-lands%20%283.0x%29">Sizemod: NPC Huge-lands (3.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Sizemod%3A%20NPC%20Smol-lands%20%280.7x%29">Sizemod: NPC Smol-lands (0.7x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Sizemod%3A%20NPC%20Tiny-lands%20%280.4x%29">Sizemod: NPC Tiny-lands (0.4x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Slayer%20Modifier%20Booster%20Change">Slayer Modifier Booster Change</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Slide%20Jumper">Slide Jumper</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="Smaller%20HUD">Smaller HUD</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="Smaller%20HUD%20-%20No%20XP%20Bar">Smaller HUD - No XP Bar</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="Smaller%20HUD%20-%20No%20XP%20Bar%20or%20Crosshair">Smaller HUD - No XP Bar or Crosshair</a>, by <a href="Elektrohund">Elektrohund</a>
+- <a href="SmartBear%20-%20Full-Size%20Iron%20Cub">SmartBear - Full-Size Iron Cub</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="SnS%20Replaces%20CoV">SnS Replaces CoV</a>, by <a href="Novenic">Novenic</a>
+- <a href="Soleki%20Orion">Soleki Orion</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Specific%20Movement%20Speed%20Adjustments">Specific Movement Speed Adjustments</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Stacking%20Rage%20And%20Recover">Stacking Rage And Recover</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
+- <a href="Stronger%20Enemies%20Arms%20Race">Stronger Enemies Arms Race</a>, by <a href="CZ47">CZ47</a>
+- <a href="Stronger%20Snipers">Stronger Snipers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Super%20Buff%3A%20Crader%27s%20EM-P5">Super Buff: Crader&#x27;s EM-P5</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Super%20Buff%3A%20Transformer">Super Buff: Transformer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Superball%20Buff">Superball Buff</a>, by <a href="niol">niol</a>
+- <a href="Supercharged-Crystals%20Event%20Enabler">Supercharged-Crystals Event Enabler</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Taste%20of%20Defeet">Taste of Defeet</a>, by <a href="CZ47">CZ47</a>
+- <a href="Tediore%20Chuck%20Fix">Tediore Chuck Fix</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
+- <a href="Tediore%20Overhaul">Tediore Overhaul</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
+- <a href="Terror%20no%20effects">Terror no effects</a>, by <a href="Bra2ha">Bra2ha</a>
+- <a href="Testing%20Enemy%20Spawns">Testing Enemy Spawns</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Testing%20Loot%20Drops">Testing Loot Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="The%20Not%20So%20Fakobs">The Not So Fakobs</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="The%20Not%20So%20Fakobs%20-%20Redux%20Compatible">The Not So Fakobs - Redux Compatible</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
+- <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
+- <a href="Trial%20Names%20FR">Trial Names FR</a>, by <a href="Phenom">Phenom</a>
+- <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="True%20Melee%20Amara">True Melee Amara</a>, by <a href="CZ47">CZ47</a>
+- <a href="True%20Trials">True Trials</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="TVHM%20Scale%20From%20Level%201">TVHM Scale From Level 1</a>, by <a href="Phenom">Phenom</a>
+- <a href="Undo%20Mayhem%20Loot%20Hotfix%20%28April%208%2C%202021%29">Undo Mayhem Loot Hotfix (April 8, 2021)</a>, by <a href="notrixatenza">notrixatenza</a>
+- <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Universl%20COMS">Universl COMS</a>, by <a href="Itzsmugg">Itzsmugg</a>
+- <a href="Universl%20coms%20in%20arms%20race%20starter%20chest">Universl coms in arms race starter chest</a>, by <a href="Itzsmugg">Itzsmugg</a>
+- <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>, by <a href="Phenom">Phenom</a>
+- <a href="Unlimited%20Vehicles%20Boost">Unlimited Vehicles Boost</a>, by <a href="Phenom">Phenom</a>
+- <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Unlock%20Part%20Restrictions%20on%20Uniques%20and%20Legendaries">Unlock Part Restrictions on Uniques and Legendaries</a>, by <a href="Jalokin333">Jalokin333</a>
+- <a href="Unlocked%20Vermivorous">Unlocked Vermivorous</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
+- <a href="V1%20Spiritual%20Driver">V1 Spiritual Driver</a>, by <a href="CZ47">CZ47</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Vendor%20Crash%20Temp%20Fix">Vendor Crash Temp Fix</a>, by <a href="CZ47">CZ47</a>
+- <a href="Ward%20Reborn">Ward Reborn</a>, by <a href="Freezer">Freezer</a>
+- <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Weighted%20Ammo%20Drop">Weighted Ammo Drop</a>, by <a href="Grimm">Grimm</a>
+- <a href="White%20Elephant%20Rework">White Elephant Rework</a>, by <a href="Freezer">Freezer</a>
+- <a href="Woodblocker%27s%20lost%20buff">Woodblocker&#x27;s lost buff</a>, by <a href="CZ47">CZ47</a>
+- <a href="World%20Drop%20Designer%27s%20Cut%20COMs">World Drop Designer&#x27;s Cut COMs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="World%20Drop%20scales%20with%20your%20level">World Drop scales with your level</a>, by <a href="Grimm">Grimm</a>
+- <a href="Zane%20Anarchy">Zane Anarchy</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Zane%20The%20Hunter">Zane The Hunter</a>, by <a href="PHM2D">PHM2D</a>
+
