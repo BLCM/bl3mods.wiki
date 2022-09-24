@@ -181,6 +181,7 @@
 - <a href="Gear%20Randomizer%3A%20Grenades">Gear Randomizer: Grenades</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Shields">Gear Randomizer: Shields</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Weapons">Gear Randomizer: Weapons</a>, by <a href="SSpyR">SSpyR</a>
+- <a href="Gears%20of%20War%20style%20Camera">Gears of War style Camera</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="God%20Bear">God Bear</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Clone">God Clone</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="God%20Skag">God Skag</a>, by <a href="SSpyR">SSpyR</a>
@@ -412,4 +413,5 @@
 - <a href="World%20Drop%20scales%20with%20your%20level">World Drop scales with your level</a>, by <a href="Grimm">Grimm</a>
 - <a href="Zane%20Anarchy">Zane Anarchy</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Zane%20The%20Hunter">Zane The Hunter</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Zane%20Weapon%20Down%20Animation%20Disable">Zane Weapon Down Animation Disable</a>, by <a href="deadjack133">deadjack133</a>
 
