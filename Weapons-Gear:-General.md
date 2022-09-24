@@ -24,6 +24,7 @@
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Projected%20Shields">No Projected Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Self%20Splash%20Damage">No Self Splash Damage</a>, by <a href="erthwormsam">erthwormsam</a>
 - <a href="No%20Slam-based%20Artifacts">No Slam-based Artifacts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Only%20Atlas%20Grenades">Only Atlas Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>

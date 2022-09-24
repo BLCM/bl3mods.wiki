@@ -294,6 +294,7 @@
 - <a href="No%20Projected%20Shields">No Projected Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Scaling">No Scaling</a>, by <a href="shadowevil">shadowevil</a>
+- <a href="No%20Self%20Splash%20Damage">No Self Splash Damage</a>, by <a href="erthwormsam">erthwormsam</a>
 - <a href="No%20Slam-based%20Artifacts">No Slam-based Artifacts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Trials%20Dependencies">No Trials Dependencies</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -376,9 +377,9 @@
 - <a href="The%20Not%20So%20Fakobs%20-%20Redux%20Compatible">The Not So Fakobs - Redux Compatible</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
-- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20FR">Trial Names FR</a>, by <a href="Phenom">Phenom</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="True%20Melee%20Amara">True Melee Amara</a>, by <a href="CZ47">CZ47</a>
