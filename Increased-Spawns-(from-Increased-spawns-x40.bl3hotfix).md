@@ -35,7 +35,7 @@
 </tr>
 </table>
 
-## Download Methods
+## Download
 
 <table>
 <tr>
