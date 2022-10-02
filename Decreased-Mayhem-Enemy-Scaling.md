@@ -28,8 +28,8 @@
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mayhem/decreased_mayhem_enemy_scaling/decreased_mayhem_enemy_scaling.bl3hotfix">Decreased Mayhem Enemy Scaling</a></b>
 <br/>
 <em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
-B3HM (web loading): "Copy Link"<br/>
-OHL (web loading): Create a shortcut by dragging it into a folder</em>
+B3HM (web loading): Right click and "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder</em>
 </td>
 </tr>
 </table>

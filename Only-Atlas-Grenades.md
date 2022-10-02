@@ -28,8 +28,8 @@
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/only_atlas_grenades/only_atlas_grenades.bl3hotfix">Only Atlas Grenades</a></b>
 <br/>
 <em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
-B3HM (web loading): "Copy Link"<br/>
-OHL (web loading): Create a shortcut by dragging it into a folder</em>
+B3HM (web loading): Right click and "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder</em>
 </td>
 </tr>
 </table>

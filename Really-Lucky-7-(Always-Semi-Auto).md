@@ -26,8 +26,8 @@
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Gear/Really%20Lucky%207%20%28Always%20Semi%20Auto%29.bl3hotfix">Really Lucky 7 (Always Semi Auto)</a></b>
 <br/>
 <em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
-B3HM (web loading): "Copy Link"<br/>
-OHL (web loading): Create a shortcut by dragging it into a folder</em>
+B3HM (web loading): Right click and "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder</em>
 </td>
 </tr>
 </table>
