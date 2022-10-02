@@ -29,9 +29,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Stygian%20Emperor/Moze/Reactive%20Armor/60%25%20Resistance%20Branch/StygianEmperor_Moze_ReactiveArmor_60resist.bl3hotfix">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
-compatible!), or create a shortcut by dragging it into a<br/>
-folder)</em>
+<em>B3HM or OHL: Right click and "Save Link As"<br/>
+B3HM (web loading): "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>
 </tr>
 </table>

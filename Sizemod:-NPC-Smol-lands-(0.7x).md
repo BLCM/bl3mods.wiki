@@ -27,9 +27,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/enemy_spawn_changes/sizemod/sizemod_npc_0.7_smol.bl3hotfix">Sizemod: NPC Smol-lands (0.7x)</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
-compatible!), or create a shortcut by dragging it into a<br/>
-folder)</em>
+<em>B3HM or OHL: Right click and "Save Link As"<br/>
+B3HM (web loading): "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>
 </tr>
 </table>

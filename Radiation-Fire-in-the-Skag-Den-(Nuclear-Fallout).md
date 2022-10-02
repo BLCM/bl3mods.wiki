@@ -25,9 +25,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/ZetaDaemon/FITSK%20Nuclear%20fallout.bl3hotfix">Radiation Fire in the Skag Den (Nuclear Fallout)</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
-compatible!), or create a shortcut by dragging it into a<br/>
-folder)</em>
+<em>B3HM or OHL: Right click and "Save Link As"<br/>
+B3HM (web loading): "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>
 </tr>
 </table>

@@ -27,9 +27,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Cheat/Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29.bl3hotfix">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
-compatible!), or create a shortcut by dragging it into a<br/>
-folder)</em>
+<em>B3HM or OHL: Right click and "Save Link As"<br/>
+B3HM (web loading): "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>
 </tr>
 </table>

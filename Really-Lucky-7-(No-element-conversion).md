@@ -25,9 +25,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Gear/Really%20Lucky%207%20%28No%20element%20conversion%29.bl3hotfix">Really Lucky 7 (No element conversion)</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
-compatible!), or create a shortcut by dragging it into a<br/>
-folder)</em>
+<em>B3HM or OHL: Right click and "Save Link As"<br/>
+B3HM (web loading): "Copy Link"<br/>
+OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>
 </tr>
 </table>
