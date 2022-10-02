@@ -12,24 +12,24 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47/Takedown">View Mod Folder</a></b>
+</td>
+</tr>
+</table>
+
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Takedown/Raid%20on%20the%20Maliwan%20Takedown.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/CZ47/Takedown/Raid%20on%20the%20Maliwan%20Takedown.bl3hotfix">Raid on the Maliwan Takedown</a></b>
 <br/>
-<em>(right click and "Save Link As")</em>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/CZ47/Takedown">View on Github</a></b>
-<br/>
-<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
+compatible!), or create a shortcut by dragging it into a<br/>
+folder)</em>
 </td>
 </tr>
 </table>

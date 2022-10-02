@@ -19,24 +19,24 @@
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by Stygian Emperor
 
 
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel">View Mod Folder</a></b>
+</td>
+</tr>
+</table>
+
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel/StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix">Iron Bear - Unlimited Fuel</a></b>
 <br/>
-<em>(right click and "Save Link As")</em>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/Stygian%20Emperor/Moze/IronBearUnlimitedFuel">View on Github</a></b>
-<br/>
-<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
+compatible!), or create a shortcut by dragging it into a<br/>
+folder)</em>
 </td>
 </tr>
 </table>

@@ -8,24 +8,24 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/SSpyR/cheat_or_joke">View Mod Folder</a></b>
+</td>
+</tr>
+</table>
+
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/SSpyR/cheat_or_joke/god_skag.bl3hotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/SSpyR/cheat_or_joke/god_skag.bl3hotfix">God Skag</a></b>
 <br/>
-<em>(right click and "Save Link As")</em>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/SSpyR/cheat_or_joke">View on Github</a></b>
-<br/>
-<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(right click and "Save Link As", "Copy Link," (B3HM<br/>
+compatible!), or create a shortcut by dragging it into a<br/>
+folder)</em>
 </td>
 </tr>
 </table>
