@@ -27,7 +27,7 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mayhem/disable_modifiers/disable_modifier_very_hard_post_mortem.bl3hotfix">Disable Mayhem Modifier (Very Hard): Post Mortem</a></b>
 <br/>
-<em>B3HM or OHL: Right click and "Save Link As"<br/>
+<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
 B3HM (web loading): "Copy Link"<br/>
 OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>

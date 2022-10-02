@@ -27,7 +27,7 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mission_specific/heart_of_gold_better_gifts/heart_of_gold_better_gifts.bl3hotfix">Heart of Gold: Better Gifts</a></b>
 <br/>
-<em>B3HM or OHL: Right click and "Save Link As"<br/>
+<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
 B3HM (web loading): "Copy Link"<br/>
 OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>

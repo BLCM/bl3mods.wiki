@@ -27,7 +27,7 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mod_testing_mods/super_buff_craders_emp5/super_buff_craders_emp5.bl3hotfix">Super Buff: Crader's EM-P5</a></b>
 <br/>
-<em>B3HM or OHL: Right click and "Save Link As"<br/>
+<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
 B3HM (web loading): "Copy Link"<br/>
 OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>

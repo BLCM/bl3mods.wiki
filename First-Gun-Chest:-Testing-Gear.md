@@ -27,7 +27,7 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/loot_changes/first_gun_chest/first_gun_chest_testing_gear.bl3hotfix">First Gun Chest: Testing Gear</a></b>
 <br/>
-<em>B3HM or OHL: Right click and "Save Link As"<br/>
+<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
 B3HM (web loading): "Copy Link"<br/>
 OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>

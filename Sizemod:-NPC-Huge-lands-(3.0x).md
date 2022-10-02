@@ -27,7 +27,7 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/enemy_spawn_changes/sizemod/sizemod_npc_3.0_huge.bl3hotfix">Sizemod: NPC Huge-lands (3.0x)</a></b>
 <br/>
-<em>B3HM or OHL: Right click and "Save Link As"<br/>
+<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
 B3HM (web loading): "Copy Link"<br/>
 OHL (web loading): Create a shortcut by dragging it into a folder</em>
 </td>
