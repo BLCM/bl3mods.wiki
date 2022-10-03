@@ -34,8 +34,8 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -129,6 +129,7 @@
 - <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20and%20Skill%20Randomizers">Enemy and Skill Randomizers</a>, by <a href="SSpyR">SSpyR</a> and HackerSmacker
@@ -218,6 +219,7 @@
 - <a href="Iron%20Bear%20-%20No%20Self-Damage">Iron Bear - No Self-Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Key%20Eridium%20Fabricator">Key Eridium Fabricator</a>, by <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>, by <a href="Phenom">Phenom</a>
@@ -316,6 +318,7 @@
 - <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
+- <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Radiation%20Amara">Radiation Amara</a>, by <a href="CZ47">CZ47</a>
 - <a href="Radiation%20Fire%20in%20the%20Skag%20Den%20%28Nuclear%20Fallout%29">Radiation Fire in the Skag Den (Nuclear Fallout)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>

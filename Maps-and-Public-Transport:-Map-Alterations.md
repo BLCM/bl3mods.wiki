@@ -11,12 +11,15 @@
 - <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
 - <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Bloody%20Harvest">Expanded Event Spawners: Bloody Harvest</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Broken%20Hearts">Expanded Event Spawners: Broken Hearts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Less%20Punishing%20Guardian%20Takedown%20Platforming">Less Punishing Guardian Takedown Platforming</a>, by <a href="DexManly">DexManly</a>
 - <a href="No%20Hidden%20Eridium">No Hidden Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
+- <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

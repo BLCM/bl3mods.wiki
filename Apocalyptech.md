@@ -73,6 +73,7 @@
 - <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
+- <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>
 - <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>
 - <a href="Enemy%20Equips%3A%20All%20World%20Drops">Enemy Equips: All World Drops</a>
@@ -112,6 +113,7 @@
 - <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>
 - <a href="Infighting">Infighting</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>
+- <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>
@@ -156,6 +158,7 @@
 - <a href="P2P%20Networker%20Element%20Fix">P2P Networker Element Fix</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>
+- <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>

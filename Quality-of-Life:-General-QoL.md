@@ -15,12 +15,14 @@
 - <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Faster%20NPCs">Faster NPCs</a>, by <a href="CZ47">CZ47</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Gears%20of%20War%20style%20Camera">Gears of War style Camera</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
+- <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Quest%20Dialog%20Skip">Main Quest Dialog Skip</a>, by <a href="Grimm">Grimm</a>
 - <a href="Map%20De-fogger">Map De-fogger</a>, by <a href="Novenic">Novenic</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -35,6 +37,7 @@
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Silent%20ActionSkill%20Cooldowns">Silent ActionSkill Cooldowns</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
