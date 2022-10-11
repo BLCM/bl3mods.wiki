@@ -186,4 +186,5 @@
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>
 - <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>
 - <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>
+- <a href="Visible%20BPChar%20Names">Visible BPChar Names</a>
 - <a href="World%20Drop%20Designer%27s%20Cut%20COMs">World Drop Designer&#x27;s Cut COMs</a>

@@ -203,13 +203,13 @@
 - <a href="Heavy%20Rain%20for%20Fl4k">Heavy Rain for Fl4k</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
 - <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
@@ -407,6 +407,7 @@
 - <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vendor%20Crash%20Temp%20Fix">Vendor Crash Temp Fix</a>, by <a href="CZ47">CZ47</a>
+- <a href="Visible%20BPChar%20Names">Visible BPChar Names</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Ward%20Reborn">Ward Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Weighted%20Ammo%20Drop">Weighted Ammo Drop</a>, by <a href="Grimm">Grimm</a>
