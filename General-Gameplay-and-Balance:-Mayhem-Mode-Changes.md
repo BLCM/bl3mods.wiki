@@ -2,8 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>, by <a href="Apocalyptech">Apocalyptech</a>

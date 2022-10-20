@@ -3,8 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
-- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>

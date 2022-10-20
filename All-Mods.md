@@ -34,8 +34,7 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands%20%28from%20Balands.bl3hotfix%29">Balands (from Balands.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20%28from%20Balands%20%28No%20Smaller%20HUD%29.bl3hotfix%29">Balands (from Balands (No Smaller HUD).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -203,13 +202,13 @@
 - <a href="Heavy%20Rain%20for%20Fl4k">Heavy Rain for Fl4k</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
 - <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
@@ -381,9 +380,9 @@
 - <a href="The%20Not%20So%20Fakobs%20-%20Redux%20Compatible">The Not So Fakobs - Redux Compatible</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
-- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20FR">Trial Names FR</a>, by <a href="Phenom">Phenom</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="True%20Melee%20Amara">True Melee Amara</a>, by <a href="CZ47">CZ47</a>
