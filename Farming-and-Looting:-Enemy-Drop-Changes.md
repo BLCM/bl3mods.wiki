@@ -3,6 +3,10 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments">Balands - Dedicated Drop Source Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Eista%20the%20Invincible%20Adjustments">Balands - Eista the Invincible Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Enemy%20Adjustments">Balands - Enemy Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>

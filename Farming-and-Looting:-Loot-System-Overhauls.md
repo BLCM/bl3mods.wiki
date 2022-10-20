@@ -3,6 +3,8 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Loot%20Adjustments">Balands - Loot Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Classic%20Loot%20Beams">Classic Loot Beams</a>, by <a href="Novenic">Novenic</a>

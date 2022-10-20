@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Balands">Balands</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Red-Text%20Explainer">Balands - Red-Text Explainer</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
 - <a href="Classic%20Loot%20Beams">Classic Loot Beams</a>, by <a href="Novenic">Novenic</a>
