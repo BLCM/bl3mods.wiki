@@ -40,7 +40,7 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 
 (This mod works just fine with regular save files. Just reroll your Mayhem Modifiers after you quit using the mod if you have Mayhem Mode 1 through 10 on.)
 
-(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod. Read the readme file in "Individual Parts of Balands" for details.)
+(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod. Read the "Contents" file for details.)
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/README.md)
 
@@ -86,4 +86,4 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 
 (This mod works just fine with regular save files. Just reroll your Mayhem Modifiers after you quit using the mod if you have Mayhem Mode 1 through 10 on.)
 
-(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod. Read the readme file in "Individual Parts of Balands" for details.)
+(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod. Read the "Contents" file for details.)
