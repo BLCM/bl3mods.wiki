@@ -36,11 +36,11 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 
 ## README
 
-(Includes the Unofficial Community Patch's changes, so you do not need to run the Unofficial Community Patch at the same time as this mod. If you want to always have the latest version of Balands active, in the Hotfix manager "add URL" one of these links; https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands.bl3hotfix)
+(Includes the Unofficial Community Patch's changes, so you do not need to run the Unofficial Community Patch at the same time as this mod. If you want to always have the latest version of Balands active, in the Hotfix manager "add URL" a link like this; https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands.bl3hotfix)
 
 (This mod works just fine with regular save files. Just reroll your Mayhem Modifiers after you quit using the mod if you have Mayhem Mode 1 through 10 on.)
 
-(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod.)
+(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod. Read the "Contents" file for details.)
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/README.md)
 
@@ -82,8 +82,8 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 
 ## Changelog
 
-(Includes the Unofficial Community Patch's changes, so you do not need to run the Unofficial Community Patch at the same time as this mod. If you want to always have the latest version of Balands active, in the Hotfix manager "add URL" one of these links; https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands.bl3hotfix)
+(Includes the Unofficial Community Patch's changes, so you do not need to run the Unofficial Community Patch at the same time as this mod. If you want to always have the latest version of Balands active, in the Hotfix manager "add URL" a link like this; https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands.bl3hotfix)
 
 (This mod works just fine with regular save files. Just reroll your Mayhem Modifiers after you quit using the mod if you have Mayhem Mode 1 through 10 on.)
 
-(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod.)
+(Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod. Read the "Contents" file for details.)
