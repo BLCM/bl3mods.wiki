@@ -16,6 +16,9 @@
 - <a href="Gear%20Randomizer%3A%20Shields">Gear Randomizer: Shields</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gear%20Randomizer%3A%20Weapons">Gear Randomizer: Weapons</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gun%20Gun">Gun Gun</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Hyperion%20Snipers%20Iron%20Sight%20Change">Hyperion Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
+- <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
+- <a href="Jakobs%20Snipers%20Iron%20Sight%20Change">Jakobs Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Lenny%27s%20Assorted%20Gear%20Buffs">Lenny&#x27;s Assorted Gear Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Less%20Guaranteed%20Gun%20Accessoires">Less Guaranteed Gun Accessoires</a>, by <a href="Jalokin333">Jalokin333</a>
 - <a href="Less%20Snowball">Less Snowball</a>, by <a href="PHM2D">PHM2D</a>

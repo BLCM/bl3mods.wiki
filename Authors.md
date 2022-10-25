@@ -11,6 +11,7 @@
 - <a href="Elektrohund">Elektrohund</a>
 - <a href="EpicNNG">EpicNNG</a>
 - <a href="erthwormsam">erthwormsam</a>
+- <a href="EternalRose">EternalRose</a>
 - <a href="Freezer">Freezer</a>
 - <a href="Grimm">Grimm</a>
 - <a href="hhking7">hhking7</a>

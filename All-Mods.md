@@ -215,6 +215,8 @@
 - <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Heavy%20Rain%20for%20Fl4k">Heavy Rain for Fl4k</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
 - <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
+- <a href="Hyperion%20Snipers%20Iron%20Sight%20Change">Hyperion Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
+- <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
@@ -232,6 +234,7 @@
 - <a href="Iron%20Bear%20-%20No%20Self-Damage">Iron Bear - No Self-Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Jakobs%20Snipers%20Iron%20Sight%20Change">Jakobs Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Key%20Eridium%20Fabricator">Key Eridium Fabricator</a>, by <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
@@ -276,6 +279,7 @@
 - <a href="Money%20Grenade%20Changes%3A%20Eridium">Money Grenade Changes: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Money%20Grenade%20Changes%3A%20Grenades">Money Grenade Changes: Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Money%20Grenade%20Changes%3A%20Loot">Money Grenade Changes: Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="More%20Backpack%20Space%20for%20Borderlands%203">More Backpack Space for Borderlands 3</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Max%20Ammo">More Max Ammo</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="More%20Tracker%20Darts">More Tracker Darts</a>, by <a href="Apocalyptech">Apocalyptech</a>
