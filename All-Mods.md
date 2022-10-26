@@ -232,8 +232,8 @@
 - <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
 - <a href="Iron%20Bear%20-%20No%20Self-Damage">Iron Bear - No Self-Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
-- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel_FullRefund.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Iron%20Bear%20-%20Unlimited%20Fuel%20%28from%20StygianEmperor_IronBearUnlimitedFuel.bl3hotfix%29">Iron Bear - Unlimited Fuel (from StygianEmperor_IronBearUnlimitedFuel.bl3hotfix)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Jakobs%20Snipers%20Iron%20Sight%20Change">Jakobs Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Key%20Eridium%20Fabricator">Key Eridium Fabricator</a>, by <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
@@ -418,8 +418,8 @@
 - <a href="Unlocked%20Vermivorous">Unlocked Vermivorous</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
 - <a href="V1%20Spiritual%20Driver">V1 Spiritual Driver</a>, by <a href="CZ47">CZ47</a>
-- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -6,7 +6,7 @@
 
 **Contact:** https://github.com/RoseEternal
 
-**Last Updated:** October 24, 2022
+**Last Updated:** October 25, 2022
 
 **Most Recent Version:** 1.0.0
 
