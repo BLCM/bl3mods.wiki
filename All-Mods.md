@@ -398,6 +398,7 @@
 - <a href="The%20Not%20So%20Fakobs%20-%20Redux%20Compatible">The Not So Fakobs - Redux Compatible</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Transaction-Packed%3A%20Abridged">Transaction-Packed: Abridged</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>

@@ -7,4 +7,5 @@
 - <a href="Mission%20Reward%20Randomizer">Mission Reward Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Trials%20Dependencies">No Trials Dependencies</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sisterly%20Love%3A%20More%20Money">Sisterly Love: More Money</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Transaction-Packed%3A%20Abridged">Transaction-Packed: Abridged</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

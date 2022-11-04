@@ -179,6 +179,7 @@
 - <a href="Testing%20Enemy%20Spawns">Testing Enemy Spawns</a>
 - <a href="Testing%20Loot%20Drops">Testing Loot Drops</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>
+- <a href="Transaction-Packed%3A%20Abridged">Transaction-Packed: Abridged</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>
 - <a href="Unlock%20DLC3%20Tech">Unlock DLC3 Tech</a>
 - <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>
