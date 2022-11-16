@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 01, 2022
+**Last Updated:** November 16, 2022
 
-**Most Recent Version:** 1.6.0
+**Most Recent Version:** 1.6.1
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -83,6 +83,14 @@ added into the loot pool properly.
 
 
 ## Changelog
+
+**v1.6.1** - Nov 16, 2022
+* Players using this mod in Normal, in the early game, without also running
+Early Bloomer, were getting various legendary DLC artifacts as drops
+(specifically Lunacy, Mysterious Artifact, Pearl of Ineffable Knowledge,
+and Vendetta).  The problem wouldn't show up in TVHM or with Mayhem Mode
+enabled, or with the Early Bloomer mod enabled.  Regardless, fixed that
+up!
 
 Aug 1, 2022 *(no version number change)*
 * Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
