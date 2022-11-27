@@ -114,6 +114,7 @@
 - <a href="Infighting">Infighting</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>
 - <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>
+- <a href="Life%20of%20the%20Party%3A%20Short%20Rakk%20Shootout">Life of the Party: Short Rakk Shootout</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>
