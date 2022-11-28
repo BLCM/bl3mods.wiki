@@ -7,6 +7,7 @@
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20green">Arm&#x27;s Race Starter Chest: green</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>
+- <a href="Arms%20Race%20Gear%20in%20Arms%20Race">Arms Race Gear in Arms Race</a>
 - <a href="Boss%20Guardian%20Takedown%3A%20DLC3%20Invasion">Boss Guardian Takedown: DLC3 Invasion</a>
 - <a href="Boss%20Guardian%20Takedown%3A%20Modders%20Cut">Boss Guardian Takedown: Modders Cut</a>
 - <a href="Boss%20Race">Boss Race</a>
