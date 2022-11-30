@@ -142,6 +142,7 @@
 - <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Earlier%20Childhood%27s%20End">Earlier Childhood&#x27;s End</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
