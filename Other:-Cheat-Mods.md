@@ -79,6 +79,8 @@
 - <a href="Really%20Lucky%207%20%28Always%20Shock%29">Really Lucky 7 (Always Shock)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Really%20Lucky%207%20%28No%20element%20conversion%29">Really Lucky 7 (No element conversion)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Relaxed%20Skill%20Requirements">Relaxed Skill Requirements</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Instant">Short Guardian Takedown Crystal Charge: Instant</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Regular">Short Guardian Takedown Crystal Charge: Regular</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

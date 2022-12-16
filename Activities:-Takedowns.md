@@ -14,4 +14,6 @@
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Raid%20on%20the%20Maliwan%20Takedown">Raid on the Maliwan Takedown</a>, by <a href="CZ47">CZ47</a>
 - <a href="Reduced%20SpawnDelay%20MTD">Reduced SpawnDelay MTD</a>, by <a href="CZ47">CZ47</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Instant">Short Guardian Takedown Crystal Charge: Instant</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Regular">Short Guardian Takedown Crystal Charge: Regular</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

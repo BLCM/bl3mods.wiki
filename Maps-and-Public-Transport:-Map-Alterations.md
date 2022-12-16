@@ -22,4 +22,6 @@
 - <a href="No%20Hidden%20Eridium">No Hidden Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
 - <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Instant">Short Guardian Takedown Crystal Charge: Instant</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Regular">Short Guardian Takedown Crystal Charge: Regular</a>, by <a href="Apocalyptech">Apocalyptech</a>
 

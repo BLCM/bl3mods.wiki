@@ -361,6 +361,8 @@
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Instant">Short Guardian Takedown Crystal Charge: Instant</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Regular">Short Guardian Takedown Crystal Charge: Regular</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex20">ShowMeThePurplex20</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="ShowMeThePurplex5">ShowMeThePurplex5</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

@@ -166,6 +166,8 @@
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>
 - <a href="Reopenable%20Gear%20Chests">Reopenable Gear Chests</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Instant">Short Guardian Takedown Crystal Charge: Instant</a>
+- <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Regular">Short Guardian Takedown Crystal Charge: Regular</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>
 - <a href="Single-Element%20Maliwan">Single-Element Maliwan</a>
 - <a href="Sisterly%20Love%3A%20More%20Money">Sisterly Love: More Money</a>
