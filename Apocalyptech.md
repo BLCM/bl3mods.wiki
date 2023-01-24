@@ -107,6 +107,7 @@
 - <a href="Fix%20DLC%20Shield%20Drops">Fix DLC Shield Drops</a>
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>
 - <a href="Fragile%20Containers">Fragile Containers</a>
+- <a href="Fragile%20Eridium%20Clusters">Fragile Eridium Clusters</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>
 - <a href="Free%20Respawn">Free Respawn</a>
 - <a href="Free%20Respec">Free Respec</a>

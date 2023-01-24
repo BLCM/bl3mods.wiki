@@ -188,6 +188,7 @@
 - <a href="Fixed%20Weapon%20Cards">Fixed Weapon Cards</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
 - <a href="Fragile%20Containers">Fragile Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fragile%20Eridium%20Clusters">Fragile Eridium Clusters</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>

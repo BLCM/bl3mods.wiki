@@ -37,6 +37,7 @@
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28all%29">Enemy Equips: Legendaries (all)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Legendaries%20%28typelocked%29">Enemy Equips: Legendaries (typelocked)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20Typelocked%20World%20Drops">Enemy Equips: Typelocked World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fragile%20Eridium%20Clusters">Fragile Eridium Clusters</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guardian%20Rank%20Effect%20Changes">Guardian Rank Effect Changes</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
