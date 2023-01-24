@@ -187,6 +187,7 @@
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fixed%20Weapon%20Cards">Fixed Weapon Cards</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
+- <a href="Fragile%20Containers">Fragile Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -220,13 +221,13 @@
 - <a href="Hyperion%20Snipers%20Iron%20Sight%20Change">Hyperion Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>

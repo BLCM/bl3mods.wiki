@@ -24,6 +24,7 @@
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Faster%20NPCs">Faster NPCs</a>, by <a href="CZ47">CZ47</a>
 - <a href="Floor%20Under%20Kritchy">Floor Under Kritchy</a>, by <a href="DexManly">DexManly</a>
+- <a href="Fragile%20Containers">Fragile Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Hemovorous%20Door">Free Hemovorous Door</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Gears%20of%20War%20style%20Camera">Gears of War style Camera</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
