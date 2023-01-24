@@ -6,9 +6,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** October 02, 2022
+**Last Updated:** January 24, 2023
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -78,6 +78,12 @@ be slightly less obvious, or where there's more than one per map:
 
 
 ## Changelog
+
+**v1.0.1** - Jan 24, 2023
+* Move some sidequest-pickup posters out of the way to make room for
+the Quick Change machine: three in The Spendopticon (at Casa de
+Timothy), and one in The Blastplains (at Pump & Charge).
+* Remove some unnecessary scaling hotfixes
 
 **v1.0.0** - Oct 2, 2022
 * Initial release
