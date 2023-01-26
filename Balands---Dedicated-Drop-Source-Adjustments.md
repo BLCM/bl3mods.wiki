@@ -27,9 +27,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%20Dedicated%20Drop%20Source%20Adjustments.bl3hotfix">Balands - Dedicated Drop Source Adjustments</a></b>
 <br/>
-<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
-B3HM (web loading): Right click and "Copy Link"<br/>
-OHL (web loading): Create a shortcut by dragging into a folder</em>
+<em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder<br/>
+B3HM (web loading): Right click and "Copy Link"</em>
 </td>
 </tr>
 </table>

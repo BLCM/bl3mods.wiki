@@ -25,9 +25,9 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/DexManly/PatchSlaughterstar3000BossDrop/Patch_Slaughterstar3000_BossLootDrop.bl3hotfix">Patch Slaughterstar 3000 Boss Drop</a></b>
 <br/>
-<em>B3HM or OHL (local file): Right click and "Save Link As"<br/>
-B3HM (web loading): Right click and "Copy Link"<br/>
-OHL (web loading): Create a shortcut by dragging into a folder</em>
+<em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder<br/>
+B3HM (web loading): Right click and "Copy Link"</em>
 </td>
 </tr>
 </table>
