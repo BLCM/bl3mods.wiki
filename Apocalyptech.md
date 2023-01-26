@@ -39,6 +39,7 @@
 - <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>
 - <a href="Customizations%3A%20Only%20Heads%20and%20Skins">Customizations: Only Heads and Skins</a>
 - <a href="Decreased%20Mayhem%20Enemy%20Scaling">Decreased Mayhem Enemy Scaling</a>
+- <a href="Digby%27s%20Smooth%20Tube%20Audio%20Fix">Digby&#x27;s Smooth Tube Audio Fix</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Big%20Kick%20Energy">Disable Mayhem Modifier (Easy): Big Kick Energy</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Galaxy%20Brain">Disable Mayhem Modifier (Easy): Galaxy Brain</a>

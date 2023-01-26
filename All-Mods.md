@@ -107,6 +107,7 @@
 - <a href="Diamond%20Chest%3A%20Free%20Cost">Diamond Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Diamond%20Chest%3A%20Golden%20Key%20Cost">Diamond Chest: Golden Key Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Diamond%20Chest%3A%20Money%20Cost">Diamond Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Digby%27s%20Smooth%20Tube%20Audio%20Fix">Digby&#x27;s Smooth Tube Audio Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Big%20Kick%20Energy">Disable Mayhem Modifier (Easy): Big Kick Energy</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Disable%20Mayhem%20Modifier%20%28Easy%29%3A%20Galaxy%20Brain">Disable Mayhem Modifier (Easy): Galaxy Brain</a>, by <a href="Apocalyptech">Apocalyptech</a>
