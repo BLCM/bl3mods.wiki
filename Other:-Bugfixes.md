@@ -5,12 +5,9 @@
 - <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
 - <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands%20-%201%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 1 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Description%20Adjustments%20%28from%20Balands%20-%200%20-%20Description%20Adjustments.bl3hotfix%29">Balands - Description Adjustments (from Balands - 0 - Description Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Description%20Adjustments%20%28from%20Balands%20-%20Description%20Adjustments.bl3hotfix%29">Balands - Description Adjustments (from Balands - Description Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Objective%20Fixes%20%28from%20Balands%20-%200%20-%20Objective%20Fixes.bl3hotfix%29">Balands - Objective Fixes (from Balands - 0 - Objective Fixes.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Objective%20Fixes%20%28from%20Balands%20-%20Objective%20Fixes.bl3hotfix%29">Balands - Objective Fixes (from Balands - Objective Fixes.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Subjective%20Fixes%20%28from%20Balands%20-%20Subjective%20Fixes.bl3hotfix%29">Balands - Subjective Fixes (from Balands - Subjective Fixes.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Subjective%20Fixes%20%28from%20Balands%20-%200%20-%20Subjective%20Fixes.bl3hotfix%29">Balands - Subjective Fixes (from Balands - 0 - Subjective Fixes.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Description%20Adjustments">Balands - Description Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Objective%20Fixes">Balands - Objective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Subjective%20Fixes">Balands - Subjective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>

@@ -18,8 +18,6 @@
 
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%200%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 0 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by Aaron0000
 
-- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments.bl3hotfix)</a>, by Aaron0000
-
 
 <table>
 <tr>

@@ -9,18 +9,12 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28Animation%20Speed%20Adjustments%29">Balands (Animation Speed Adjustments)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Description%20Adjustments%20%28from%20Balands%20-%200%20-%20Description%20Adjustments.bl3hotfix%29">Balands - Description Adjustments (from Balands - 0 - Description Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Description%20Adjustments%20%28from%20Balands%20-%20Description%20Adjustments.bl3hotfix%29">Balands - Description Adjustments (from Balands - Description Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments%20%28from%20Balands%20-%200%20-%20Item%20Part%20Spawning%20Adjustments.bl3hotfix%29">Balands - Item Part Spawning Adjustments (from Balands - 0 - Item Part Spawning Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments%20%28from%20Balands%20-%20Item%20Part%20Spawning%20Adjustments.bl3hotfix%29">Balands - Item Part Spawning Adjustments (from Balands - Item Part Spawning Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Map%20Defogger%20%28from%20Balands%20-%200%20-%20Map%20Defogger.bl3hotfix%29">Balands - Map Defogger (from Balands - 0 - Map Defogger.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Map%20Defogger%20%28from%20Balands%20-%20Map%20Defogger.bl3hotfix%29">Balands - Map Defogger (from Balands - Map Defogger.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Quality-of-Life%20Adjustments%20%28from%20Balands%20-%20Quality-of-Life%20Adjustments.bl3hotfix%29">Balands - Quality-of-Life Adjustments (from Balands - Quality-of-Life Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Quality-of-Life%20Adjustments%20%28from%20Balands%20-%200%20-%20Quality-of-Life%20Adjustments.bl3hotfix%29">Balands - Quality-of-Life Adjustments (from Balands - 0 - Quality-of-Life Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Red-Text%20Explainer%20%28from%20Balands%20-%20Red%20Text%20Explainer.bl3hotfix%29">Balands - Red-Text Explainer (from Balands - Red Text Explainer.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Red-Text%20Explainer%20%28from%20Balands%20-%200%20-%20Red%20Text%20Explainer.bl3hotfix%29">Balands - Red-Text Explainer (from Balands - 0 - Red Text Explainer.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Smaller%20HUD%20%28from%20Balands%20-%200%20-%20Smaller%20HUD.bl3hotfix%29">Balands - Smaller HUD (from Balands - 0 - Smaller HUD.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Smaller%20HUD%20%28from%20Balands%20-%20Smaller%20HUD.bl3hotfix%29">Balands - Smaller HUD (from Balands - Smaller HUD.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Description%20Adjustments">Balands - Description Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Map%20Defogger">Balands - Map Defogger</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Quality-of-Life%20Adjustments">Balands - Quality-of-Life Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Red-Text%20Explainer">Balands - Red-Text Explainer</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Smaller%20HUD">Balands - Smaller HUD</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
 - <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>

@@ -1,21 +1,16 @@
-# Balands - Quality-of-Life Adjustments
+# Balands - Enemy Adjustments
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** October 20, 2022
+**Last Updated:** February 05, 2023
 
-**Most Recent Version:** 1.5.5
+**Most Recent Version:** 1.5.6
 
-**In Categories:** <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+**In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
-
-**Other mods with the same name:**
-
-- <a href="Balands%20-%20Quality-of-Life%20Adjustments%20%28from%20Balands%20-%200%20-%20Quality-of-Life%20Adjustments.bl3hotfix%29">Balands - Quality-of-Life Adjustments (from Balands - 0 - Quality-of-Life Adjustments.bl3hotfix)</a>, by Aaron0000
-
 
 <table>
 <tr>
@@ -30,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%20Quality-of-Life%20Adjustments.bl3hotfix">Balands - Quality-of-Life Adjustments</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%200%20-%20Enemy%20Adjustments.bl3hotfix">Balands - Enemy Adjustments</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
@@ -70,4 +65,4 @@ B3HM (web loading): Right click and "Copy Link"</em>
     c0dycode - For making the Borderlands 3 Hotfix Manager.
     Lootlemon.com - Good information source for Borderlands 3 gear and skills.
     
-    QOL CHANGES #######
+    ENEMY CHANGES ###

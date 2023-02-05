@@ -16,8 +16,6 @@
 
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%200%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 0 - Loot Adjustments.bl3hotfix)</a>, by Aaron0000
 
-- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - Loot Adjustments.bl3hotfix)</a>, by Aaron0000
-
 
 <table>
 <tr>

@@ -1,4 +1,4 @@
-# Balands - Objective Fixes
+# Balands - Map Defogger
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
@@ -8,14 +8,9 @@
 
 **Most Recent Version:** 1.5.6
 
-**In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>
+**In Categories:** <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
-
-**Other mods with the same name:**
-
-- <a href="Balands%20-%20Objective%20Fixes%20%28from%20Balands%20-%20Objective%20Fixes.bl3hotfix%29">Balands - Objective Fixes (from Balands - Objective Fixes.bl3hotfix)</a>, by Aaron0000
-
 
 <table>
 <tr>
@@ -30,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%200%20-%20Objective%20Fixes.bl3hotfix">Balands - Objective Fixes</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%200%20-%20Map%20Defogger.bl3hotfix">Balands - Map Defogger</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
@@ -70,4 +65,4 @@ B3HM (web loading): Right click and "Copy Link"</em>
     c0dycode - For making the Borderlands 3 Hotfix Manager.
     Lootlemon.com - Good information source for Borderlands 3 gear and skills.
     
-    BASIC ARTIFACT FIXES #######
+    MAP DEFOGGER (Credit to Novenic) ###

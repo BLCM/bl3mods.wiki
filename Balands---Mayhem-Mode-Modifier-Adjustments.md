@@ -12,11 +12,6 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
-**Other mods with the same name:**
-
-- <a href="Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments%20%28from%20Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments.bl3hotfix%29">Balands - Mayhem Mode Modifier Adjustments (from Balands - Mayhem Mode Modifier Adjustments.bl3hotfix)</a>, by Aaron0000
-
-
 <table>
 <tr>
 <td align="center">
