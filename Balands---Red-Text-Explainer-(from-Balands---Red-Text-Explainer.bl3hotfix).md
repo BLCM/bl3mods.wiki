@@ -1,4 +1,4 @@
-# Balands - Mayhem Mode Modifier Adjustments
+# Balands - Red-Text Explainer
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
@@ -8,9 +8,14 @@
 
 **Most Recent Version:** 1.5.5
 
-**In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
+**In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
+**Other mods with the same name:**
+
+- <a href="Balands%20-%20Red-Text%20Explainer%20%28from%20Balands%20-%200%20-%20Red%20Text%20Explainer.bl3hotfix%29">Balands - Red-Text Explainer (from Balands - 0 - Red Text Explainer.bl3hotfix)</a>, by Aaron0000
+
 
 <table>
 <tr>
@@ -25,7 +30,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments.bl3hotfix">Balands - Mayhem Mode Modifier Adjustments</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%20Red%20Text%20Explainer.bl3hotfix">Balands - Red-Text Explainer</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
@@ -65,4 +70,4 @@ B3HM (web loading): Right click and "Copy Link"</em>
     c0dycode - For making the Borderlands 3 Hotfix Manager.
     Lootlemon.com - Good information source for Borderlands 3 gear and skills.
     
-    MAYHEM MODIFIER POOLS ###
+    RED-TEXT EXPLAINER ###

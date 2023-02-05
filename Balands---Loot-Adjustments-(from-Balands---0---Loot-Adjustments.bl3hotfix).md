@@ -4,13 +4,20 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** October 20, 2022
+**Last Updated:** February 05, 2023
 
-**Most Recent Version:** 1.5.5
+**Most Recent Version:** 1.5.6
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
+**Other mods with the same name:**
+
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by Aaron0000
+
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - Loot Adjustments.bl3hotfix)</a>, by Aaron0000
+
 
 <table>
 <tr>
@@ -25,7 +32,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%20Loot%20Adjustments.bl3hotfix">Balands - Loot Adjustments</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%200%20-%20Loot%20Adjustments.bl3hotfix">Balands - Loot Adjustments</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
