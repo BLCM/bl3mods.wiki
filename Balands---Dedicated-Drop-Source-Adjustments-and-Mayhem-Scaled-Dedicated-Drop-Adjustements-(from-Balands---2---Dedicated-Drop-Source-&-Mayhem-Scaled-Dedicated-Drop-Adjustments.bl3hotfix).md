@@ -14,9 +14,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%200%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 0 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments.bl3hotfix)</a>, by Aaron0000
+- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%202%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments%20%28Less%20Extra%20Drops%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 2 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments (Less Extra Drops).bl3hotfix)</a>, by Aaron0000
 
-- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%200%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 0 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by Aaron0000
+- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%202%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 2 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by Aaron0000
 
 
 <table>
@@ -32,7 +32,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%200%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments%20%28Less%20Extra%20Drops%29.bl3hotfix">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%202%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments.bl3hotfix">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
