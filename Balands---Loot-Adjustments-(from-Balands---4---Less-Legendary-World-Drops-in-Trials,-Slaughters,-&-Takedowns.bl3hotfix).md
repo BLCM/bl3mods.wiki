@@ -1,4 +1,4 @@
-# Balands
+# Balands - Loot Adjustments
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
@@ -6,21 +6,21 @@
 
 **Last Updated:** February 05, 2023
 
-**Most Recent Version:** 1.5.5
+**Most Recent Version:** 1.5.6
 
-**In Categories:** <a href="Activities%3A%20Arms%20Race">Arms Race</a>, <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
+**In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
 **Other mods with the same name:**
 
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by Aaron0000
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by Aaron0000
 
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Balancing">View Mod Folder</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc">View Mod Folder</a></b>
 </td>
 </tr>
 </table>
@@ -30,7 +30,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Balancing/Balands%20-%201%20-%20Balancing.bl3hotfix">Balands</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Individual%20Parts%20of%20Balands/Quality-of-Life%2C%20Fixes%2C%20Etc/Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix">Balands - Loot Adjustments</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
@@ -70,6 +70,4 @@ B3HM (web loading): Right click and "Copy Link"</em>
     c0dycode - For making the Borderlands 3 Hotfix Manager.
     Lootlemon.com - Good information source for Borderlands 3 gear and skills.
     
-    BASIC CHANGES ########
-    
-    PLAYER DAMAGE ###
+    (LESS TRIAL/SLAUGHTER/TAKEDOWN LEGENDARY WORLD DROPS) ###

@@ -10,8 +10,8 @@
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20orange">Arm&#x27;s Race Starter Chest: orange</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arm%27s%20Race%20Starter%20Chest%3A%20purple">Arm&#x27;s Race Starter Chest: purple</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Arms%20Race%20Gear%20in%20Arms%20Race">Arms Race Gear in Arms Race</a>, by <a href="skruntskrunt">skruntskrunt</a>
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 1 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Boss%20Guardian%20Takedown%3A%20DLC3%20Invasion">Boss Guardian Takedown: DLC3 Invasion</a>, by <a href="skruntskrunt">skruntskrunt</a>

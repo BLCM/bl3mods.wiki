@@ -14,7 +14,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 1 - Balancing.bl3hotfix)</a>, by Aaron0000
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by Aaron0000
 
 
 <table>
@@ -30,7 +30,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands%20-%201%20-%20Complete%20Version.bl3hotfix">Balands</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands%20-%203%20-%20Complete%20Version.bl3hotfix">Balands</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>

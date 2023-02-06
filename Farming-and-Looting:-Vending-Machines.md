@@ -2,8 +2,8 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%200%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 0 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Better%20Vending%20Machines">Better Vending Machines</a>, by <a href="Phenom">Phenom</a>
 - <a href="Black%20Market%20World%20Drops">Black Market World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Black%20Markets%20Everywhere">Black Markets Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>

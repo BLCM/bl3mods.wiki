@@ -7,7 +7,7 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28Animation%20Speed%20Adjustments%29">Balands (Animation Speed Adjustments)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Description%20Adjustments">Balands - Description Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>

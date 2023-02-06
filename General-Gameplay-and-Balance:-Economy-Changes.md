@@ -10,7 +10,7 @@
 - <a href="Anointment%20Re-Roll%20Cost%3A%2025">Anointment Re-Roll Cost: 25</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%2050">Anointment Re-Roll Cost: 50</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%20Free">Anointment Re-Roll Cost: Free</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands%20%28from%20Balands%20-%201%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 1 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Better%20Slots">Better Slots</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cheaper%20Eridium%20Economy">Cheaper Eridium Economy</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>, by <a href="Apocalyptech">Apocalyptech</a>
