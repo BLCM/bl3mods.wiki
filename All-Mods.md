@@ -354,6 +354,9 @@
 - <a href="Radiation%20Fire%20in%20the%20Skag%20Den%20%28Nuclear%20Fallout%29">Radiation Fire in the Skag Den (Nuclear Fallout)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Raid%20on%20the%20Maliwan%20Takedown">Raid on the Maliwan Takedown</a>, by <a href="CZ47">CZ47</a>
+- <a href="Re-Volter%20Visual%20FX%20Removal%20-%20Shock%20only">Re-Volter Visual FX Removal - Shock only</a>, by <a href="Nxz_">Nxz_</a>
+- <a href="Re-Volter%20Visual%20FX%20Removal%20-%20Slag%20%26%20Shock">Re-Volter Visual FX Removal - Slag &amp; Shock</a>, by <a href="Nxz_">Nxz_</a>
+- <a href="Re-Volter%20Visual%20FX%20Removal%20-%20Slag%20only">Re-Volter Visual FX Removal - Slag only</a>, by <a href="Nxz_">Nxz_</a>
 - <a href="Really%20Lucky%207">Really Lucky 7</a>, by <a href="CZ47">CZ47</a>
 - <a href="Really%20Lucky%207%20%28Always%20Corrosive%29">Really Lucky 7 (Always Corrosive)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Really%20Lucky%207%20%28Always%20Fire%29">Really Lucky 7 (Always Fire)</a>, by <a href="CZ47">CZ47</a>
