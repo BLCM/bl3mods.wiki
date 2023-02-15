@@ -47,6 +47,7 @@
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Self%20Splash%20Immunity">Self Splash Immunity</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Silence%20Messy%20Breakup">Silence Messy Breakup</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Silent%20ActionSkill%20Cooldowns">Silent ActionSkill Cooldowns</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Silent%20Sellout">Silent Sellout</a>, by <a href="Apocalyptech">Apocalyptech</a>

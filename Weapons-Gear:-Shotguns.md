@@ -2,7 +2,6 @@
 
 [[Borderlands 3 Mods]]
 
-- <a href="Better%20Brainstormer">Better Brainstormer</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Full%20Auto%20Anarchy">Full Auto Anarchy</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Garcia%20goes%20RATATATATATA">Garcia goes RATATATATATA</a>, by <a href="Grimm">Grimm</a>
 - <a href="Guardian%204N631%20No%20Longer%20Long%20Distance">Guardian 4N631 No Longer Long Distance</a>, by <a href="SpiderLenny">SpiderLenny</a>

@@ -59,8 +59,6 @@
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Beef%20Plissken%20Loot%20Pattern%20Fix">Beef Plissken Loot Pattern Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Bekah%20Buff">Bekah Buff</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
-- <a href="Better%20Brainstormer">Better Brainstormer</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Better%20Maliwan%20Charge%20Time">Better Maliwan Charge Time</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Mayhem%20Rewards">Better Mayhem Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Sanctuary%203%20Floors">Better Sanctuary 3 Floors</a>, by <a href="DexManly">DexManly</a>
@@ -145,7 +143,6 @@
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Rogue%20Lite">Disable Mayhem Modifier (Very Hard): Rogue Lite</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Drop%20fixes%20-%20Soulrender">Drop fixes - Soulrender</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -262,7 +259,6 @@
 - <a href="Life%20of%20the%20Party%3A%20Short%20Rakk%20Shootout">Life of the Party: Short Rakk Shootout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
 - <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
-- <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -282,7 +278,6 @@
 - <a href="Mayhem%20Mode%20Configurator">Mayhem Mode Configurator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Modifier%20Nerfs">Mayhem Modifier Nerfs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mayhem%20Overhaul">Mayhem Overhaul</a>, by <a href="PHM2D">PHM2D</a>
-- <a href="Mayhem%20Rescaling%20%28ALPHA%29">Mayhem Rescaling (ALPHA)</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="MayhemScaled%20StatuseffectDamage">MayhemScaled StatuseffectDamage</a>, by <a href="CZ47">CZ47</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Melee%20Amara%20Adjustments">Melee Amara Adjustments</a>, by <a href="Freezer">Freezer</a>
@@ -375,6 +370,7 @@
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
+- <a href="Self%20Splash%20Immunity">Self Splash Immunity</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Instant">Short Guardian Takedown Crystal Charge: Instant</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Short%20Guardian%20Takedown%20Crystal%20Charge%3A%20Regular">Short Guardian Takedown Crystal Charge: Regular</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="ShowMeThePurplex2">ShowMeThePurplex2</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

@@ -15,7 +15,6 @@
 - <a href="Gun%20Gun">Gun Gun</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Key%20Eridium%20Fabricator">Key Eridium Fabricator</a>, by <a href="CraZy%20Marty%20695">CraZy Marty 695</a>
-- <a href="MaggieTrickshotBalancing">MaggieTrickshotBalancing</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Money%20Grenade%20Changes%3A%20Diamond%20Keys">Money Grenade Changes: Diamond Keys</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Money%20Grenade%20Changes%3A%20Eridium">Money Grenade Changes: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Money%20Grenade%20Changes%3A%20Grenades">Money Grenade Changes: Grenades</a>, by <a href="Apocalyptech">Apocalyptech</a>
