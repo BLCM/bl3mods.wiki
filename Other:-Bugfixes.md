@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="A%20Few%20General%20Fixes">A Few General Fixes</a>, by <a href="CZ47">CZ47</a>
+- <a href="Anima%20Fix">Anima Fix</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Description%20Adjustments">Balands - Description Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>

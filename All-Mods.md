@@ -15,6 +15,7 @@
 - <a href="Alternate%20Scaling%3A%20TPS">Alternate Scaling: TPS</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Amara%202.0">Amara 2.0</a>, by <a href="CZ47">CZ47</a>
+- <a href="Anima%20Fix">Anima Fix</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%201">Anointment Re-Roll Cost: 1</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%2010">Anointment Re-Roll Cost: 10</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Anointment%20Re-Roll%20Cost%3A%20100">Anointment Re-Roll Cost: 100</a>, by <a href="Apocalyptech">Apocalyptech</a>
