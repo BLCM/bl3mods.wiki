@@ -12,6 +12,9 @@
 
 **License:** The pakfile contents included here are owned by Gearbox/2K/whoever-technically-owns-that-stuff
 
+**Hotfix License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
+
 <table>
 <tr>
 <td align="center">
