@@ -55,10 +55,6 @@ needed)</em>.
 
 ## Description (from inside mod)
 
-    The hotfix license:
-    @license Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-    @license-url https://creativecommons.org/licenses/by-sa/4.0/
-    
     This Hotfix mod MUST be used with the accompanying Pakmod.
     
     Changes the P2P Networker to shoot your Total Accumulated Damage Dealt
