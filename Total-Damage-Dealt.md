@@ -4,16 +4,13 @@
 
 **Contact:** =]#7647
 
-**Last Updated:** April 01, 2023
+**Last Updated:** April 02, 2023
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 2.0.1
 
 **In Categories:** <a href="Weapons%20Gear%3A%20SMGs">SMGs</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="Other%3A%20Resource%20Mods">Resource Mods</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
-**Pakfile License:** The pakfile contents included here are owned by Gearbox/2K/whoever-technically-owns-that-stuff
-
-**Hotfix License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
-
+**License:** The pakfile contents included here are owned by Gearbox/2K/whoever-technically-owns-that-stuff
 
 <table>
 <tr>
@@ -55,19 +52,13 @@ needed)</em>.
 
 ## Description (from inside mod)
 
-    This Hotfix mod MUST be used with the accompanying Pakmod.
-    
-    Changes the P2P Networker to shoot your Total Accumulated Damage Dealt
-    of upto the last 24h or since the last shot of this weapon.
-    
-    This will often lead to over damage cap values. Either way, when this isn't the case
-    or when you have tools to read over damage cap value, this is a resource that gives
-    the player more insight in their total damage dealt, ttk, average dps etc.
-    You do not need to have this weapon equipped for this effect to work.
-    
-    The Weapon can be found in all Ammo/Grenade Vendors or
-    mail this to yourself if you use B3HM or use in Save Editor:
-    bl3(BLQDtEXc7O2Dwu7MBNDBc1a5DKr98YPV1OPSF7oi4129X1qZ)
-    
-    Credit to Apocalyptech for fixing the Secondary Firing mode of the P2P Networker.
-    This mod contains the mod: "P2P Networker Element Fix"
+    The hotfix license:
+    @license Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+    @license-url https://creativecommons.org/licenses/by-sa/4.0/
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/JvXVnZ1.png)](https://i.imgur.com/JvXVnZ1.png)
+
