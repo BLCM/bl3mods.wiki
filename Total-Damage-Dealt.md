@@ -63,6 +63,7 @@ needed)</em>.
     This will often lead to over damage cap values. Either way, when this isn't the case
     or when you have tools to read over damage cap value, this is a resource that gives
     the player more insight in their total damage dealt, ttk, average dps etc.
+    You do not need to have this weapon equipped for this effect to work.
     
     The Weapon can be found in all Ammo/Grenade Vendors or
     mail this to yourself if you use B3HM or use in Save Editor:
