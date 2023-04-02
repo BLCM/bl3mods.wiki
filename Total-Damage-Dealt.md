@@ -84,4 +84,4 @@ needed)</em>.
 
 
 [![screenshot](https://i.imgur.com/JvXVnZ1.png)](https://i.imgur.com/JvXVnZ1.png)
-[![screenshot](https://i.imgur.com/uA9PmtW.png)](https://i.imgur.com/uA9PmtW.png)
+[![screenshot](https://i.imgur.com/kYPEOB6.png)](https://i.imgur.com/kYPEOB6.png)
