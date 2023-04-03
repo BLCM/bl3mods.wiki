@@ -10,7 +10,10 @@
 
 **In Categories:** <a href="Weapons%20Gear%3A%20SMGs">SMGs</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="Other%3A%20Resource%20Mods">Resource Mods</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
-**License:** The pakfile contents included here are owned by Gearbox/2K/whoever-technically-owns-that-stuff
+**Pakfile License:** The pakfile contents included here are owned by Gearbox/2K/whoever-technically-owns-that-stuff
+
+**Hotfix License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
+
 
 <table>
 <tr>
@@ -52,9 +55,6 @@ needed)</em>.
 
 ## Description (from inside mod)
 
-    The hotfix license:
-    @license Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-    @license-url https://creativecommons.org/licenses/by-sa/4.0/
     
     This mod consists of both a Hotfixmod file and an accompanying Pakmod. Both are necessary.
     
