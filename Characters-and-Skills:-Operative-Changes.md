@@ -14,9 +14,11 @@
 - <a href="CalmCoolCollected%20Techspert">CalmCoolCollected Techspert</a>, by <a href="DexManly">DexManly</a>
 - <a href="Infinite%20SNTNL%20Drone%20Duration">Infinite SNTNL Drone Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Operative%20Com-Combo">Operative Com-Combo</a>, by <a href="PHM2D">PHM2D</a>
+- <a href="Power%20Ranger%20Clone">Power Ranger Clone</a>, by <a href="Phenom">Phenom</a>
 - <a href="Zane%20Anarchy">Zane Anarchy</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Zane%20The%20Hunter">Zane The Hunter</a>, by <a href="PHM2D">PHM2D</a>
 

@@ -18,9 +18,11 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>, by <a href="Phenom">Phenom</a>
 - <a href="Kill%20Skill%20Duration%20Buffs">Kill Skill Duration Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
 - <a href="PetZilla">PetZilla</a>, by <a href="Phenom">Phenom</a>
 - <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
+- <a href="PokePetZilla">PokePetZilla</a>, by <a href="Phenom">Phenom</a>
 - <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
 - <a href="Stacking%20Rage%20And%20Recover">Stacking Rage And Recover</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 

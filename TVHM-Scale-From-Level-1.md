@@ -2,9 +2,9 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 07, 2021
+**Last Updated:** April 05, 2023
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
@@ -36,4 +36,9 @@ B3HM (web loading): Right click and "Copy Link"</em>
 
     TVHM now scale from level 1 instead of 30.
     
-    You can start a new game directly in TVHM by unlocking it with a save editor, the mayhem menu will be available from start.
+    You can start a new game directly in TVHM by unlocking it with a save editor.
+    
+    	Credits: Grendel for the DLCs parts
+    
+    Changelog:
+    v1.1.0: Added DLCs zones support, thanks to Grendel

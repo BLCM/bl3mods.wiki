@@ -31,6 +31,7 @@
 - <a href="Boss%20Trials%3A%20Modders%20Cut">Boss Trials: Modders Cut</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Crit%20Manufacture">Crit Manufacture</a>, by <a href="Wayne-The-Brain-McClain">Wayne-The-Brain-McClain</a>
+- <a href="Cryo%20DoTs">Cryo DoTs</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>

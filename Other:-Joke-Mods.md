@@ -21,6 +21,8 @@
 - <a href="Money%20Grenade%20Changes%3A%20Loot">Money Grenade Changes: Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="PetZilla">PetZilla</a>, by <a href="Phenom">Phenom</a>
 - <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
+- <a href="PokePetZilla">PokePetZilla</a>, by <a href="Phenom">Phenom</a>
+- <a href="Power%20Ranger%20Clone">Power Ranger Clone</a>, by <a href="Phenom">Phenom</a>
 - <a href="Sizemod%3A%20NPC%20Big-lands%20%282.0x%29">Sizemod: NPC Big-lands (2.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Giant-lands%20%285.0x%29">Sizemod: NPC Giant-lands (5.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Sizemod%3A%20NPC%20Huge-lands%20%283.0x%29">Sizemod: NPC Huge-lands (3.0x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -29,4 +31,5 @@
 - <a href="Slide%20Jumper">Slide Jumper</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="Taste%20of%20Defeet">Taste of Defeet</a>, by <a href="CZ47">CZ47</a>
 - <a href="THICCLANDS3">THICCLANDS3</a>, by <a href="CZ47">CZ47</a>
+- <a href="VolleyBall%20Amara">VolleyBall Amara</a>, by <a href="Phenom">Phenom</a>
 

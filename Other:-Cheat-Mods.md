@@ -64,13 +64,17 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Moze%20Skill%20-%20Reactive%20Armor%20-%2060%25%20Resistance%20Branch%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
+- <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Siren.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Siren.bl3hotfix)</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Gunner.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Gunner.bl3hotfix)</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Cryo%20Penalty">No Cryo Penalty</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Heavy%20Weapon%20Player%20Speed%20Penalty">No Heavy Weapon Player Speed Penalty</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="No%20Self%20Splash%20Damage">No Self Splash Damage</a>, by <a href="erthwormsam">erthwormsam</a>
 - <a href="Non-Maliwan%20Charge%20Speed">Non-Maliwan Charge Speed</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Power%20Ranger%20Clone">Power Ranger Clone</a>, by <a href="Phenom">Phenom</a>
 - <a href="Really%20Lucky%207">Really Lucky 7</a>, by <a href="CZ47">CZ47</a>
 - <a href="Really%20Lucky%207%20%28Always%20Corrosive%29">Really Lucky 7 (Always Corrosive)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Really%20Lucky%207%20%28Always%20Fire%29">Really Lucky 7 (Always Fire)</a>, by <a href="CZ47">CZ47</a>
@@ -94,4 +98,5 @@
 - <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>, by <a href="Phenom">Phenom</a>
 - <a href="Unlimited%20Vehicles%20Boost">Unlimited Vehicles Boost</a>, by <a href="Phenom">Phenom</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
+- <a href="VolleyBall%20Amara">VolleyBall Amara</a>, by <a href="Phenom">Phenom</a>
 

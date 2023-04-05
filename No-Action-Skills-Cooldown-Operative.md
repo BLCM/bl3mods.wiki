@@ -2,11 +2,11 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 07, 2021
+**Last Updated:** April 05, 2023
 
 **Most Recent Version:** 1.0.0
 
-**In Categories:** <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
+**In Categories:** <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 

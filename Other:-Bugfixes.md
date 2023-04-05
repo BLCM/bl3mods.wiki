@@ -16,6 +16,7 @@
 - <a href="Burst%20Fire%20Skill%20Fixes">Burst Fire Skill Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Custom%20Loader%20Names">Custom Loader Names</a>, by <a href="CZ47">CZ47</a>
 - <a href="Digby%27s%20Smooth%20Tube%20Audio%20Fix">Digby&#x27;s Smooth Tube Audio Fix</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="ExplosiveFury%20Fix">ExplosiveFury Fix</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Fix%20Broken%20Loot%20Patterns">Fix Broken Loot Patterns</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fix%20DLC%20Shield%20Drops">Fix DLC Shield Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>

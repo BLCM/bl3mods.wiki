@@ -2,7 +2,7 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 04, 2021
+**Last Updated:** April 05, 2023
 
 **Most Recent Version:** 1.0.0
 
@@ -40,4 +40,5 @@ B3HM (web loading): Right click and "Copy Link"</em>
     
     Change the pets size scaling from x1.0 to x0.3.
     
-    It's a joke mod, not totally tested, use at your own risk.
+    Mod Compatibility:
+    	This mod is not compatible with my PetZilla mod, you can use PokePetZilla instead.

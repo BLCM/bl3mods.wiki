@@ -101,6 +101,7 @@
 - <a href="Clear%20Skies%20Event%20Enabler">Clear Skies Event Enabler</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Consistent%20%26%20Mitigated%20Element%20Influence%20on%20Damage">Consistent &amp; Mitigated Element Influence on Damage</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Crit%20Manufacture">Crit Manufacture</a>, by <a href="Wayne-The-Brain-McClain">Wayne-The-Brain-McClain</a>
+- <a href="Cryo%20DoTs">Cryo DoTs</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Custom%20Loader%20Names">Custom Loader Names</a>, by <a href="CZ47">CZ47</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant">Customization Drop Rate: Constant</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Frequent">Customization Drop Rate: Frequent</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -176,6 +177,7 @@
 - <a href="Expanded%20Event%20Spawners%3A%20Revenge%20of%20the%20Cartels">Expanded Event Spawners: Revenge of the Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="ExplosiveFury%20Fix">ExplosiveFury Fix</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Fabricator%3A%20Eridium">Fabricator: Eridium</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fabricator%3A%20Rapid-Fire">Fabricator: Rapid-Fire</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fabricator%3A%20Replicator">Fabricator: Replicator</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -260,6 +262,7 @@
 - <a href="Life%20of%20the%20Party%3A%20Short%20Rakk%20Shootout">Life of the Party: Short Rakk Shootout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
 - <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
+- <a href="Lower%20Lengadry%20Beam">Lower Lengadry Beam</a>, by <a href="Phenom">Phenom</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -306,8 +309,11 @@
 - <a href="MurdercaneTime_growmurdertime.csv">MurdercaneTime_growmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Muze%20COM%20Buff">Muze COM Buff</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Nerf%20OP%20Gear">Nerf OP Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Gunner.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Gunner.bl3hotfix)</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Siren.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Siren.bl3hotfix)</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Anoint%20Balance%20Pass">No Anoint Balance Pass</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="No%20Barrier%20AmpShot%20VFX">No Barrier AmpShot VFX</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="No%20Burst%20Plasma%20Coil">No Burst Plasma Coil</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
@@ -343,6 +349,8 @@
 - <a href="PetZilla">PetZilla</a>, by <a href="Phenom">Phenom</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="PokePet">PokePet</a>, by <a href="Phenom">Phenom</a>
+- <a href="PokePetZilla">PokePetZilla</a>, by <a href="Phenom">Phenom</a>
+- <a href="Power%20Ranger%20Clone">Power Ranger Clone</a>, by <a href="Phenom">Phenom</a>
 - <a href="Provocateur%20COM%20%28Unreleased%20Ixora%20Operative%20COM%29">Provocateur COM (Unreleased Ixora Operative COM)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Purple%20Tree%20Fl4k%20Overhaul">Purple Tree Fl4k Overhaul</a>, by <a href="CZ47">CZ47</a>
 - <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -443,6 +451,7 @@
 - <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vendor%20Crash%20Temp%20Fix">Vendor Crash Temp Fix</a>, by <a href="CZ47">CZ47</a>
 - <a href="Visible%20BPChar%20Names">Visible BPChar Names</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="VolleyBall%20Amara">VolleyBall Amara</a>, by <a href="Phenom">Phenom</a>
 - <a href="Ward%20Reborn">Ward Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Weapon%20Balance%20Overhaul">Weapon Balance Overhaul</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Weighted%20Ammo%20Drop">Weighted Ammo Drop</a>, by <a href="Grimm">Grimm</a>

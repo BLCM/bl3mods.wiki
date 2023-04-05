@@ -2,9 +2,9 @@
 
 **Author:** <a href="Phenom">Phenom</a>
 
-**Last Updated:** June 07, 2021
+**Last Updated:** April 05, 2023
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -47,6 +47,9 @@ B3HM (web loading): Right click and "Copy Link"</em>
     	-Expanded Legendary Pools (Apocalyptech)
     	-Uniques Are Legendary (Apocalyptech)
     
-    All credits go to: Apocalyptech, SsPyr, EpicNNG
+    	All credits go to: Apocalyptech, SsPyr, EpicNNG, Grimm
+    
+    Changelog:
+    v1.1.0: Updated Black Market World Drops (Apocalyptech) to v1.1.1
     
     Adjusting Veterans Machine Pool to Only Have Quest Rewards (SsPyr)
