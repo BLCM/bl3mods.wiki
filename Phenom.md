@@ -14,9 +14,9 @@
 - <a href="Moxxi%27s%20Tipping%20Jar%20Rewards">Moxxi&#x27;s Tipping Jar Rewards</a>
 - <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Gunner">No Action Skills Cooldown Gunner</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Operative">No Action Skills Cooldown Operative</a>
-- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Gunner.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Gunner.bl3hotfix)</a>
-- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Siren.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Siren.bl3hotfix)</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Siren">No Action Skills Cooldown Siren</a>
 - <a href="PetZilla">PetZilla</a>
 - <a href="PokePet">PokePet</a>
 - <a href="PokePetZilla">PokePetZilla</a>

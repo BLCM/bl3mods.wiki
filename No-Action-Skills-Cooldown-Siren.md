@@ -10,11 +10,6 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
-**Other mods with the same name:**
-
-- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Gunner.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Gunner.bl3hotfix)</a>, by Phenom
-
-
 <table>
 <tr>
 <td align="center">

@@ -17,7 +17,7 @@
 - <a href="Moze%20Skill%20-%20Reactive%20Armor%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="Moze%20Skill%20-%20Reactive%20Armor%20-%2060%25%20Resistance%20Branch%20%28WCICATG%20Replacement%29">Moze Skill - Reactive Armor - 60% Resistance Branch (WCICATG Replacement)</a>, by <a href="Stygian%20Emperor">Stygian Emperor</a>
 - <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>, by <a href="Phenom">Phenom</a>
-- <a href="No%20Action%20Skills%20Cooldown%20Siren%20%28from%20No_Action_Skills_Cooldown_Gunner.bl3hotfix%29">No Action Skills Cooldown Siren (from No_Action_Skills_Cooldown_Gunner.bl3hotfix)</a>, by <a href="Phenom">Phenom</a>
+- <a href="No%20Action%20Skills%20Cooldown%20Gunner">No Action Skills Cooldown Gunner</a>, by <a href="Phenom">Phenom</a>
 - <a href="No%20Self%20Splash%20Damage">No Self Splash Damage</a>, by <a href="erthwormsam">erthwormsam</a>
 - <a href="Nuclear%20Moze">Nuclear Moze</a>, by <a href="Freezer">Freezer</a>
 - <a href="Obscene%20Ammo%20Regen%20Buffs">Obscene Ammo Regen Buffs</a>, by <a href="SpiderLenny">SpiderLenny</a>
