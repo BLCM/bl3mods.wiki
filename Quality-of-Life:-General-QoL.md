@@ -31,7 +31,7 @@
 - <a href="Gears%20of%20War%20style%20Camera">Gears of War style Camera</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="Horned%20and%20Eridium%20Skags%20model%20swap">Horned and Eridium Skags model swap</a>, by <a href="deadjack133">deadjack133</a>
 - <a href="Jetbeasts%20%28Almost%29%20Everywhere">Jetbeasts (Almost) Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Lower%20Lengadry%20Beam">Lower Lengadry Beam</a>, by <a href="Phenom">Phenom</a>
+- <a href="Lower%20Legendary%20Loot%20Beam%20Height">Lower Legendary Loot Beam Height</a>, by <a href="Phenom">Phenom</a>
 - <a href="Main%20Quest%20Dialog%20Skip">Main Quest Dialog Skip</a>, by <a href="Grimm">Grimm</a>
 - <a href="Map%20De-fogger">Map De-fogger</a>, by <a href="Novenic">Novenic</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>

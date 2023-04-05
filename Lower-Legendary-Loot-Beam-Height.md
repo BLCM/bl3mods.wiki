@@ -1,4 +1,4 @@
-# Lower Lengadry Beam
+# Lower Legendary Loot Beam Height
 
 **Author:** <a href="Phenom">Phenom</a>
 
@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Phenom/General/Lower_Legendary_Beam_Height.bl3hotfix">Lower Lengadry Beam</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Phenom/General/Lower_Legendary_Beam_Height.bl3hotfix">Lower Legendary Loot Beam Height</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>

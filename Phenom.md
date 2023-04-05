@@ -10,7 +10,7 @@
 - <a href="Instant%20Pet%20Respawn">Instant Pet Respawn</a>
 - <a href="Leave%20No%20Trace%20Old%20Version%20%28Instant%20Cooldown%29">Leave No Trace Old Version (Instant Cooldown)</a>
 - <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>
-- <a href="Lower%20Lengadry%20Beam">Lower Lengadry Beam</a>
+- <a href="Lower%20Legendary%20Loot%20Beam%20Height">Lower Legendary Loot Beam Height</a>
 - <a href="Moxxi%27s%20Tipping%20Jar%20Rewards">Moxxi&#x27;s Tipping Jar Rewards</a>
 - <a href="No%20Action%20Skills%20Cooldown%20All%20Characters">No Action Skills Cooldown All Characters</a>
 - <a href="No%20Action%20Skills%20Cooldown%20Beastmaster">No Action Skills Cooldown Beastmaster</a>

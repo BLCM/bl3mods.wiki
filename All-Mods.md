@@ -262,7 +262,7 @@
 - <a href="Life%20of%20the%20Party%3A%20Short%20Rakk%20Shootout">Life of the Party: Short Rakk Shootout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
 - <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
-- <a href="Lower%20Lengadry%20Beam">Lower Lengadry Beam</a>, by <a href="Phenom">Phenom</a>
+- <a href="Lower%20Legendary%20Loot%20Beam%20Height">Lower Legendary Loot Beam Height</a>, by <a href="Phenom">Phenom</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
