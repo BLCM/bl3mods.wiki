@@ -8,7 +8,6 @@
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Classic%20Loot%20Beams">Classic Loot Beams</a>, by <a href="Novenic">Novenic</a>
 - <a href="Diamond%20Chest%3A%20Eridium%20Cost">Diamond Chest: Eridium Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Diamond%20Chest%3A%20Free%20Cost">Diamond Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>

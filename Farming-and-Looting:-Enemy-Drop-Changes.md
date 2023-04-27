@@ -12,7 +12,6 @@
 - <a href="Balands%20-%20Less%20Legendary%20World%20Drops">Balands - Less Legendary World Drops</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="BL3%20Radiance%20Mod">BL3 Radiance Mod</a>, by <a href="RadiantArin">RadiantArin</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chubby%20Mayhem">Chubby Mayhem</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant">Customization Drop Rate: Constant</a>, by <a href="Apocalyptech">Apocalyptech</a>
