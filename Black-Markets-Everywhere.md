@@ -67,6 +67,11 @@ Maps which contain the machines:
 * Tazendeer Ruins
 * Voracious Canopy
 
+**Note:** It seems that one of the three Black Market machines in Meridian
+Metroplex still doesn't show up even with this mod.  It seems that there
+must be something special with that particular machine, because the mod uses
+the exact same statement as every other machine.  C'est la vie!
+
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Apocalyptech/qol/black_markets_everywhere/README.md)
 
 ## Description (from inside mod)
