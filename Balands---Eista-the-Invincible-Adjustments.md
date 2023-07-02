@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** March 14, 2023
+**Last Updated:** July 02, 2023
 
-**Most Recent Version:** 1.5.7
+**Most Recent Version:** 1.5.9
 
 **In Categories:** <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 

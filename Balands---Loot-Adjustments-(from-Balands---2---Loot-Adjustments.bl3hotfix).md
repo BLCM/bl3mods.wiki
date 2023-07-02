@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** March 14, 2023
+**Last Updated:** July 02, 2023
 
-**Most Recent Version:** 1.5.7
+**Most Recent Version:** 1.5.9
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
