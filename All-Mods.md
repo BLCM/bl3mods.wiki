@@ -48,8 +48,8 @@
 - <a href="Balands%20-%20Enemy%20Adjustments">Balands - Enemy Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Less%20Legendary%20World%20Drops">Balands - Less Legendary World Drops</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Map%20Defogger">Balands - Map Defogger</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments">Balands - Mayhem Mode Modifier Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Objective%20Fixes">Balands - Objective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -443,8 +443,8 @@
 - <a href="Unlocked%20Vermivorous">Unlocked Vermivorous</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
 - <a href="V1%20Spiritual%20Driver">V1 Spiritual Driver</a>, by <a href="CZ47">CZ47</a>
-- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%2B">Vehicle Unlocks+</a>, by <a href="Apocalyptech">Apocalyptech</a>
