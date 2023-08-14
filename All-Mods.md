@@ -40,8 +40,8 @@
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28Animation%20Speed%20Adjustments%29">Balands (Animation Speed Adjustments)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments">Balands - Dedicated Drop Source Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments%20%28Less%20Extra%20Drops%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments (Less Extra Drops).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments%20%28Less%20Extra%20Drops%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments (Less Extra Drops).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Description%20Adjustments">Balands - Description Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Eista%20the%20Invincible%20Adjustments">Balands - Eista the Invincible Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -230,13 +230,13 @@
 - <a href="Hyperion%20Snipers%20Iron%20Sight%20Change">Hyperion Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
