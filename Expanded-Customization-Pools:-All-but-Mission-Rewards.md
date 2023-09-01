@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 01, 2022
+**Last Updated:** September 01, 2023
 
-**Most Recent Version:** 1.6.0
+**Most Recent Version:** 1.7.0
 
 **In Categories:** <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -92,6 +92,10 @@ dropping from their vanilla pool.
 
 
 ## Changelog
+
+**v1.7.0** - Sep 1, 2023
+* Updated to account for all the new cosmetics which are now available via Earl's
+shop, as of yesterday's BL3 update.
 
 Aug 1, 2022 *(no version number change)*
 * Updated to use [new metadata tags](https://github.com/apple1417/blcmm-parsing/tree/master/blimp)
