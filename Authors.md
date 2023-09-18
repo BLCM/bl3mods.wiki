@@ -14,6 +14,7 @@
 - <a href="EternalRose">EternalRose</a>
 - <a href="Freezer">Freezer</a>
 - <a href="Grimm">Grimm</a>
+- <a href="hallowfiend">hallowfiend</a>
 - <a href="hhking7">hhking7</a>
 - <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Jalokin333">Jalokin333</a>

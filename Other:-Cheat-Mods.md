@@ -28,6 +28,7 @@
 - <a href="Fast%20Levelling%3A%20Fast%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Fast Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fast%20Levelling%3A%20Faster%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Faster Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Fast%20Levelling%3A%20Insane%20Variant%20%28very%20cheaty%21%29">Fast Levelling: Insane Variant (very cheaty!)</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fast%20Levelling%3A%20Mildly%20Speedy%20Variant">Fast Levelling: Mildly Speedy Variant</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Faster%20Slide">Faster Slide</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
 - <a href="First%20Gun%20Chest%3A%20Full%20Loadout">First Gun Chest: Full Loadout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="First%20Gun%20Chest%3A%20Testing%20Gear">First Gun Chest: Testing Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
