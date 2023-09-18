@@ -4,7 +4,7 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** August 13, 2023
+**Last Updated:** September 18, 2023
 
 **Most Recent Version:** 1.6.0
 
@@ -72,7 +72,7 @@ B3HM (web loading): Right click and "Copy Link"</em>
     
     BALANDS NEWS ITEM ######
     
-    InjectNewsItem,Balands v1.6 Active!,https://i.imgur.com/dphElZ9.png
+    InjectNewsItem,Balands v1.6.2 Active!,https://i.imgur.com/dphElZ9.png
     
     BASIC CHANGES ########
     
