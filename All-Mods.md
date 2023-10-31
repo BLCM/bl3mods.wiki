@@ -232,13 +232,13 @@
 - <a href="Hyperion%20Snipers%20Iron%20Sight%20Change">Hyperion Snipers Iron Sight Change</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
@@ -426,9 +426,9 @@
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Total%20Damage%20Dealt">Total Damage Dealt</a>, by <a href="CZ47">CZ47</a>
 - <a href="Transaction-Packed%3A%20Abridged">Transaction-Packed: Abridged</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20FR">Trial Names FR</a>, by <a href="Phenom">Phenom</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="True%20Melee%20Amara">True Melee Amara</a>, by <a href="CZ47">CZ47</a>
