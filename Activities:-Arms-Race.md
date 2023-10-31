@@ -18,6 +18,7 @@
 - <a href="MurdercaneTime_doublemurdertime.csv">MurdercaneTime_doublemurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="MurdercaneTime_fastmurdertime.csv">MurdercaneTime_fastmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="MurdercaneTime_growmurdertime.csv">MurdercaneTime_growmurdertime.csv</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Shadoe%27s%20Mayhem%20Raid">Shadoe&#x27;s Mayhem Raid</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
 - <a href="Stronger%20Enemies%20Arms%20Race">Stronger Enemies Arms Race</a>, by <a href="CZ47">CZ47</a>
 - <a href="Universl%20coms%20in%20arms%20race%20starter%20chest">Universl coms in arms race starter chest</a>, by <a href="Itzsmugg">Itzsmugg</a>
 

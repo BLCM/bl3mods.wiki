@@ -37,6 +37,7 @@
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Raid%20on%20Bloodsun%20Canyon%2C%20Raid%20on%20VIP%20Tower%2C%20and%20Raid%20Bosses">Raid on Bloodsun Canyon, Raid on VIP Tower, and Raid Bosses</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Shadoe%27s%20Mayhem%20Raid">Shadoe&#x27;s Mayhem Raid</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
 - <a href="Undo%20Mayhem%20Loot%20Hotfix%20%28April%208%2C%202021%29">Undo Mayhem Loot Hotfix (April 8, 2021)</a>, by <a href="notrixatenza">notrixatenza</a>
 - <a href="Unlock%20Mayhem-Specific%20Drops">Unlock Mayhem-Specific Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Weighted%20Ammo%20Drop">Weighted Ammo Drop</a>, by <a href="Grimm">Grimm</a>

@@ -25,6 +25,7 @@
 - <a href="NVHM%20GameStage%20Follows%20Player%20Level">NVHM GameStage Follows Player Level</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Oldschool%20Mayhem">Oldschool Mayhem</a>, by <a href="lollixlii">lollixlii</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
+- <a href="Shadoe%27s%20Mayhem%20Raid">Shadoe&#x27;s Mayhem Raid</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
 - <a href="TVHM%20Scale%20From%20Level%201">TVHM Scale From Level 1</a>, by <a href="Phenom">Phenom</a>
 - <a href="Weighted%20Ammo%20Drop">Weighted Ammo Drop</a>, by <a href="Grimm">Grimm</a>
 - <a href="World%20Drop%20scales%20with%20your%20level">World Drop scales with your level</a>, by <a href="Grimm">Grimm</a>
