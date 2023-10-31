@@ -4,7 +4,7 @@
 
 **Contact (Discord):** @hallowlock
 
-**Last Updated:** September 18, 2023
+**Last Updated:** October 31, 2023
 
 **Most Recent Version:** 1.0.0
 
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/hallowfiend">View Mod Folder</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/hallowfiend/hotfixes">View Mod Folder</a></b>
 </td>
 </tr>
 </table>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/hallowfiend/fastlevelling_mildlyspeedy.bl3hotfix">Fast Levelling: Mildly Speedy Variant</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/hallowfiend/hotfixes/fastlevelling_mildlyspeedy.bl3hotfix">Fast Levelling: Mildly Speedy Variant</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>

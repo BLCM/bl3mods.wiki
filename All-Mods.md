@@ -48,8 +48,8 @@
 - <a href="Balands%20-%20Enemy%20Adjustments">Balands - Enemy Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Less%20Legendary%20World%20Drops">Balands - Less Legendary World Drops</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Map%20Defogger">Balands - Map Defogger</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments">Balands - Mayhem Mode Modifier Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Objective%20Fixes">Balands - Objective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -151,6 +151,7 @@
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>
+- <a href="Elpis%20Mayaifier">Elpis Mayaifier</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Enable%20Pendant%20of%20Terramorphous%20Artifact">Enable Pendant of Terramorphous Artifact</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enemy%20and%20Skill%20Randomizers">Enemy and Skill Randomizers</a>, by <a href="SSpyR">SSpyR</a> and HackerSmacker
 - <a href="Enemy%20Equips%3A%20All%20The%20Shoddy">Enemy Equips: All The Shoddy</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -397,6 +398,7 @@
 - <a href="Sizemod%3A%20NPC%20Tiny-lands%20%280.4x%29">Sizemod: NPC Tiny-lands (0.4x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Slayer%20Modifier%20Booster%20Change">Slayer Modifier Booster Change</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Slide%20Jumper">Slide Jumper</a>, by <a href="Po%C3%AFpo%C3%AF">Poïpoï</a>
+- <a href="Slur%20Remover">Slur Remover</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Smaller%20HUD">Smaller HUD</a>, by <a href="Elektrohund">Elektrohund</a>
 - <a href="Smaller%20HUD%20-%20No%20XP%20Bar">Smaller HUD - No XP Bar</a>, by <a href="Elektrohund">Elektrohund</a>
 - <a href="Smaller%20HUD%20-%20No%20XP%20Bar%20or%20Crosshair">Smaller HUD - No XP Bar or Crosshair</a>, by <a href="Elektrohund">Elektrohund</a>

@@ -3,4 +3,6 @@
 [(Go directly to hallowfiend's BL3 Mods Github mod directory)](https://github.com/BLCM/bl3mods/tree/master//hallowfiend)
 
 
+- <a href="Elpis%20Mayaifier">Elpis Mayaifier</a>
 - <a href="Fast%20Levelling%3A%20Mildly%20Speedy%20Variant">Fast Levelling: Mildly Speedy Variant</a>
+- <a href="Slur%20Remover">Slur Remover</a>
