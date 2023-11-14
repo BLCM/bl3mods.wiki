@@ -4,9 +4,9 @@
 
 **Contact:** BlackBerryShadoe on discord, join my server here: https://discord.com/invite/uNmYkvaT78
 
-**Last Updated:** October 31, 2023
+**Last Updated:** November 14, 2023
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.0.1
 
 **In Categories:** <a href="Activities%3A%20Arms%20Race">Arms Race</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
@@ -209,8 +209,8 @@ B3HM (web loading): Right click and "Copy Link"</em>
     
     Lagromar, SpongeBoss BulletPants, Yellow Force Trooper, Caber Dowd, Anointed Alpha, Wotan the Invincible,
     Gideon, Facemelter, One Punch, Xam, General Blisterpuss, Tink of Cunning, Skag of Survival, Aurelia, Shiv,
-    Loot Tink, Mr. Titan, Tyrone Smallums, Sky Bully, Demoskaggon, Tom, Loot Skritaari, Josie Byte, Hydragoian,
-    Beef Plissken, Franco Firewall, Evil St. Lawrence, Dr. Benedict, Borman Nates, Billy the Anointed, Tony Bordel,
+    Handsome Jackie, Mr. Titan, Tyrone Smallums, Sky Bully, Demoskaggon, Tom, Loot Skritaari, Josie Byte, Hydragoian,
+    Beef Plissken, Franco Firewall, EVIL Saint Lawrence, Dr. Benedict, Borman Nates, Billy the Anointed, Tony Bordel,
     Rachael the Anointed, Jerrick Logan, Gigamind, Hag of Fervor, Heavyweight Harker the Invincible, and Voltborn.
     
     This mod will continue to be updated for the foreseeable future... It will be based
