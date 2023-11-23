@@ -144,6 +144,7 @@
 - <a href="Disable%20Mayhem%20Modifier%20%28Very%20Hard%29%3A%20Rogue%20Lite">Disable Mayhem Modifier (Very Hard): Rogue Lite</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Djira%20Ball">Djira Ball</a>, by <a href="CZ47">CZ47</a>
 - <a href="DLC%20Loot%20De-Emphasizer">DLC Loot De-Emphasizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Do%20Unto%20All">Do Unto All</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Droughts%20Chest%20Moves">Droughts Chest Moves</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Quick%20Change%20at%20Highway%20Fast%20Travel">Droughts Quick Change at Highway Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -225,6 +226,7 @@
 - <a href="Guardian%20Rank%20Effect%20Changes">Guardian Rank Effect Changes</a>, by <a href="SpiderLenny">SpiderLenny</a>
 - <a href="Guardian%20Takedown%20Health%20Balancing">Guardian Takedown Health Balancing</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="Gun%20Gun">Gun Gun</a>, by <a href="SpiderLenny">SpiderLenny</a>
+- <a href="Hamartia">Hamartia</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Health%20Gate%20Remover">Health Gate Remover</a>, by <a href="Lonemasterino">Lonemasterino</a>
 - <a href="Heart%20of%20Gold%3A%20Better%20Gifts">Heart of Gold: Better Gifts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Heavy%20Rain%20for%20Fl4k">Heavy Rain for Fl4k</a>, by <a href="LessHandsomeJack">LessHandsomeJack</a>
