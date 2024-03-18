@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** February 15, 2024
+**Last Updated:** March 18, 2024
 
-**Most Recent Version:** 1.6.4
+**Most Recent Version:** 1.6.5
 
 **In Categories:** <a href="Activities%3A%20Arms%20Race">Arms Race</a>, <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Characters%20and%20Skills%3A%20Beastmaster%20Changes">Beastmaster Changes</a>, <a href="Characters%20and%20Skills%3A%20Gunner%20Changes">Gunner Changes</a>, <a href="Characters%20and%20Skills%3A%20Operative%20Changes">Operative Changes</a>, <a href="Characters%20and%20Skills%3A%20Siren%20Changes">Siren Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>, <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20Anointments">Anointments</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Mayhem%20Mode%20Changes">Mayhem Mode Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>, <a href="Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -41,11 +41,7 @@ B3HM (web loading): Right click and "Copy Link"</em>
 
 ## README
 
-All changes in this mod are listed below the changelog of updates. There's a main version of Balands, as well as the option to use only select portions of the mod. Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod, read the "Contents" file for details. The main Balands file "Balands - 3 - Complete Version" contains everything in said folder except "Smaller HUD", "Animation Speed Increases", "Map Defogger", "Less Legendary World Drops", "Less Legendary World Drops in Trials, Slaughters, & Takedowns", and the variants of "Dedicated Drop Source & Mayhem-Scaled Drops" such as Less Extra Drops.
-
-(Includes the Unofficial Community Patch's changes, so you do not need to run the Unofficial Community Patch at the same time as this mod. If you want to always have the latest version of Balands active, in the Hotfix manager "add URL" a link like this; https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands%20-%201%20-%20Complete%20Version.bl3hotfix)
-
-(This mod works just fine with regular save files. Just reroll your Mayhem Modifiers after you quit using the mod if you have Mayhem Mode 1 through 10 on.)
+Added an item to the news section on the main menu to indicate Balands is active (Complete version and "Balance" files only.)
 
 [View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/Aaron0000/Balands/README.md)
 
@@ -82,7 +78,7 @@ All changes in this mod are listed below the changelog of updates. There's a mai
     
     BALANDS NEWS ITEM ######
     
-    InjectNewsItem,Balands v1.6.4 Active!,https://i.imgur.com/dphElZ9.png
+    InjectNewsItem,Balands v1.6.5 Active!,https://i.imgur.com/dphElZ9.png
     
     BASIC CHANGES ########
     
@@ -91,8 +87,4 @@ All changes in this mod are listed below the changelog of updates. There's a mai
 
 ## Changelog
 
-All changes in this mod are listed below the changelog of updates. There's a main version of Balands, as well as the option to use only select portions of the mod. Check the folder labeled "Individual Parts of Balands" if you only want to use a portion of the mod, read the "Contents" file for details. The main Balands file "Balands - 3 - Complete Version" contains everything in said folder except "Smaller HUD", "Animation Speed Increases", "Map Defogger", "Less Legendary World Drops", "Less Legendary World Drops in Trials, Slaughters, & Takedowns", and the variants of "Dedicated Drop Source & Mayhem-Scaled Drops" such as Less Extra Drops.
-
-(Includes the Unofficial Community Patch's changes, so you do not need to run the Unofficial Community Patch at the same time as this mod. If you want to always have the latest version of Balands active, in the Hotfix manager "add URL" a link like this; https://raw.githubusercontent.com/BLCM/bl3mods/master/Aaron0000/Balands/Balands%20-%201%20-%20Complete%20Version.bl3hotfix)
-
-(This mod works just fine with regular save files. Just reroll your Mayhem Modifiers after you quit using the mod if you have Mayhem Mode 1 through 10 on.)
+Added an item to the news section on the main menu to indicate Balands is active (Complete version and "Balance" files only.)
