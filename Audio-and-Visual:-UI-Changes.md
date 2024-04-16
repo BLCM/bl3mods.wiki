@@ -2,6 +2,7 @@
 
 [[Borderlands 3 Mods]]
 
+- <a href="Bobbers%20HUD%20and%20Viewmodels">Bobbers HUD and Viewmodels</a>, by <a href="bobbergit">bobbergit</a>
 - <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>

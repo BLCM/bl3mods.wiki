@@ -40,16 +40,16 @@
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28Animation%20Speed%20Adjustments%29">Balands (Animation Speed Adjustments)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments">Balands - Dedicated Drop Source Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments%20%28Less%20Extra%20Drops%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments (Less Extra Drops).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustments.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Dedicated Drop Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Description%20Adjustments">Balands - Description Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Eista%20the%20Invincible%20Adjustments">Balands - Eista the Invincible Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Enemy%20Adjustments">Balands - Enemy Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Less%20Legendary%20World%20Drops">Balands - Less Legendary World Drops</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Map%20Defogger">Balands - Map Defogger</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments">Balands - Mayhem Mode Modifier Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Objective%20Fixes">Balands - Objective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -69,6 +69,7 @@
 - <a href="BL3%20Better%20Loot">BL3 Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Black%20Market%20World%20Drops">Black Market World Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Black%20Markets%20Everywhere">Black Markets Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Bobbers%20HUD%20and%20Viewmodels">Bobbers HUD and Viewmodels</a>, by <a href="bobbergit">bobbergit</a>
 - <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="Boss%20Drop%20Randomizer">Boss Drop Randomizer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Boss%20Guardian%20Takedown%3A%20DLC3%20Invasion">Boss Guardian Takedown: DLC3 Invasion</a>, by <a href="skruntskrunt">skruntskrunt</a>
