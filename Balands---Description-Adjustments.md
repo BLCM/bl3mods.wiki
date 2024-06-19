@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** March 18, 2024
+**Last Updated:** June 19, 2024
 
-**Most Recent Version:** 1.6.5
+**Most Recent Version:** 1.6.6
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
