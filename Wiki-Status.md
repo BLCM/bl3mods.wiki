@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **June 19, 2024 11:25 PM +0000 (UTC)**
+this site was: **June 20, 2024 12:55 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been

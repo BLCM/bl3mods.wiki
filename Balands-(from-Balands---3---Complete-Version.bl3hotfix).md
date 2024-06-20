@@ -4,7 +4,7 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** June 19, 2024
+**Last Updated:** June 20, 2024
 
 **Most Recent Version:** 1.6.6
 
@@ -78,7 +78,7 @@ Added an item to the news section on the main menu to indicate Balands is active
     
     BALANDS NEWS ITEM ######
     
-    InjectNewsItem,Balands v1.6.5 Active!,https://i.imgur.com/dphElZ9.png
+    InjectNewsItem,Balands v1.6.6 Active!,https://i.imgur.com/dphElZ9.png
     
     BASIC CHANGES ########
     
