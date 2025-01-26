@@ -20,6 +20,7 @@
 - <a href="Bobbers%20HUD%20and%20Viewmodels">Bobbers HUD and Viewmodels</a>, by <a href="bobbergit">bobbergit</a>
 - <a href="Borderlands%203%20Unofficial%20Community%20Patch">Borderlands 3 Unofficial Community Patch</a>, by <a href="shadowevil">shadowevil</a>
 - <a href="Disable%20Email%20Loyalty%20Rewards">Disable Email Loyalty Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Disable%20MuzzleFlash">Disable MuzzleFlash</a>, by <a href="heheoppsy">heheoppsy</a>
 - <a href="Droughts%20Stocked%20Porta-Potties">Droughts Stocked Porta-Potties</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Easy%20Entry%20to%20Fort%20Sunshine">Easy Entry to Fort Sunshine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Quest%20Dialogue%20Skip">Expanded Quest Dialogue Skip</a>, by <a href="SpiderLenny">SpiderLenny</a>
