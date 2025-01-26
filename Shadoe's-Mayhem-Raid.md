@@ -4,7 +4,7 @@
 
 **Contact:** BlackBerryShadoe on discord, join my server here: https://discord.com/invite/uNmYkvaT78
 
-**Last Updated:** November 14, 2023
+**Last Updated:** January 26, 2025
 
 **Most Recent Version:** 1.0.1
 
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/bl3mods/tree/master/BlackberryShadoe">View Mod Folder</a></b>
+<b><a href="https://github.com/BLCM/bl3mods/tree/master/BlackberryShadoe/Shadoe%27sMayhemRaid">View Mod Folder</a></b>
 </td>
 </tr>
 </table>
@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/BlackberryShadoe/Shadoe%27s_Mayhem_Raid.bl3hotfix">Shadoe's Mayhem Raid</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/BlackberryShadoe/Shadoe%27sMayhemRaid/Shadoe%27s_Mayhem_Raid.bl3hotfix">Shadoe's Mayhem Raid</a></b>
 <br/>
 <em>OHL or B3HM (local file): Right click and "Save Link As"<br/>
 OHL (web loading): Create a shortcut by dragging into a folder<br/>
@@ -38,7 +38,7 @@ B3HM (web loading): Right click and "Copy Link"</em>
 
 
 
-[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/BlackberryShadoe/README.md)
+[View whole README on Github](https://github.com/BLCM/bl3mods/tree/master/BlackberryShadoe/Shadoe%27sMayhemRaid/README.md)
 
 ## Description (from inside mod)
 

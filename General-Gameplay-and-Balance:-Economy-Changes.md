@@ -18,4 +18,5 @@
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Legendary%20Price%20Scaling">Legendary Price Scaling</a>, by <a href="Phenom">Phenom</a>
+- <a href="Shadoe%27s%20Insane%20Guardian%20Rank%20plus%20Fabricator%20Fix">Shadoe&#x27;s Insane Guardian Rank plus Fabricator Fix</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
 
