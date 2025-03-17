@@ -36,8 +36,8 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28Animation%20Speed%20Adjustments%29">Balands (Animation Speed Adjustments)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments">Balands - Dedicated Drop Source Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -48,8 +48,8 @@
 - <a href="Balands%20-%20Enemy%20Adjustments">Balands - Enemy Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Item%20Part%20Spawning%20Adjustments">Balands - Item Part Spawning Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Less%20Legendary%20World%20Drops">Balands - Less Legendary World Drops</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%204%20-%20Less%20Legendary%20World%20Drops%20in%20Trials%2C%20Slaughters%2C%20%26%20Takedowns.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 4 - Less Legendary World Drops in Trials, Slaughters, &amp; Takedowns.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Loot%20Adjustments%20%28from%20Balands%20-%202%20-%20Loot%20Adjustments.bl3hotfix%29">Balands - Loot Adjustments (from Balands - 2 - Loot Adjustments.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Map%20Defogger">Balands - Map Defogger</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Mayhem%20Mode%20Modifier%20Adjustments">Balands - Mayhem Mode Modifier Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Objective%20Fixes">Balands - Objective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -237,13 +237,13 @@
 - <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="If%20I%20Survive%20This%2C%20Then%20Vault%20Hunter%2C%20I%27m%20Getting%20Married.%20And%20You%27re%20Invited">If I Survive This, Then Vault Hunter, I&#x27;m Getting Married. And You&#x27;re Invited</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
