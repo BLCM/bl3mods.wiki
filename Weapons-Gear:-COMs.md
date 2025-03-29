@@ -3,6 +3,7 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Amara%202.0">Amara 2.0</a>, by <a href="CZ47">CZ47</a>
+- <a href="Balands%20-%20Tamale%20%28Sapper%20Replacer%29">Balands - Tamale (Sapper Replacer)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="CalmCoolCollected%20Techspert">CalmCoolCollected Techspert</a>, by <a href="DexManly">DexManly</a>
 - <a href="Fix%20Siren%20COM%20Blank%20Parts">Fix Siren COM Blank Parts</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Green%20Monster%20Click%20Click%20Points%20Fix">Green Monster Click Click Points Fix</a>, by <a href="SSpyR">SSpyR</a>

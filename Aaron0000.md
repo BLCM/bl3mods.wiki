@@ -24,4 +24,5 @@
 - <a href="Balands%20-%20Red-Text%20Explainer">Balands - Red-Text Explainer</a>
 - <a href="Balands%20-%20Smaller%20HUD">Balands - Smaller HUD</a>
 - <a href="Balands%20-%20Subjective%20Fixes">Balands - Subjective Fixes</a>
+- <a href="Balands%20-%20Tamale%20%28Sapper%20Replacer%29">Balands - Tamale (Sapper Replacer)</a>
 - <a href="Balands%20-%20Vehicles%20Changes">Balands - Vehicles Changes</a>

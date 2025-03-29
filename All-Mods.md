@@ -57,6 +57,7 @@
 - <a href="Balands%20-%20Red-Text%20Explainer">Balands - Red-Text Explainer</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Smaller%20HUD">Balands - Smaller HUD</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Subjective%20Fixes">Balands - Subjective Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Tamale%20%28Sapper%20Replacer%29">Balands - Tamale (Sapper Replacer)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Vehicles%20Changes">Balands - Vehicles Changes</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Barbaric%20Yawp%20Loaders">Barbaric Yawp Loaders</a>, by <a href="CZ47">CZ47</a>
 - <a href="Barrel%20Nerf%20%28turned%20into%20Eridium%20on%20MTD%2C%20AR%20and%20CoS%29">Barrel Nerf (turned into Eridium on MTD, AR and CoS)</a>, by <a href="CZ47">CZ47</a>
@@ -453,8 +454,8 @@
 - <a href="Unlocked%20Vermivorous">Unlocked Vermivorous</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
 - <a href="V1%20Spiritual%20Driver">V1 Spiritual Driver</a>, by <a href="CZ47">CZ47</a>
-- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_always_evolve.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_always_evolve.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="Varkid%20Evolve%20Chance%20Increase%20%28from%20varkid_evolution_increase.bl3hotfix%29">Varkid Evolve Chance Increase (from varkid_evolution_increase.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Vaughn%27s%20Top%20Surgery">Vaughn&#x27;s Top Surgery</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Vehicle%20Unlocks">Vehicle Unlocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Vehicle%20Unlocks%20%28Legacy%29">Vehicle Unlocks (Legacy)</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -5,6 +5,7 @@
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Red-Text%20Explainer">Balands - Red-Text Explainer</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20-%20Tamale%20%28Sapper%20Replacer%29">Balands - Tamale (Sapper Replacer)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Buffed%20Projected%20Shields">Buffed Projected Shields</a>, by <a href="TheNiTrex">TheNiTrex</a>
 - <a href="Classic%20Loot%20Beams">Classic Loot Beams</a>, by <a href="Novenic">Novenic</a>
 - <a href="Elements%20Dots%20Overhaul">Elements Dots Overhaul</a>, by <a href="Grimm">Grimm</a>

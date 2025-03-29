@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** February 15, 2024
+**Last Updated:** March 29, 2025
 
-**Most Recent Version:** 1.6.4
+**Most Recent Version:** 1.6.9
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
