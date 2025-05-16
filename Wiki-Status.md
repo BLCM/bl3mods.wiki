@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the bl3mods Github.  The last update time for
-this site was: **March 29, 2025 10:35 PM +0000 (UTC)**
+this site was: **May 16, 2025 07:35 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -24,6 +24,8 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - WARNING: Invalid category "loot" in `Itzsmugg/gear/CoMs/Universal coms/Universal coms.bl3hotfix`
 - WARNING: Invalid category "loot" in `Itzsmugg/gear/CoMs/Universal coms/Universl coms in arms race starter chest.bl3hotfix`
 - WARNING: Invalid category "mode-overhaul" in `BlackberryShadoe/Shadoe'sMayhemRaid/Shadoe's_Mayhem_Raid.bl3hotfix`
+- WARNING: Invalid category "qui-ui" in `CZ47/QoL/Quick Change & Respec Keybind.bl3hotfix`
+- WARNING: More than one license specified in `CZ47/QoL/Quick Change & Respec Keybind.bl3hotfix`
 - WARNING: Unknown key "* the raid on bloodsun canyon" in `skruntskrunt/raid/raid.bl3hotfix`
 - WARNING: Unknown key "based-on" in `skruntskrunt/chubby/chubby.bl3hotfix`
 - WARNING: Unknown key "credit" in `notrixatenza/UndoMayhemLootHotfix.bl3hotfix`

@@ -47,6 +47,7 @@
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Patch%20Slaughterstar%203000%20Boss%20Drop">Patch Slaughterstar 3000 Boss Drop</a>, by <a href="DexManly">DexManly</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Quick%20Change%20%26%20Respec%20Keybind">Quick Change &amp; Respec Keybind</a>, by <a href="CZ47">CZ47</a>
 - <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Self%20Splash%20Immunity">Self Splash Immunity</a>, by <a href="ZetaDaemon">ZetaDaemon</a>

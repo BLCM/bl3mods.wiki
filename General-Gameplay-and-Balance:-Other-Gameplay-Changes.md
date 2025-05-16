@@ -43,6 +43,7 @@
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mitosis%20Harker">Mitosis Harker</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="No%20Elemental%20Penalties%20Bonuses">No Elemental Penalties/Bonuses</a>, by <a href="CZ47">CZ47</a>
+- <a href="Quick%20Change%20%26%20Respec%20Keybind">Quick Change &amp; Respec Keybind</a>, by <a href="CZ47">CZ47</a>
 - <a href="Reduced%20SpawnDelay%20MTD">Reduced SpawnDelay MTD</a>, by <a href="CZ47">CZ47</a>
 - <a href="Redux">Redux</a>, by <a href="EpicNNG">EpicNNG</a>
 - <a href="Shadoe%27s%20Insane%20Guardian%20Rank%20plus%20Fabricator%20Fix">Shadoe&#x27;s Insane Guardian Rank plus Fabricator Fix</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
