@@ -4,9 +4,9 @@
 
 **Contact:** Just look for me on Shadowevil's Discord (Shadow's Hideout).
 
-**Last Updated:** July 02, 2023
+**Last Updated:** August 28, 2025
 
-**Most Recent Version:** 1.5.9
+**Most Recent Version:** 1.7
 
 **In Categories:** <a href="Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
