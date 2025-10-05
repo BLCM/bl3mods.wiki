@@ -3,10 +3,6 @@
 [[Borderlands 3 Mods]]
 
 - <a href="Bobbers%20HUD%20and%20Viewmodels">Bobbers HUD and Viewmodels</a>, by <a href="bobbergit">bobbergit</a>
-- <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Main%20Menu%3A%20Normal">Main Menu: Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Guardian%20Skill%20Point%20Notification%20or%20XP%20bar">No Guardian/Skill Point Notification or XP bar</a>, by <a href="Elektrohund">Elektrohund</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Quick%20Change%20%26%20Respec%20Keybind">Quick Change &amp; Respec Keybind</a>, by <a href="CZ47">CZ47</a>

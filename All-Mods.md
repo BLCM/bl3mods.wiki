@@ -36,8 +36,8 @@
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Base%20of%20Elevator">Atlas HQ Fast Travel: Base of Elevator</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Rhys%27%20Office">Atlas HQ Fast Travel: Rhys&#x27; Office</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Atlas%20HQ%20Fast%20Travel%3A%20Upper%20Courtyard">Atlas HQ Fast Travel: Upper Courtyard</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28from%20Balands%20-%203%20-%20Complete%20Version.bl3hotfix%29">Balands (from Balands - 3 - Complete Version.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Balands%20%28from%20Balands%20-%203%20-%20Balancing.bl3hotfix%29">Balands (from Balands - 3 - Balancing.bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20%28Animation%20Speed%20Adjustments%29">Balands (Animation Speed Adjustments)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments">Balands - Dedicated Drop Source Adjustments</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Balands%20-%20Dedicated%20Drop%20Source%20Adjustments%20and%20Mayhem-Scaled%20Dedicated%20Drop%20Adjustements%20%28from%20Balands%20-%204%20-%20Dedicated%20Drop%20Source%20%26%20Mayhem-Scaled%20Drop%20Adjustments%20%28Less%20Drops%2C%20more%20Artifacts%20%26%20COMs%29.bl3hotfix%29">Balands - Dedicated Drop Source Adjustments and Mayhem-Scaled Dedicated Drop Adjustements (from Balands - 4 - Dedicated Drop Source &amp; Mayhem-Scaled Drop Adjustments (Less Drops, more Artifacts &amp; COMs).bl3hotfix)</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -238,13 +238,13 @@
 - <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="If%20I%20Survive%20This%2C%20Then%20Vault%20Hunter%2C%20I%27m%20Getting%20Married.%20And%20You%27re%20Invited">If I Survive This, Then Vault Hunter, I&#x27;m Getting Married. And You&#x27;re Invited</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
@@ -270,10 +270,6 @@
 - <a href="Loot%20the%20Universe%20Artifacts%20to%20Slaughterstar%203000">Loot the Universe Artifacts to Slaughterstar 3000</a>, by <a href="Litch">Litch</a>
 - <a href="Loot%20the%20Universe%20COMs%20to%20Slaughter%20Shaft">Loot the Universe COMs to Slaughter Shaft</a>, by <a href="Litch">Litch</a>
 - <a href="Lower%20Legendary%20Loot%20Beam%20Height">Lower Legendary Loot Beam Height</a>, by <a href="Phenom">Phenom</a>
-- <a href="Main%20Menu%3A%20Cartels">Main Menu: Cartels</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Main%20Menu%3A%20Christmas">Main Menu: Christmas</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Main%20Menu%3A%20Halloween">Main Menu: Halloween</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Main%20Menu%3A%20Normal">Main Menu: Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Main%20Quest%20Dialog%20Skip">Main Quest Dialog Skip</a>, by <a href="Grimm">Grimm</a>
 - <a href="Manufacturer%20Lock%3A%20Atlas">Manufacturer Lock: Atlas</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Manufacturer%20Lock%3A%20COV">Manufacturer Lock: COV</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -384,8 +380,8 @@
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Reopenable%20Gear%20Chests">Reopenable Gear Chests</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Self%20Splash%20Immunity">Self Splash Immunity</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Shadoe%27s%20Insane%20Guardian%20Rank%20plus%20Fabricator%20Fix">Shadoe&#x27;s Insane Guardian Rank plus Fabricator Fix</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
@@ -435,9 +431,9 @@
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Total%20Damage%20Dealt">Total Damage Dealt</a>, by <a href="CZ47">CZ47</a>
 - <a href="Transaction-Packed%3A%20Abridged">Transaction-Packed: Abridged</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_SubHeader.bl3hotfix%29">Trial Names (from TrialNames_SubHeader.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20%28from%20TrialNames_Full.bl3hotfix%29">Trial Names (from TrialNames_Full.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
-- <a href="Trial%20Names%20%28from%20TrialNames_DisplayOnly.bl3hotfix%29">Trial Names (from TrialNames_DisplayOnly.bl3hotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Trial%20Names%20FR">Trial Names FR</a>, by <a href="Phenom">Phenom</a>
 - <a href="Trials%20Loot%20Adjustments">Trials Loot Adjustments</a>, by <a href="SSpyR">SSpyR</a>
 - <a href="True%20Melee%20Amara">True Melee Amara</a>, by <a href="CZ47">CZ47</a>
