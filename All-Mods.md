@@ -238,13 +238,13 @@
 - <a href="Ice%20Queen%20Weapon%20Balance%20Fix">Ice Queen Weapon Balance Fix</a>, by <a href="EternalRose">EternalRose</a>
 - <a href="If%20I%20Survive%20This%2C%20Then%20Vault%20Hunter%2C%20I%27m%20Getting%20Married.%20And%20You%27re%20Invited">If I Survive This, Then Vault Hunter, I&#x27;m Getting Married. And You&#x27;re Invited</a>, by <a href="hallowfiend">hallowfiend</a>
 - <a href="Increased%20Endgame%20Difficulty">Increased Endgame Difficulty</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
-- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x20.bl3hotfix%29">Increased Spawns (from Increased spawns x20.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x4.bl3hotfix%29">Increased Spawns (from Increased spawns x4.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x40.bl3hotfix%29">Increased Spawns (from Increased spawns x40.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Increased%20Spawns%20%28from%20Increased%20Spawns.bl3hotfix%29">Increased Spawns (from Increased Spawns.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x15.bl3hotfix%29">Increased Spawns (from Increased spawns x15.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x10.bl3hotfix%29">Increased Spawns (from Increased spawns x10.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
+- <a href="Increased%20Spawns%20%28from%20Increased%20spawns%20x69.bl3hotfix%29">Increased Spawns (from Increased spawns x69.bl3hotfix)</a>, by <a href="CZ47">CZ47</a>
 - <a href="Infighting">Infighting</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Fade%20Away%20Duration">Infinite Fade Away Duration</a>, by <a href="Phenom">Phenom</a>
 - <a href="Infinite%20Gamma%20Burst%20Duration">Infinite Gamma Burst Duration</a>, by <a href="Phenom">Phenom</a>
@@ -380,8 +380,8 @@
 - <a href="Remove%20Mayhem%20Gear%20Bonuses">Remove Mayhem Gear Bonuses</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Reopenable%20Gear%20Chests">Reopenable Gear Chests</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Revenge%20of%20the%20Cartels%3A%20Fewer%20Operatives">Revenge of the Cartels: Fewer Operatives</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20150%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 150% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
+- <a href="ReVolter%20150%25%20Nerf%20%28from%20ReVolter%20175%25%20Reduction.bl3hotfix%29">ReVolter 150% Nerf (from ReVolter 175% Reduction.bl3hotfix)</a>, by <a href="TheGigaMaster">TheGigaMaster</a>
 - <a href="Rough%20Rider%20Reborn">Rough Rider Reborn</a>, by <a href="Freezer">Freezer</a>
 - <a href="Self%20Splash%20Immunity">Self Splash Immunity</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Shadoe%27s%20Insane%20Guardian%20Rank%20plus%20Fabricator%20Fix">Shadoe&#x27;s Insane Guardian Rank plus Fabricator Fix</a>, by <a href="BlackberryShadoe">BlackberryShadoe</a>
