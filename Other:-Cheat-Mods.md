@@ -98,6 +98,8 @@
 - <a href="Universl%20COMS">Universl COMS</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Universl%20coms%20in%20arms%20race%20starter%20chest">Universl coms in arms race starter chest</a>, by <a href="Itzsmugg">Itzsmugg</a>
 - <a href="Unlimited%20Bank%20%26%20Backpack">Unlimited Bank &amp; Backpack</a>, by <a href="Phenom">Phenom</a>
+- <a href="Unlimited%20Vehicle%20Boost">Unlimited Vehicle Boost</a>, by <a href="DeadlineEm">DeadlineEm</a>
+- <a href="Unlimited%20Vehicle%20Health">Unlimited Vehicle Health</a>, by <a href="DeadlineEm">DeadlineEm</a>
 - <a href="Unlimited%20Vehicles%20Boost">Unlimited Vehicles Boost</a>, by <a href="Phenom">Phenom</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="CZ47">CZ47</a>
 - <a href="VolleyBall%20Amara">VolleyBall Amara</a>, by <a href="Phenom">Phenom</a>
